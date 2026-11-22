@@ -10,6 +10,7 @@ import java.time.Duration;
 public class RateLimitException extends LifeAstroException {
     private static final long serialVersionUID = 1L;
 
+    /** The Retry-After wait, or null. */
     private final Duration retryAfter;
 
     /**

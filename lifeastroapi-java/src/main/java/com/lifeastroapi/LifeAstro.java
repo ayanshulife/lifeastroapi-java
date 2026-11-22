@@ -37,13 +37,16 @@ import java.util.function.Function;
  * {@code Class<T>} overload. {@link #async()} has the same methods returning
  * {@link java.util.concurrent.CompletableFuture}.
  *
+ * <p>{@code client.reports()} returns report JSON; {@link com.lifeastroapi.pdf.ReportPdf} and
+ * {@link com.lifeastroapi.pdf.ReportHtml} render it as a branded PDF or HTML on your machine.
+ *
  * <p>The client is immutable and thread-safe: build one and share it across the application (a
  * Spring singleton bean, for example). {@link #close()} releases the HTTP client it created.
  */
 public final class LifeAstro extends LifeAstroResources implements AutoCloseable {
 
     /** SDK version, sent in the {@code User-Agent} header. */
-    public static final String VERSION = "0.2.0";
+    public static final String VERSION = "0.3.0";
 
     /** The production API. */
     public static final String DEFAULT_BASE_URL = "https://api.lifeastroapi.com";

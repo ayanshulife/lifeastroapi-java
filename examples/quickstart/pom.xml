@@ -12,13 +12,15 @@
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <!-- mvn exec:java -Dexec.mainClass=example.PdfExample runs the PDF example -->
+    <exec.mainClass>example.QuickStart</exec.mainClass>
   </properties>
 
   <dependencies>
     <dependency>
       <groupId>com.lifeastroapi</groupId>
       <artifactId>lifeastroapi-java</artifactId>
-      <version>0.1.0</version>
+      <version>0.3.0</version>
     </dependency>
   </dependencies>
 
@@ -28,9 +30,6 @@
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>exec-maven-plugin</artifactId>
         <version>3.5.1</version>
-        <configuration>
-          <mainClass>example.QuickStart</mainClass>
-        </configuration>
       </plugin>
     </plugins>
   </build>

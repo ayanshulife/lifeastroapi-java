@@ -10,7 +10,7 @@ import java.util.Locale;
  */
 public enum HouseSystem {
     /** Whole sign. */
-    WHOLE_SIGN("whole-sign"),
+    WHOLE_SIGN("whole_sign"),
     /** Equal house. */
     EQUAL("equal"),
     /** Placidus. */
@@ -31,7 +31,7 @@ public enum HouseSystem {
     }
 
     /**
-     * The value sent on the wire, e.g. {@code "whole-sign"}.
+     * The value sent on the wire, e.g. {@code "whole_sign"}.
      *
      * @return the wire value
      */
@@ -53,7 +53,7 @@ public enum HouseSystem {
         if (value != null) {
             String v = value.trim().toLowerCase(Locale.ROOT).replace('_', '-');
             for (HouseSystem h : values()) {
-                if (h.value.equals(v)) {
+                if (h.value.replace('_', '-').equals(v)) {
                     return h;
                 }
             }

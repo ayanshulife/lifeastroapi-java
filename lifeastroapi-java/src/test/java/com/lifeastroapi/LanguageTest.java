@@ -200,10 +200,13 @@ class LanguageTest {
         assertEquals(Lang.GU, Lang.fromCode("gu"));
         assertEquals(Lang.BN, Lang.fromCode(" BN "));
         assertEquals("pa", Lang.PA.code());
-        assertFalse(Lang.PA.isComplete());
+        assertTrue(Lang.PA.isComplete());
         assertTrue(Lang.HI.isComplete());
         assertThrows(IllegalArgumentException.class, () -> Lang.fromCode("xx"));
         assertEquals(HouseSystem.WHOLE_SIGN, HouseSystem.fromValue("WHOLE_SIGN"));
+        assertEquals(HouseSystem.WHOLE_SIGN, HouseSystem.fromValue("whole-sign"));
+        assertEquals(HouseSystem.WHOLE_SIGN, HouseSystem.fromValue("whole_sign"));
+        assertEquals("whole_sign", HouseSystem.WHOLE_SIGN.value());
         assertEquals(Ayanamsa.TRUE_CHITRAPAKSHA, Ayanamsa.fromValue("true_chitrapaksha"));
     }
 }

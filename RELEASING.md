@@ -44,10 +44,16 @@ The repository owner publishes. Three artifacts go up together, all under `com.l
 
 ## Each release
 
+Maven Central went from 0.1.0 to 0.3.0: tag `V0.2.0` exists but that version was not published.
+Do not upload an old `target/central-publishing` bundle; `clean deploy` builds the current one.
+
 1. Set the version in the four POMs (`pom.xml`, `lifeastroapi-java/pom.xml`,
    `lifeastroapi-spring-boot-starter/pom.xml` parent versions) and in `LifeAstro.VERSION`
    (`ConfigurationTest` checks they match), and add the CHANGELOG entry.
-2. Check everything: `./mvnw clean verify`.
+2. Check everything: `./mvnw clean verify`. When the Node SDK's `src/pdf` changed, first run
+   `node tool/pdf-generate.mjs` and `node tool/pdf-goldens.mjs`. `PdfDeepParityTest` runs when
+   `../LifeAstroAPI/pdf_work` exists, the browser tests when Chrome is installed; look at the
+   test summary, both should run and not be skipped on the release machine.
 3. Upload:
 
    ```bash

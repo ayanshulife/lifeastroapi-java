@@ -1,6 +1,43 @@
 # Changelog
 
+## 0.3.0 (2026-11-22)
+
+If you are on 0.1.0 (the last version on Maven Central before this one), this is what you get by
+upgrading. The changes listed under 0.2.0 below are part of it too. There is no new dependency. No code change is
+needed, unless your code compares `HouseSystem.WHOLE_SIGN.value()` to the text `whole-sign`: it is now `whole_sign`.
+
+- **Your app can now make PDF reports.** Give the SDK the report you got from `client.reports()`
+  and it returns a PDF, or the same report as an HTML page. This happens on your machine: the API
+  sends the report data only, and nothing is sent back to LifeAstroAPI to make the PDF.
+  - All 12 report endpoints, in all 10 languages, looking the same as in the Node.js SDK.
+  - Your company name, logo, colours, footer line and watermark, through `Branding`. Names and
+    footer text print as you write them, and a blank field counts as not set.
+  - Any CSS hex, named, rgb or hsl colour. One too pale to read on paper prints darker in the same
+    hue.
+  - The watermark is behind the content of every page, also when you print without backgrounds, and
+    long text prints smaller to fit.
+  - If a field of the report that should be a list holds something else, or a list has a null in
+    it, you still get the PDF.
+  - The Brihad kundli also has page numbers, your company name at the top of every page, a table of
+    contents with the real page of each section, and bookmarks in the report's language. It prints
+    in your colours, or in its saffron design without them, at full size, with short sections
+    sharing a page.
+  - `PdfOptions` work on the reports as well as on your own HTML: each margin, paper size,
+    landscape, printing without backgrounds, your own running header and footer, and more time for
+    a long report.
+  - `ReportHtml` makes the HTML and needs nothing installed. `ReportHtml.A4_PRINT` gives the page
+    size and margins if you print it from a web view.
+  - `ReportPdf` makes the PDF with Chrome, Chromium or Microsoft Edge, which it finds by itself,
+    or with a Gotenberg service you run. Create one and share it between threads.
+    `pdf.async()` returns `CompletableFuture`, and cancelling stops the print.
+  - It works in Spring Boot: add one `ReportPdf` bean (see the README). The starter never starts a
+    browser by itself.
+- `HouseSystem.WHOLE_SIGN` sends `whole_sign` (0.1.0: `whole-sign`). The API accepts both, and `fromValue` takes both.
+- Punjabi is now a complete language, in the API's texts and in the PDF reports: `Lang.PA.isComplete()` returns `true`.
+
 ## 0.2.0 (2026-11-15)
+
+Tagged only; these changes are on Maven Central from 0.3.0.
 
 - New `prashna().kpHorary(PrashnaKpHoraryParams.builder().number(23).lat(...).lon(...).tz(...).date(...).time(...).build())`
   (and on the async client): the KP horary chart for a number from 1 to 249, cast for the moment
@@ -60,5 +97,4 @@ First release of the official Java SDK.
   `lifeastroapi.max-retries` (with IDE metadata); backs off for your own bean, uses the
   application's `ObjectMapper`, applies `LifeAstroBuilderCustomizer` beans,
   `lifeastroapi.enabled=false` to turn it off.
-- README: plain Java, Spring Boot and Hibernate / JPA usage. Not in this version: the PDF
-  rendering of the Node.js SDK (the JSON report endpoints are included).
+- README: plain Java, Spring Boot and Hibernate / JPA usage.

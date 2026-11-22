@@ -10,6 +10,9 @@ import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import com.lifeastroapi.LifeAstro;
 import com.lifeastroapi.ResponseInfo;
 import com.lifeastroapi.params.PanchangTithiParams;
+import com.lifeastroapi.pdf.PdfEngine;
+import com.lifeastroapi.pdf.PdfException;
+import com.lifeastroapi.pdf.ReportPdf;
 import java.time.Duration;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
@@ -156,6 +159,33 @@ class LifeAstroAutoConfigurationTest {
             Tithi t = context.getBean(LifeAstro.class).request("/v1/panchang/tithi", null, Tithi.class);
             assertThat(t.nameEn).isEqualTo("Saptami");
         });
+    }
+
+    @Configuration(proxyBeanMethods = false)
+    static class PdfBean {
+        @Bean
+        ReportPdf reportPdf() {
+            return ReportPdf.create();
+        }
+    }
+
+    @Test
+    void pdfRenderingIsOptIn() {
+        configured().run(context -> {
+            assertThat(context).doesNotHaveBean(ReportPdf.class);
+            assertThat(context).doesNotHaveBean(PdfEngine.class);
+        });
+    }
+
+    @Test
+    void aReportPdfBeanLivesWithTheContext() {
+        ReportPdf[] holder = new ReportPdf[1];
+        configured().withUserConfiguration(PdfBean.class).run(context -> {
+            assertThat(context).hasSingleBean(ReportPdf.class).hasSingleBean(LifeAstro.class);
+            holder[0] = context.getBean(ReportPdf.class);
+        });
+        // Closed by Spring, and refused before a browser would start.
+        assertThatThrownBy(() -> holder[0].numerology("{}")).isInstanceOf(PdfException.class);
     }
 
     @Test

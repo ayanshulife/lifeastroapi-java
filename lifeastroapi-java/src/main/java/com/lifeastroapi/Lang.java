@@ -34,8 +34,8 @@ public enum Lang {
     KN("kn", "Kannada", true),
     /** Malayalam. */
     ML("ml", "Malayalam", true),
-    /** Punjabi: names and terms in Punjabi; the longer readings are still in English. */
-    PA("pa", "Punjabi", false);
+    /** Punjabi. */
+    PA("pa", "Punjabi", true);
 
     private final String code;
     private final String englishName;
@@ -67,8 +67,7 @@ public enum Lang {
     }
 
     /**
-     * Whether every reading is in this language. False for {@link #PA}, whose longer readings are
-     * still in English.
+     * Whether every reading is in this language. True for all ten languages since 2026-11-21.
      *
      * @return true when names, terms and readings are all translated
      */

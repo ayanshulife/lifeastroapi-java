@@ -1,0 +1,2081 @@
+{
+ "branding": {
+  "companyName": "Acme Astro",
+  "logoUrl": "https://cdn.example/acme/logo.png",
+  "primaryColor": "#6b21a8",
+  "secondaryColor": "#9333ea",
+  "footerText": "Acme Astro · confidential",
+  "watermarkText": "SAMPLE"
+ },
+ "margins": {
+  "top": "26mm",
+  "bottom": "16mm",
+  "left": "0mm",
+  "right": "0mm"
+ },
+ "templates": [
+  {
+   "report": null,
+   "caller": null,
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "companyName": "Acme Astro",
+    "logoUrl": "https://cdn.example/acme/logo.png",
+    "primaryColor": "#6b21a8",
+    "secondaryColor": "#9333ea",
+    "footerText": "Acme Astro · confidential",
+    "watermarkText": "SAMPLE"
+   },
+   "palette": {
+    "primary": [
+     107,
+     33,
+     168
+    ],
+    "accent": [
+     147,
+     51,
+     234
+    ],
+    "muted": [
+     147,
+     51,
+     234
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #dac8e9;padding-bottom:2mm;\">\n    <div style=\"color:#6b21a8;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#9333ea;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#6b21a8;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#9333ea;\">✦</span> Acme Astro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#6b21a8;padding-bottom:5mm;\">\n  <span style=\"color:#9333ea;font-size:10px;\">✦</span><span style=\"color:#6b21a8;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Acme Astro · confidential</span><span style=\"color:#9333ea;font-size:10px;\">✦</span><span style=\"color:#6b21a8;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "Acme & Co",
+    "FooterText": "www.acme.example"
+   },
+   "caller": null,
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> Acme &amp; Co\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">www.acme.example</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "FooterText": ""
+   },
+   "caller": null,
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1a1a1a",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": null,
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1A1A1A",
+    "SecondaryColor": " #666666 ",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": null,
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1a1a1a",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": {
+    "primaryColor": "#1a1a1a",
+    "secondaryColor": "#666666"
+   },
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1a1a1a",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": {
+    "primaryColor": "#1a1a1a"
+   },
+   "palette": {
+    "primary": [
+     26,
+     26,
+     26
+    ],
+    "accent": [
+     26,
+     26,
+     26
+    ],
+    "muted": [
+     102,
+     102,
+     102
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #c6c6c6;padding-bottom:2mm;\">\n    <div style=\"color:#1a1a1a;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#1a1a1a;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#1a1a1a;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#1a1a1a;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#1a1a1a;padding-bottom:5mm;\">\n  <span style=\"color:#1a1a1a;font-size:10px;\">✦</span><span style=\"color:#1a1a1a;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#1a1a1a;font-size:10px;\">✦</span><span style=\"color:#1a1a1a;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1a1a1a",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": {
+    "secondaryColor": "#666"
+   },
+   "palette": {
+    "accent": [
+     102,
+     102,
+     102
+    ],
+    "muted": [
+     102,
+     102,
+     102
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#666666;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#666666;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#666666;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#666666;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1a1a1a",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": {
+    "primaryColor": "#0b5cad",
+    "secondaryColor": "#0b6b36",
+    "watermarkText": "SAMPLE"
+   },
+   "palette": {
+    "primary": [
+     11,
+     92,
+     173
+    ],
+    "accent": [
+     11,
+     107,
+     54
+    ],
+    "muted": [
+     11,
+     107,
+     54
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #c2d6eb;padding-bottom:2mm;\">\n    <div style=\"color:#0b5cad;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#0b6b36;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#0b5cad;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#0b6b36;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#0b5cad;padding-bottom:5mm;\">\n  <span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#0b5cad;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#0b5cad;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "#1a1a1a",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": {
+    "secondaryColor": "#0b6b36",
+    "watermarkText": "CONFIDENTIAL"
+   },
+   "palette": {
+    "accent": [
+     11,
+     107,
+     54
+    ],
+    "muted": [
+     11,
+     107,
+     54
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#0b6b36;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#0b6b36;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "",
+    "LogoURL": "",
+    "PrimaryColor": "RebeccaPurple",
+    "SecondaryColor": "#666666",
+    "FooterText": "Generated using LifeAstroAPI",
+    "WatermarkText": ""
+   },
+   "caller": {
+    "watermarkText": "DRAFT FOR REVIEW ONLY"
+   },
+   "palette": {
+    "primary": [
+     102,
+     51,
+     153
+    ],
+    "accent": [
+     102,
+     51,
+     153
+    ],
+    "muted": [
+     102,
+     102,
+     102
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #d9cce6;padding-bottom:2mm;\">\n    <div style=\"color:#663399;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#663399;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#663399;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#663399;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#663399;padding-bottom:5mm;\">\n  <span style=\"color:#663399;font-size:10px;\">✦</span><span style=\"color:#663399;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#663399;font-size:10px;\">✦</span><span style=\"color:#663399;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "Json Co",
+    "LogoURL": "https://j/l.png",
+    "PrimaryColor": "#0b5cad",
+    "SecondaryColor": "#0b6b36",
+    "FooterText": "Json footer",
+    "WatermarkText": "JSON"
+   },
+   "caller": {
+    "companyName": " ",
+    "logoUrl": "\t",
+    "primaryColor": "  ",
+    "secondaryColor": "\n",
+    "footerText": " ",
+    "watermarkText": "﻿"
+   },
+   "palette": {
+    "primary": [
+     11,
+     92,
+     173
+    ],
+    "accent": [
+     11,
+     107,
+     54
+    ],
+    "muted": [
+     11,
+     107,
+     54
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #c2d6eb;padding-bottom:2mm;\">\n    <div style=\"color:#0b5cad;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#0b6b36;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#0b5cad;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#0b6b36;\">✦</span> Json Co\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#0b5cad;padding-bottom:5mm;\">\n  <span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#0b5cad;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Json footer</span><span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#0b5cad;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": {
+    "CompanyName": "Json Co",
+    "LogoURL": "https://j/l.png",
+    "PrimaryColor": "#0b5cad",
+    "SecondaryColor": "#0b6b36",
+    "FooterText": "Json footer",
+    "WatermarkText": "JSON"
+   },
+   "caller": null,
+   "palette": {
+    "primary": [
+     11,
+     92,
+     173
+    ],
+    "accent": [
+     11,
+     107,
+     54
+    ],
+    "muted": [
+     11,
+     107,
+     54
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #c2d6eb;padding-bottom:2mm;\">\n    <div style=\"color:#0b5cad;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#0b6b36;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#0b5cad;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#0b6b36;\">✦</span> Json Co\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#0b5cad;padding-bottom:5mm;\">\n  <span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#0b5cad;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Json footer</span><span style=\"color:#0b6b36;font-size:10px;\">✦</span><span style=\"color:#0b5cad;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "companyName": " ",
+    "logoUrl": "\t",
+    "primaryColor": "  ",
+    "secondaryColor": "\n",
+    "footerText": " ",
+    "watermarkText": "﻿"
+   },
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "primaryColor": "#ffe14d",
+    "secondaryColor": "rgba(255, 230, 0, .4)",
+    "watermarkText": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   "palette": {
+    "primary": [
+     122,
+     108,
+     36
+    ],
+    "accent": [
+     114,
+     110,
+     68
+    ],
+    "muted": [
+     114,
+     110,
+     68
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #dedac8;padding-bottom:2mm;\">\n    <div style=\"color:#7a6c24;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#726e44;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#7a6c24;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#726e44;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#7a6c24;padding-bottom:5mm;\">\n  <span style=\"color:#726e44;font-size:10px;\">✦</span><span style=\"color:#7a6c24;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#726e44;font-size:10px;\">✦</span><span style=\"color:#7a6c24;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "primaryColor": "hsl(210, 100%, 50%)",
+    "watermarkText": "😀😀😀😀😀😀😀😀😀 　நகல்"
+   },
+   "palette": {
+    "primary": [
+     0,
+     106,
+     211
+    ],
+    "accent": [
+     0,
+     106,
+     211
+    ],
+    "muted": [
+     102,
+     102,
+     102
+    ]
+   },
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #bfdaf4;padding-bottom:2mm;\">\n    <div style=\"color:#006ad3;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#006ad3;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#006ad3;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#006ad3;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#006ad3;padding-bottom:5mm;\">\n  <span style=\"color:#006ad3;font-size:10px;\">✦</span><span style=\"color:#006ad3;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#006ad3;font-size:10px;\">✦</span><span style=\"color:#006ad3;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "primaryColor": "transparent",
+    "secondaryColor": "rgb(1.2.3, 4, 5)",
+    "watermarkText": "  पूर्वावलोकन\nप्रति  "
+   },
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "primaryColor": "constructor",
+    "secondaryColor": "#12345",
+    "logoUrl": "//cdn.example/l.png"
+   },
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> LifeAstro\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">Generated using LifeAstroAPI</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  },
+  {
+   "report": null,
+   "caller": {
+    "companyName": "Acme — Astro -> Pune, ,Ltd",
+    "footerText": "© Acme — <private> 'x'",
+    "logoUrl": " //cdn.example/a--b.png "
+   },
+   "palette": null,
+   "header": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;padding:8mm 14mm 0;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;border-bottom:0.35mm solid #e3d9c0;padding-bottom:2mm;\">\n    <div style=\"color:#9e2b25;font-size:12px;font-weight:bold;letter-spacing:.5px;\">\n      <span style=\"color:#c25e10;\">✦</span>&nbsp;<span class=\"pageNumber\"></span>\n    </div>\n    <div style=\"color:#9e2b25;font-weight:bold;font-size:13px;letter-spacing:.4px;\">\n      <span style=\"color:#c25e10;\">✦</span> Acme — Astro -&gt; Pune, ,Ltd\n    </div>\n  </div>\n</div>",
+   "footer": "<div style=\"width:100%;font-family:Noto Sans, Noto Sans Devanagari, Noto Sans Telugu, Noto Sans Tamil, Noto Sans Kannada, Noto Sans Bengali, Noto Sans Gujarati, Noto Sans Gurmukhi, Noto Sans Malayalam, Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif;-webkit-print-color-adjust:exact;\n              text-align:center;font-size:9px;color:#9e2b25;padding-bottom:5mm;\">\n  <span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span><span style=\"margin:0 5mm;letter-spacing:.3px;\">© Acme — &lt;private&gt; &#39;x&#39;</span><span style=\"color:#c25e10;font-size:10px;\">✦</span><span style=\"color:#9e2b25;font-size:7px;\">✦</span>\n</div>"
+  }
+ ],
+ "tocEntries": [
+  {
+   "title": "Part 1: Birth Details",
+   "page": 3
+  },
+  {
+   "title": "Planets & <Houses>",
+   "page": 7
+  },
+  {
+   "title": "भाग 2: दशा",
+   "page": 12
+  }
+ ],
+ "toc": [
+  {
+   "locale": "en",
+   "heading": "Table of Contents",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">Table of Contents</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "hi",
+   "heading": "विषय-सूची",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">विषय-सूची</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "mr",
+   "heading": "विषय-सूची",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">विषय-सूची</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "te",
+   "heading": "విషయ సూచిక",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">విషయ సూచిక</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "ta",
+   "heading": "பொருளடக்கம்",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">பொருளடக்கம்</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "kn",
+   "heading": "ವಿಷಯ ಸೂಚಿ",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">ವಿಷಯ ಸೂಚಿ</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "ml",
+   "heading": "ഉള്ളടക്കം",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">ഉള്ളടക്കം</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "gu",
+   "heading": "અનુક્રમણિકા",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">અનુક્રમણિકા</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "bn",
+   "heading": "সূচিপত্র",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">সূচিপত্র</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  },
+  {
+   "locale": "pa",
+   "heading": "ਵਿਸ਼ਾ-ਸੂਚੀ",
+   "html": "<section class=\"section toc-section\">\n<div class=\"toc-banner\">ਵਿਸ਼ਾ-ਸੂਚੀ</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">Part 1: Birth Details</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#c25e10;\">3</span>\n</div>\n<div class=\"toc-row toc-sub\">\n  <span class=\"toc-title\">Planets &amp; &lt;Houses&gt;</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#9e2b25;\">7</span>\n</div>\n<div class=\"toc-row toc-part\">\n  <span class=\"toc-title\">भाग 2: दशा</span>\n  <span class=\"toc-dots\"></span>\n  <span class=\"toc-page\" style=\"color:#b8860b;\">12</span>\n</div>\n</section>"
+  }
+ ],
+ "tagged": [
+  {
+   "id": "KundliBrihad-3",
+   "sha256": "441df3220e24bc807c1171efec30053d2b210d27a2bb2f0b1620492a21a0cc58",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis"
+   ]
+  },
+  {
+   "id": "KundliBrihad-13",
+   "sha256": "2d9f8109f4e42ba0f4174bf70a1a98fc3e22de985f362211736c86da74188f7c",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Part 2: Your Life Reading",
+    "Vistrit",
+    "LagnaCh",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 3: Yogas & Doshas",
+    "Yogas Detected in the Chart",
+    "Doshas Detected",
+    "Part 4: Dasha (Life Periods)",
+    "Vimshottari Dasha, Life Periods",
+    "Part 5: Remedies & Guidance",
+    "Predictions by Life Area",
+    "Part 6: Technical Tables",
+    "Divisional Charts",
+    "Shadbala (Sixfold Strength)",
+    "Part 7: Varshaphal (Annual)",
+    "Varshaphal (Annual Horoscope)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-14",
+   "sha256": "23392fa53287352c173b6f106b33e6e728a7bbac6fb7bc0bf8ecb45fb4167b58",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Panchang at Birth",
+    "Part 2: Your Life Reading",
+    "Vistrit",
+    "LagnaCh",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 3: Yogas & Doshas",
+    "Yogas Detected in the Chart",
+    "Doshas Detected",
+    "Part 4: Dasha (Life Periods)",
+    "Vimshottari Dasha, Life Periods",
+    "Part 5: Remedies & Guidance",
+    "Predictions by Life Area",
+    "Gem Recommendation",
+    "Part 6: Technical Tables",
+    "Divisional Charts",
+    "Shadbala (Sixfold Strength)",
+    "Part 7: Varshaphal (Annual)",
+    "Varshaphal (Annual Horoscope)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-42",
+   "sha256": "77d6164db5127bef0c738cd4df526942ce24ece28ad00f0f81393364a4f00b05",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-50",
+   "sha256": "bbaf63ddcad2ee486b394534260313904f08572d2093555d49c603ebaeddb761",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-59",
+   "sha256": "0a0d5547d2fc21a6325fc2ef9e8d4c5b06f6549248d8214cd84a773523daecef",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "గ్రహ స్థితి",
+    "అవకహడ చక్రం (జన్మ వివరాలు)",
+    "జన్మ సమయ పంచాంగం",
+    "ఘాత చక్రం (అశుభ అంశాలు)",
+    "భావ చలితం (భావ సంధి చక్రం)",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "నమూనా వాక్యం.",
+    "నమూనా వాక్యం.",
+    "గ్రహ విశ్లేషణ",
+    "భావ విశ్లేషణ",
+    "భాగం 3: యోగాలు మరియు దోషాలు",
+    "జాతకంలోని యోగాలు",
+    "రాజయోగ బలం మరియు స్వర్ణ కాలాలు",
+    "దోష విశ్లేషణ",
+    "భాగం 4: దశా ఫలితాలు",
+    "వింశోత్తరి దశ: జీవన కాలాలు",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "జీవిత రంగాల వారీగా ఫలితాలు",
+    "ఇష్ట దేవత",
+    "లాల్ కితాబ్ విశ్లేషణ",
+    "సూచించిన పరిహారాలు",
+    "రత్న సూచన",
+    "భాగం 6: సాంకేతిక పట్టికలు",
+    "వర్గ చక్రాలు",
+    "షడ్బలం (ఆరు విధాల బలం)",
+    "భావ బలం (భావాల శక్తి)",
+    "అష్టకవర్గ",
+    "మైత్రీ చక్రం (గ్రహ మైత్రి)",
+    "గ్రహ అవస్థలు",
+    "కేపీ పద్ధతి (కృష్ణమూర్తి పద్ధతి)",
+    "జైమిని పద్ధతి",
+    "భాగం 7: వర్షఫలం (వార్షిక)",
+    "వర్షఫలం (వార్షిక జాతకం)",
+    "మాసవారీ ఫలితాలు (ముద్దా దశ) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-60",
+   "sha256": "be45cdcdcf11367fdb6037b2860490875533804bb04240e00438b986bd7c9afa",
+   "titles": [
+    "பகுதி 1: அடிப்படைகள்",
+    "ஜனன ஜாதகச் சுருக்கம்",
+    "கிரக நிலை",
+    "அவகஹடா சக்கரம் (ஜனன விவரம்)",
+    "ஜனன கால பஞ்சாங்கம்",
+    "காத சக்கரம் (அசுப அம்சங்கள்)",
+    "சலித சக்கரம் (வீட்டு சந்திகள்)",
+    "பகுதி 2: உங்கள் வாழ்க்கைப் பலன்",
+    "மாதிரி வாக்கியம்.",
+    "மாதிரி வாக்கியம்.",
+    "கிரக பகுப்பாய்வு",
+    "வீடுகளின் பகுப்பாய்வு",
+    "பகுதி 3: யோகங்களும் தோஷங்களும்",
+    "ஜாதகத்தில் உள்ள யோகங்கள்",
+    "ராஜயோக பலமும் பொற்காலங்களும்",
+    "தோஷ பகுப்பாய்வு",
+    "பகுதி 4: திசா பலன்",
+    "விம்சோத்தரி திசை: வாழ்க்கைக் காலங்கள்",
+    "பகுதி 5: பரிகாரங்களும் வழிகாட்டலும்",
+    "வாழ்க்கைத் துறை வாரியான பலன்கள்",
+    "இஷ்ட தெய்வம்",
+    "லால் கிதாப் பகுப்பாய்வு",
+    "பரிந்துரைக்கப்பட்ட பரிகாரங்கள்",
+    "ரத்தின பரிந்துரை",
+    "பகுதி 6: தொழில்நுட்ப அட்டவணைகள்",
+    "வர்க்க சக்கரங்கள்",
+    "ஷட்பலம் (ஆறு வகை பலம்)",
+    "வீட்டு பலம்",
+    "அஷ்டகவர்க்கம்",
+    "மைத்திரி சக்கரம் (கிரக நட்பு)",
+    "கிரக அவஸ்தைகள்",
+    "கேபி முறை (கிருஷ்ணமூர்த்தி பத்ததி)",
+    "ஜைமினி முறை",
+    "பகுதி 7: வருஷ பலன் (ஆண்டு)",
+    "வருஷ பலன் (ஆண்டு ஜாதகம்)",
+    "மாதாந்திர பலன் (முத்தா திசை) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-61",
+   "sha256": "7807578250651e0a5bf13232a6f5d90b92fd291aab98981bae8312c802d9c14c",
+   "titles": [
+    "ಭಾಗ 1: ಅಡಿಪಾಯ",
+    "ಜನ್ಮ ಜಾತಕ ಸಾರಾಂಶ",
+    "ಗ್ರಹ ಸ್ಥಿತಿ",
+    "ಅವಕಹಡಾ ಚಕ್ರ (ಜನ್ಮ ವಿವರ)",
+    "ಜನನ ಕಾಲದ ಪಂಚಾಂಗ",
+    "ಘಾತ ಚಕ್ರ (ಅಶುಭ ಅಂಶಗಳು)",
+    "ಭಾವ ಚಲಿತ (ಭಾವ ಸಂಧಿ ಚಕ್ರ)",
+    "ಭಾಗ 2: ನಿಮ್ಮ ಜೀವನ ಫಲ",
+    "ಮಾದರಿ ವಾಕ್ಯ.",
+    "ಮಾದರಿ ವಾಕ್ಯ.",
+    "ಗ್ರಹ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾವ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾಗ 3: ಯೋಗಗಳು ಮತ್ತು ದೋಷಗಳು",
+    "ಜಾತಕದಲ್ಲಿನ ಯೋಗಗಳು",
+    "ರಾಜಯೋಗ ಬಲ ಮತ್ತು ಸುವರ್ಣ ಕಾಲ",
+    "ದೋಷ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾಗ 4: ದಶಾ ಫಲ",
+    "ವಿಂಶೋತ್ತರಿ ದಶೆ: ಜೀವನ ಕಾಲಗಳು",
+    "ಭಾಗ 5: ಪರಿಹಾರಗಳು ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+    "ಜೀವನ ಕ್ಷೇತ್ರವಾರು ಫಲಗಳು",
+    "ಇಷ್ಟ ದೇವತೆ",
+    "ಲಾಲ್ ಕಿತಾಬ್ ವಿಶ್ಲೇಷಣೆ",
+    "ಶಿಫಾರಸು ಮಾಡಿದ ಪರಿಹಾರಗಳು",
+    "ರತ್ನ ಶಿಫಾರಸು",
+    "ಭಾಗ 6: ತಾಂತ್ರಿಕ ಕೋಷ್ಟಕಗಳು",
+    "ವರ್ಗ ಚಕ್ರಗಳು",
+    "ಷಡ್ಬಲ (ಆರು ಬಗೆಯ ಬಲ)",
+    "ಭಾವ ಬಲ (ಭಾವಗಳ ಶಕ್ತಿ)",
+    "ಅಷ್ಟಕವರ್ಗ",
+    "ಮೈತ್ರಿ ಚಕ್ರ (ಗ್ರಹ ಮೈತ್ರಿ)",
+    "ಗ್ರಹ ಅವಸ್ಥೆಗಳು",
+    "ಕೆಪಿ ಪದ್ಧತಿ (ಕೃಷ್ಣಮೂರ್ತಿ ಪದ್ಧತಿ)",
+    "ಜೈಮಿನಿ ಪದ್ಧತಿ",
+    "ಭಾಗ 7: ವರ್ಷಫಲ (ವಾರ್ಷಿಕ)",
+    "ವರ್ಷಫಲ (ವಾರ್ಷಿಕ ಜಾತಕ)",
+    "ಮಾಸಿಕ ಫಲ (ಮುದ್ದಾ ದಶೆ) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-62",
+   "sha256": "0edee27ce97b51d91c4f1470cb8db4f871b38410e0ba4cc869c3f9be62491bb3",
+   "titles": [
+    "ഭാഗം 1: അടിസ്ഥാനം",
+    "ജന്മജാതക സംഗ്രഹം",
+    "ഗ്രഹസ്ഥിതി",
+    "അവകഹഡ ചക്രം (ജനന വിവരങ്ങൾ)",
+    "ജനനസമയത്തെ പഞ്ചാംഗം",
+    "ഘാത ചക്രം (അശുഭ ഘടകങ്ങൾ)",
+    "ഭാവ ചലിതം (ഭാവസന്ധി ചക്രം)",
+    "ഭാഗം 2: നിങ്ങളുടെ ജീവിതഫലം",
+    "മാതൃകാ വാക്യം.",
+    "മാതൃകാ വാക്യം.",
+    "ഗ്രഹ വിശകലനം",
+    "ഭാവ വിശകലനം",
+    "ഭാഗം 3: യോഗങ്ങളും ദോഷങ്ങളും",
+    "ജാതകത്തിലെ യോഗങ്ങൾ",
+    "രാജയോഗ ബലവും സുവർണ കാലവും",
+    "ദോഷ വിശകലനം",
+    "ഭാഗം 4: ദശാഫലം",
+    "വിംശോത്തരി ദശ: ജീവിതകാലങ്ങൾ",
+    "ഭാഗം 5: പരിഹാരങ്ങളും മാർഗനിർദ്ദേശവും",
+    "ജീവിതമേഖല തിരിച്ചുള്ള ഫലങ്ങൾ",
+    "ഇഷ്ടദേവത",
+    "ലാൽ കിതാബ് വിശകലനം",
+    "നിർദ്ദേശിക്കുന്ന പരിഹാരങ്ങൾ",
+    "രത്ന നിർദ്ദേശം",
+    "ഭാഗം 6: സാങ്കേതിക പട്ടികകൾ",
+    "വർഗ ചക്രങ്ങൾ",
+    "ഷഡ്ബലം (ആറുതരം ബലം)",
+    "ഭാവബലം (ഭാവങ്ങളുടെ ശക്തി)",
+    "അഷ്ടകവർഗം",
+    "മൈത്രി ചക്രം (ഗ്രഹമൈത്രി)",
+    "ഗ്രഹാവസ്ഥകൾ",
+    "കെപി പദ്ധതി (കൃഷ്ണമൂർത്തി പദ്ധതി)",
+    "ജൈമിനി പദ്ധതി",
+    "ഭാഗം 7: വർഷഫലം (വാർഷികം)",
+    "വർഷഫലം (വാർഷിക ജാതകം)",
+    "മാസഫലം (മുദ്ദ ദശ) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-63",
+   "sha256": "d36b5353067b177cfef81da177324392d6f5309832e55e8c874465cac9abfef9",
+   "titles": [
+    "ભાગ 1: આધાર",
+    "જન્મ કુંડળી સારાંશ",
+    "ગ્રહ સ્થિતિ",
+    "અવકહડા ચક્ર (જન્મ વિગત)",
+    "જન્મ સમયનું પંચાંગ",
+    "ઘાત ચક્ર (અશુભ બિંદુઓ)",
+    "ભાવ ચલિત (ભાવ-સંધિ કુંડળી)",
+    "ભાગ 2: આપનું જીવન-દર્શન",
+    "નમૂનાનું વાક્ય.",
+    "નમૂનાનું વાક્ય.",
+    "ગ્રહ વિશ્લેષણ",
+    "ભાવ વિશ્લેષણ",
+    "ભાગ 3: યોગ અને દોષ",
+    "કુંડળીમાં યોગ",
+    "રાજયોગ શક્તિ અને સુવર્ણ કાળ",
+    "દોષ વિશ્લેષણ",
+    "ભાગ 4: દશા ફળ",
+    "વિંશોત્તરી દશા: જીવનકાળ",
+    "ભાગ 5: ઉપાય અને માર્ગદર્શન",
+    "જીવનનાં ક્ષેત્રો અનુસાર ભવિષ્યકથન",
+    "ઇષ્ટ દેવતા",
+    "લાલ કિતાબ વિશ્લેષણ",
+    "સૂચવેલા ઉપાયો",
+    "રત્ન ભલામણ",
+    "ભાગ 6: તકનીકી કોષ્ટકો",
+    "વર્ગ કુંડળીઓ",
+    "ષડ્બળ (છ પ્રકારનું બળ)",
+    "ભાવ બળ (ભાવની શક્તિ)",
+    "અષ્ટકવર્ગ",
+    "મૈત્રી ચક્ર (ગ્રહ મૈત્રી)",
+    "ગ્રહ અવસ્થા",
+    "કેપી પદ્ધતિ (કૃષ્ણમૂર્તિ પદ્ધતિ)",
+    "જૈમિની પદ્ધતિ",
+    "ભાગ 7: વર્ષફળ (વાર્ષિક)",
+    "વર્ષફળ (વાર્ષિક કુંડળી)",
+    "માસિક ભવિષ્યફળ (મુદ્દા દશા) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-64",
+   "sha256": "b440633832ae420c125fa4b79a80ddf7660a0943f51ddc70992769551bf6ab6e",
+   "titles": [
+    "ভাগ 1: ভিত্তি",
+    "জন্মকুণ্ডলীর সারাংশ",
+    "গ্রহের অবস্থান",
+    "অবকহড়া চক্র (জন্মের বিবরণ)",
+    "জন্মকালীন পঞ্জিকা",
+    "ঘাত চক্র (অশুভ বিন্দু)",
+    "ভাব চলিত (ভাবসন্ধি কুণ্ডলী)",
+    "ভাগ 2: আপনার জীবনদর্শন",
+    "নমুনা বাক্য।",
+    "নমুনা বাক্য।",
+    "গ্রহ বিশ্লেষণ",
+    "ভাব বিশ্লেষণ",
+    "ভাগ 3: যোগ ও দোষ",
+    "কুণ্ডলীর যোগ",
+    "রাজযোগের শক্তি ও স্বর্ণকাল",
+    "দোষ বিশ্লেষণ",
+    "ভাগ 4: দশার ফল",
+    "বিংশোত্তরী দশা: জীবনকাল",
+    "ভাগ 5: প্রতিকার ও পথনির্দেশ",
+    "জীবনের ক্ষেত্র অনুযায়ী ভবিষ্যফল",
+    "ইষ্টদেবতা",
+    "লাল কিতাব বিশ্লেষণ",
+    "প্রস্তাবিত প্রতিকার",
+    "রত্ন বিচার",
+    "ভাগ 6: প্রযুক্তিগত তালিকা",
+    "বর্গ কুণ্ডলী",
+    "ষড়বল (ছয় প্রকারের বল)",
+    "ভাব বল (ভাবের শক্তি)",
+    "অষ্টকবর্গ",
+    "মৈত্রী চক্র (গ্রহ মৈত্রী)",
+    "গ্রহের অবস্থা",
+    "কেপি পদ্ধতি (কৃষ্ণমূর্তি পদ্ধতি)",
+    "জৈমিনি পদ্ধতি",
+    "ভাগ 7: বর্ষফল (বার্ষিক)",
+    "বর্ষফল (বার্ষিক কুণ্ডলী)",
+    "মাসিক ভবিষ্যফল (মুদ্দা দশা) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-65",
+   "sha256": "e57b819f405bb8e20ff0d46d584a2cdbb4689519296dbe85d9dc31e267c28335",
+   "titles": [
+    "ਭਾਗ 1: ਆਧਾਰ",
+    "ਜਨਮ ਕੁੰਡਲੀ ਦਾ ਸਾਰ",
+    "ਗ੍ਰਹਿ ਸਥਿਤੀ",
+    "ਅਵਕਹੜਾ ਚੱਕਰ (ਜਨਮ ਦਾ ਵੇਰਵਾ)",
+    "ਜਨਮ ਵੇਲੇ ਦਾ ਪੰਚਾਂਗ",
+    "ਘਾਤ ਚੱਕਰ (ਅਸ਼ੁਭ ਬਿੰਦੂ)",
+    "ਭਾਵ ਚਲਿਤ (ਭਾਵ-ਸੰਧੀ ਕੁੰਡਲੀ)",
+    "ਭਾਗ 2: ਤੁਹਾਡਾ ਜੀਵਨ-ਦਰਸ਼ਨ",
+    "ਨਮੂਨੇ ਦਾ ਵਾਕ।",
+    "ਨਮੂਨੇ ਦਾ ਵਾਕ।",
+    "ਗ੍ਰਹਿ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਵ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਗ 3: ਯੋਗ ਅਤੇ ਦੋਸ਼",
+    "ਕੁੰਡਲੀ ਦੇ ਯੋਗ",
+    "ਰਾਜਯੋਗ ਦੀ ਸ਼ਕਤੀ ਅਤੇ ਸੁਨਹਿਰੀ ਸਮਾਂ",
+    "ਦੋਸ਼ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਗ 4: ਦਸ਼ਾ ਫਲ",
+    "ਵਿੰਸ਼ੋਤਰੀ ਦਸ਼ਾ: ਜੀਵਨ ਕਾਲ",
+    "ਭਾਗ 5: ਉਪਾਅ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ",
+    "ਜੀਵਨ ਦੇ ਖੇਤਰਾਂ ਅਨੁਸਾਰ ਭਵਿੱਖਫਲ",
+    "ਇਸ਼ਟ ਦੇਵਤਾ",
+    "ਲਾਲ ਕਿਤਾਬ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਸੁਝਾਏ ਗਏ ਉਪਾਅ",
+    "ਰਤਨ ਵਿਚਾਰ",
+    "ਭਾਗ 6: ਤਕਨੀਕੀ ਸਾਰਣੀਆਂ",
+    "ਵਰਗ ਕੁੰਡਲੀਆਂ",
+    "ਸ਼ਡਬਲ (ਛੇ ਕਿਸਮਾਂ ਦਾ ਬਲ)",
+    "ਭਾਵ ਬਲ (ਭਾਵ ਦੀ ਤਾਕਤ)",
+    "ਅਸ਼ਟਕਵਰਗ",
+    "ਮੈਤ੍ਰੀ ਚੱਕਰ (ਗ੍ਰਹਿ ਮੈਤ੍ਰੀ)",
+    "ਗ੍ਰਹਿ ਅਵਸਥਾ",
+    "ਕੇਪੀ ਪੱਧਤੀ (ਕ੍ਰਿਸ਼ਨਮੂਰਤੀ ਪੱਧਤੀ)",
+    "ਜੈਮਿਨੀ ਪੱਧਤੀ",
+    "ਭਾਗ 7: ਵਰਸ਼ਫਲ (ਸਾਲਾਨਾ)",
+    "ਵਰਸ਼ਫਲ (ਸਾਲਾਨਾ ਕੁੰਡਲੀ)",
+    "ਮਾਸਿਕ ਭਵਿੱਖਫਲ (ਮੁੱਦਾ ਦਸ਼ਾ) 2026"
+   ]
+  },
+  {
+   "id": "KundliBrihad-123",
+   "sha256": "dbe56761558023d2799195d2e0dc58d97b0d216d55d81b13342789698c1b8d8b",
+   "titles": [
+    "भाग 1: आधार",
+    "जन्म कुंडली सारांश",
+    "भाग 2: आपका जीवन-दर्शन",
+    "भाव विश्लेषण",
+    "भाग 3: योग एवं दोष",
+    "कुंडली में योग",
+    "दोष विश्लेषण",
+    "भाग 4: दशा फल",
+    "विंशोत्तरी दशा, जीवन काल"
+   ]
+  },
+  {
+   "id": "KundliBrihad-125",
+   "sha256": "99b791ac2df74f9ed322d8943ea39abf543bfb67f96421cfa6ae1c0aa7886267",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "భావ విశ్లేషణ",
+    "భాగం 3: యోగాలు మరియు దోషాలు",
+    "జాతకంలోని యోగాలు",
+    "దోష విశ్లేషణ",
+    "భాగం 4: దశా ఫలితాలు",
+    "వింశోత్తరి దశ: జీవన కాలాలు"
+   ]
+  },
+  {
+   "id": "KundliBrihad-127",
+   "sha256": "292379bd6f6050d41b24947fd65278269842188675a55d45f21843397d92bfdf",
+   "titles": [
+    "பகுதி 1: அடிப்படைகள்",
+    "ஜனன ஜாதகச் சுருக்கம்",
+    "பகுதி 2: உங்கள் வாழ்க்கைப் பலன்",
+    "வீடுகளின் பகுப்பாய்வு",
+    "பகுதி 3: யோகங்களும் தோஷங்களும்",
+    "ஜாதகத்தில் உள்ள யோகங்கள்",
+    "தோஷ பகுப்பாய்வு",
+    "பகுதி 4: திசா பலன்",
+    "விம்சோத்தரி திசை: வாழ்க்கைக் காலங்கள்"
+   ]
+  },
+  {
+   "id": "KundliBrihad-129",
+   "sha256": "b7d579d3e65a3dfa702f24f86fffbfe6bb5b681f4659f5fc9abbcd57b8f22312",
+   "titles": [
+    "ಭಾಗ 1: ಅಡಿಪಾಯ",
+    "ಜನ್ಮ ಜಾತಕ ಸಾರಾಂಶ",
+    "ಭಾಗ 2: ನಿಮ್ಮ ಜೀವನ ಫಲ",
+    "ಭಾವ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾಗ 3: ಯೋಗಗಳು ಮತ್ತು ದೋಷಗಳು",
+    "ಜಾತಕದಲ್ಲಿನ ಯೋಗಗಳು",
+    "ದೋಷ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾಗ 4: ದಶಾ ಫಲ",
+    "ವಿಂಶೋತ್ತರಿ ದಶೆ: ಜೀವನ ಕಾಲಗಳು"
+   ]
+  },
+  {
+   "id": "KundliBrihad-131",
+   "sha256": "ed3f12515c768fa7c40e0df34a4cdee6391eebc5146b873060e8634783c752c3",
+   "titles": [
+    "ভাগ 1: ভিত্তি",
+    "জন্মকুণ্ডলীর সারাংশ",
+    "ভাগ 2: আপনার জীবনদর্শন",
+    "ভাব বিশ্লেষণ",
+    "ভাগ 3: যোগ ও দোষ",
+    "কুণ্ডলীর যোগ",
+    "দোষ বিশ্লেষণ",
+    "ভাগ 4: দশার ফল",
+    "বিংশোত্তরী দশা: জীবনকাল"
+   ]
+  },
+  {
+   "id": "KundliBrihad-133",
+   "sha256": "130c53a01796ec68daa81814ff2bde463c608d749de349dbe0d5a3f5e9665b55",
+   "titles": [
+    "ਭਾਗ 1: ਆਧਾਰ",
+    "ਜਨਮ ਕੁੰਡਲੀ ਦਾ ਸਾਰ",
+    "ਭਾਗ 2: ਤੁਹਾਡਾ ਜੀਵਨ-ਦਰਸ਼ਨ",
+    "ਭਾਵ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਗ 3: ਯੋਗ ਅਤੇ ਦੋਸ਼",
+    "ਕੁੰਡਲੀ ਦੇ ਯੋਗ",
+    "ਦੋਸ਼ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਗ 4: ਦਸ਼ਾ ਫਲ",
+    "ਵਿੰਸ਼ੋਤਰੀ ਦਸ਼ਾ: ਜੀਵਨ ਕਾਲ"
+   ]
+  },
+  {
+   "id": "KundliBrihad-251",
+   "sha256": "d3725088c936245ef2abec62742c0748395b997d73a61c0123d96dae9e2a197b",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Avakahada Chakra (Birth Details)",
+    "Panchang at Birth",
+    "Ghata Chakra (Inauspicious Points)",
+    "Bhava Chalit (Cuspal Chart)",
+    "Part 2: Your Life Reading",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 3: Yogas & Doshas",
+    "Yogas Detected in the Chart",
+    "Doshas Detected",
+    "Part 4: Dasha (Life Periods)",
+    "Vimshottari Dasha, Life Periods",
+    "Part 5: Remedies & Guidance",
+    "Predictions by Life Area",
+    "Ishta Devata (Tutelary Deity)",
+    "Lal Kitab Analysis",
+    "Recommended Remedies",
+    "Gem Recommendation",
+    "Part 6: Technical Tables",
+    "Divisional Charts",
+    "Shadbala (Sixfold Strength)",
+    "Bhava Bala (House Strength)",
+    "Ashtakavarga",
+    "Maitri Chakra (Planetary Friendships)",
+    "Graha Avastha (Planetary States)",
+    "KP System (Krishnamurti Paddhati)",
+    "Jaimini System",
+    "Part 7: Varshaphal (Annual)",
+    "Varshaphal (Annual Horoscope)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-252",
+   "sha256": "0bebb7b8af1d5f288146a63649029b775b34a76ca68c36cd5bafe112db26ada7",
+   "titles": [
+    "भाग 1: आधार",
+    "जन्म कुंडली सारांश",
+    "ग्रह स्थिति",
+    "अवकहड़ा चक्र (जन्म विवरण)",
+    "जन्म-कालीन पंचांग",
+    "घात चक्र (अशुभ बिंदु)",
+    "भाव चलित (कस्पल कुंडली)",
+    "भाग 2: आपका जीवन-दर्शन",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ग्रह विश्लेषण",
+    "भाव विश्लेषण",
+    "भाग 3: योग एवं दोष",
+    "कुंडली में योग",
+    "दोष विश्लेषण",
+    "भाग 4: दशा फल",
+    "विंशोत्तरी दशा, जीवन काल",
+    "भाग 5: उपाय एवं मार्गदर्शन",
+    "जीवन-क्षेत्र के अनुसार भविष्यवाणी",
+    "इष्ट देवता",
+    "लाल किताब विश्लेषण",
+    "अनुशंसित उपाय",
+    "रत्न अनुशंसा",
+    "भाग 6: तकनीकी तालिकाएँ",
+    "वर्ग कुंडलियाँ",
+    "षड्बल (छह प्रकार का बल)",
+    "भाव बल (भाव की शक्ति)",
+    "अष्टकवर्ग",
+    "मैत्री चक्र (ग्रह मैत्री)",
+    "ग्रह अवस्था",
+    "केपी पद्धति (कृष्णमूर्ति पद्धति)",
+    "जैमिनी पद्धति",
+    "भाग 7: वर्षफल (वार्षिक)",
+    "वर्षफल (वार्षिक कुंडली)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-253",
+   "sha256": "daf20e3156097bf6900c89cce1a76c8a111ecbbbc18bd21b7508a98d88622b84",
+   "titles": [
+    "भाग 1: आधार",
+    "जन्म कुंडली सारांश",
+    "ग्रह स्थिति",
+    "अवकहडा चक्र (जन्म तपशील)",
+    "जन्म-कालीन पंचांग",
+    "घात चक्र (अशुभ बिंदू)",
+    "भाव चलित (कस्पल कुंडली)",
+    "भाग 2: तुमचे जीवन-दर्शन",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ग्रह विश्लेषण",
+    "स्थान विश्लेषण",
+    "भाग 3: योग व दोष",
+    "कुंडलीतील योग",
+    "दोष विश्लेषण",
+    "भाग 4: दशा फल",
+    "विंशोत्तरी दशा, जीवन काल",
+    "भाग 5: उपाय व मार्गदर्शन",
+    "जीवन-क्षेत्रानुसार भाकीत",
+    "इष्ट देवता",
+    "लाल किताब विश्लेषण",
+    "शिफारस केलेले उपाय",
+    "रत्न शिफारस",
+    "भाग 6: तांत्रिक तक्ते",
+    "वर्ग कुंडल्या",
+    "षड्बल (सहा प्रकारचे बल)",
+    "भाव बल (भाव की शक्ति)",
+    "अष्टकवर्ग",
+    "मैत्री चक्र (ग्रह मैत्री)",
+    "ग्रह अवस्था",
+    "केपी पद्धती (कृष्णमूर्ती पद्धती)",
+    "जैमिनी पद्धती",
+    "भाग 7: वर्षफल (वार्षिक)",
+    "वर्षफल (वार्षिक कुंडली)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-254",
+   "sha256": "11b3b8c5b0976aa9f79f494097623b63cb69986e5867da1fbeffd15b3d23535e",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "గ్రహ స్థితి",
+    "అవకహడ చక్రం (జన్మ వివరాలు)",
+    "జన్మ సమయ పంచాంగం",
+    "ఘాత చక్రం (అశుభ అంశాలు)",
+    "భావ చలితం (భావ సంధి చక్రం)",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "గ్రహ విశ్లేషణ",
+    "భావ విశ్లేషణ",
+    "భాగం 3: యోగాలు మరియు దోషాలు",
+    "జాతకంలోని యోగాలు",
+    "దోష విశ్లేషణ",
+    "భాగం 4: దశా ఫలితాలు",
+    "వింశోత్తరి దశ: జీవన కాలాలు",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "జీవిత రంగాల వారీగా ఫలితాలు",
+    "ఇష్ట దేవత",
+    "లాల్ కితాబ్ విశ్లేషణ",
+    "సూచించిన పరిహారాలు",
+    "రత్న సూచన",
+    "భాగం 6: సాంకేతిక పట్టికలు",
+    "వర్గ చక్రాలు",
+    "షడ్బలం (ఆరు విధాల బలం)",
+    "భావ బలం (భావాల శక్తి)",
+    "అష్టకవర్గ",
+    "మైత్రీ చక్రం (గ్రహ మైత్రి)",
+    "గ్రహ అవస్థలు",
+    "కేపీ పద్ధతి (కృష్ణమూర్తి పద్ధతి)",
+    "జైమిని పద్ధతి",
+    "భాగం 7: వర్షఫలం (వార్షిక)",
+    "వర్షఫలం (వార్షిక జాతకం)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-255",
+   "sha256": "56809df84759ce97c6d5ebcbf67d92cff8f87292dc23938288bd3de6e2e41148",
+   "titles": [
+    "பகுதி 1: அடிப்படைகள்",
+    "ஜனன ஜாதகச் சுருக்கம்",
+    "கிரக நிலை",
+    "அவகஹடா சக்கரம் (ஜனன விவரம்)",
+    "ஜனன கால பஞ்சாங்கம்",
+    "காத சக்கரம் (அசுப அம்சங்கள்)",
+    "சலித சக்கரம் (வீட்டு சந்திகள்)",
+    "பகுதி 2: உங்கள் வாழ்க்கைப் பலன்",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "கிரக பகுப்பாய்வு",
+    "வீடுகளின் பகுப்பாய்வு",
+    "பகுதி 3: யோகங்களும் தோஷங்களும்",
+    "ஜாதகத்தில் உள்ள யோகங்கள்",
+    "தோஷ பகுப்பாய்வு",
+    "பகுதி 4: திசா பலன்",
+    "விம்சோத்தரி திசை: வாழ்க்கைக் காலங்கள்",
+    "பகுதி 5: பரிகாரங்களும் வழிகாட்டலும்",
+    "வாழ்க்கைத் துறை வாரியான பலன்கள்",
+    "இஷ்ட தெய்வம்",
+    "லால் கிதாப் பகுப்பாய்வு",
+    "பரிந்துரைக்கப்பட்ட பரிகாரங்கள்",
+    "ரத்தின பரிந்துரை",
+    "பகுதி 6: தொழில்நுட்ப அட்டவணைகள்",
+    "வர்க்க சக்கரங்கள்",
+    "ஷட்பலம் (ஆறு வகை பலம்)",
+    "வீட்டு பலம்",
+    "அஷ்டகவர்க்கம்",
+    "மைத்திரி சக்கரம் (கிரக நட்பு)",
+    "கிரக அவஸ்தைகள்",
+    "கேபி முறை (கிருஷ்ணமூர்த்தி பத்ததி)",
+    "ஜைமினி முறை",
+    "பகுதி 7: வருஷ பலன் (ஆண்டு)",
+    "வருஷ பலன் (ஆண்டு ஜாதகம்)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-256",
+   "sha256": "107bc976688f901b9f2108d531aa3b2e6d2414495611a3a451e81cbe08212150",
+   "titles": [
+    "ಭಾಗ 1: ಅಡಿಪಾಯ",
+    "ಜನ್ಮ ಜಾತಕ ಸಾರಾಂಶ",
+    "ಗ್ರಹ ಸ್ಥಿತಿ",
+    "ಅವಕಹಡಾ ಚಕ್ರ (ಜನ್ಮ ವಿವರ)",
+    "ಜನನ ಕಾಲದ ಪಂಚಾಂಗ",
+    "ಘಾತ ಚಕ್ರ (ಅಶುಭ ಅಂಶಗಳು)",
+    "ಭಾವ ಚಲಿತ (ಭಾವ ಸಂಧಿ ಚಕ್ರ)",
+    "ಭಾಗ 2: ನಿಮ್ಮ ಜೀವನ ಫಲ",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ಗ್ರಹ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾವ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾಗ 3: ಯೋಗಗಳು ಮತ್ತು ದೋಷಗಳು",
+    "ಜಾತಕದಲ್ಲಿನ ಯೋಗಗಳು",
+    "ದೋಷ ವಿಶ್ಲೇಷಣೆ",
+    "ಭಾಗ 4: ದಶಾ ಫಲ",
+    "ವಿಂಶೋತ್ತರಿ ದಶೆ: ಜೀವನ ಕಾಲಗಳು",
+    "ಭಾಗ 5: ಪರಿಹಾರಗಳು ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+    "ಜೀವನ ಕ್ಷೇತ್ರವಾರು ಫಲಗಳು",
+    "ಇಷ್ಟ ದೇವತೆ",
+    "ಲಾಲ್ ಕಿತಾಬ್ ವಿಶ್ಲೇಷಣೆ",
+    "ಶಿಫಾರಸು ಮಾಡಿದ ಪರಿಹಾರಗಳು",
+    "ರತ್ನ ಶಿಫಾರಸು",
+    "ಭಾಗ 6: ತಾಂತ್ರಿಕ ಕೋಷ್ಟಕಗಳು",
+    "ವರ್ಗ ಚಕ್ರಗಳು",
+    "ಷಡ್ಬಲ (ಆರು ಬಗೆಯ ಬಲ)",
+    "ಭಾವ ಬಲ (ಭಾವಗಳ ಶಕ್ತಿ)",
+    "ಅಷ್ಟಕವರ್ಗ",
+    "ಮೈತ್ರಿ ಚಕ್ರ (ಗ್ರಹ ಮೈತ್ರಿ)",
+    "ಗ್ರಹ ಅವಸ್ಥೆಗಳು",
+    "ಕೆಪಿ ಪದ್ಧತಿ (ಕೃಷ್ಣಮೂರ್ತಿ ಪದ್ಧತಿ)",
+    "ಜೈಮಿನಿ ಪದ್ಧತಿ",
+    "ಭಾಗ 7: ವರ್ಷಫಲ (ವಾರ್ಷಿಕ)",
+    "ವರ್ಷಫಲ (ವಾರ್ಷಿಕ ಜಾತಕ)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-257",
+   "sha256": "464651b9f5a5d588643d0575137a332a6b440ff77e60f8de770468f421d4a879",
+   "titles": [
+    "ഭാഗം 1: അടിസ്ഥാനം",
+    "ജന്മജാതക സംഗ്രഹം",
+    "ഗ്രഹസ്ഥിതി",
+    "അവകഹഡ ചക്രം (ജനന വിവരങ്ങൾ)",
+    "ജനനസമയത്തെ പഞ്ചാംഗം",
+    "ഘാത ചക്രം (അശുഭ ഘടകങ്ങൾ)",
+    "ഭാവ ചലിതം (ഭാവസന്ധി ചക്രം)",
+    "ഭാഗം 2: നിങ്ങളുടെ ജീവിതഫലം",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ഗ്രഹ വിശകലനം",
+    "ഭാവ വിശകലനം",
+    "ഭാഗം 3: യോഗങ്ങളും ദോഷങ്ങളും",
+    "ജാതകത്തിലെ യോഗങ്ങൾ",
+    "ദോഷ വിശകലനം",
+    "ഭാഗം 4: ദശാഫലം",
+    "വിംശോത്തരി ദശ: ജീവിതകാലങ്ങൾ",
+    "ഭാഗം 5: പരിഹാരങ്ങളും മാർഗനിർദ്ദേശവും",
+    "ജീവിതമേഖല തിരിച്ചുള്ള ഫലങ്ങൾ",
+    "ഇഷ്ടദേവത",
+    "ലാൽ കിതാബ് വിശകലനം",
+    "നിർദ്ദേശിക്കുന്ന പരിഹാരങ്ങൾ",
+    "രത്ന നിർദ്ദേശം",
+    "ഭാഗം 6: സാങ്കേതിക പട്ടികകൾ",
+    "വർഗ ചക്രങ്ങൾ",
+    "ഷഡ്ബലം (ആറുതരം ബലം)",
+    "ഭാവബലം (ഭാവങ്ങളുടെ ശക്തി)",
+    "അഷ്ടകവർഗം",
+    "മൈത്രി ചക്രം (ഗ്രഹമൈത്രി)",
+    "ഗ്രഹാവസ്ഥകൾ",
+    "കെപി പദ്ധതി (കൃഷ്ണമൂർത്തി പദ്ധതി)",
+    "ജൈമിനി പദ്ധതി",
+    "ഭാഗം 7: വർഷഫലം (വാർഷികം)",
+    "വർഷഫലം (വാർഷിക ജാതകം)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-258",
+   "sha256": "f8022e80ced4383a1b56b29f92d552cb10f7a6b52d047b84fe61fb808a02558e",
+   "titles": [
+    "ભાગ 1: આધાર",
+    "જન્મ કુંડળી સારાંશ",
+    "ગ્રહ સ્થિતિ",
+    "અવકહડા ચક્ર (જન્મ વિગત)",
+    "જન્મ સમયનું પંચાંગ",
+    "ઘાત ચક્ર (અશુભ બિંદુઓ)",
+    "ભાવ ચલિત (ભાવ-સંધિ કુંડળી)",
+    "ભાગ 2: આપનું જીવન-દર્શન",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ગ્રહ વિશ્લેષણ",
+    "ભાવ વિશ્લેષણ",
+    "ભાગ 3: યોગ અને દોષ",
+    "કુંડળીમાં યોગ",
+    "દોષ વિશ્લેષણ",
+    "ભાગ 4: દશા ફળ",
+    "વિંશોત્તરી દશા: જીવનકાળ",
+    "ભાગ 5: ઉપાય અને માર્ગદર્શન",
+    "જીવનનાં ક્ષેત્રો અનુસાર ભવિષ્યકથન",
+    "ઇષ્ટ દેવતા",
+    "લાલ કિતાબ વિશ્લેષણ",
+    "સૂચવેલા ઉપાયો",
+    "રત્ન ભલામણ",
+    "ભાગ 6: તકનીકી કોષ્ટકો",
+    "વર્ગ કુંડળીઓ",
+    "ષડ્બળ (છ પ્રકારનું બળ)",
+    "ભાવ બળ (ભાવની શક્તિ)",
+    "અષ્ટકવર્ગ",
+    "મૈત્રી ચક્ર (ગ્રહ મૈત્રી)",
+    "ગ્રહ અવસ્થા",
+    "કેપી પદ્ધતિ (કૃષ્ણમૂર્તિ પદ્ધતિ)",
+    "જૈમિની પદ્ધતિ",
+    "ભાગ 7: વર્ષફળ (વાર્ષિક)",
+    "વર્ષફળ (વાર્ષિક કુંડળી)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-259",
+   "sha256": "13aed69ab7db4f286eb7778568c58cf00eac2eada96838d23ffb27c791250758",
+   "titles": [
+    "ভাগ 1: ভিত্তি",
+    "জন্মকুণ্ডলীর সারাংশ",
+    "গ্রহের অবস্থান",
+    "অবকহড়া চক্র (জন্মের বিবরণ)",
+    "জন্মকালীন পঞ্জিকা",
+    "ঘাত চক্র (অশুভ বিন্দু)",
+    "ভাব চলিত (ভাবসন্ধি কুণ্ডলী)",
+    "ভাগ 2: আপনার জীবনদর্শন",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "গ্রহ বিশ্লেষণ",
+    "ভাব বিশ্লেষণ",
+    "ভাগ 3: যোগ ও দোষ",
+    "কুণ্ডলীর যোগ",
+    "দোষ বিশ্লেষণ",
+    "ভাগ 4: দশার ফল",
+    "বিংশোত্তরী দশা: জীবনকাল",
+    "ভাগ 5: প্রতিকার ও পথনির্দেশ",
+    "জীবনের ক্ষেত্র অনুযায়ী ভবিষ্যফল",
+    "ইষ্টদেবতা",
+    "লাল কিতাব বিশ্লেষণ",
+    "প্রস্তাবিত প্রতিকার",
+    "রত্ন বিচার",
+    "ভাগ 6: প্রযুক্তিগত তালিকা",
+    "বর্গ কুণ্ডলী",
+    "ষড়বল (ছয় প্রকারের বল)",
+    "ভাব বল (ভাবের শক্তি)",
+    "অষ্টকবর্গ",
+    "মৈত্রী চক্র (গ্রহ মৈত্রী)",
+    "গ্রহের অবস্থা",
+    "কেপি পদ্ধতি (কৃষ্ণমূর্তি পদ্ধতি)",
+    "জৈমিনি পদ্ধতি",
+    "ভাগ 7: বর্ষফল (বার্ষিক)",
+    "বর্ষফল (বার্ষিক কুণ্ডলী)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-260",
+   "sha256": "061091c92c7d266c2dd9b0d8b7ad5f46ac564d0f5615cab8811edd33db741745",
+   "titles": [
+    "ਭਾਗ 1: ਆਧਾਰ",
+    "ਜਨਮ ਕੁੰਡਲੀ ਦਾ ਸਾਰ",
+    "ਗ੍ਰਹਿ ਸਥਿਤੀ",
+    "ਅਵਕਹੜਾ ਚੱਕਰ (ਜਨਮ ਦਾ ਵੇਰਵਾ)",
+    "ਜਨਮ ਵੇਲੇ ਦਾ ਪੰਚਾਂਗ",
+    "ਘਾਤ ਚੱਕਰ (ਅਸ਼ੁਭ ਬਿੰਦੂ)",
+    "ਭਾਵ ਚਲਿਤ (ਭਾਵ-ਸੰਧੀ ਕੁੰਡਲੀ)",
+    "ਭਾਗ 2: ਤੁਹਾਡਾ ਜੀਵਨ-ਦਰਸ਼ਨ",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ਗ੍ਰਹਿ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਵ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਗ 3: ਯੋਗ ਅਤੇ ਦੋਸ਼",
+    "ਕੁੰਡਲੀ ਦੇ ਯੋਗ",
+    "ਦੋਸ਼ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਭਾਗ 4: ਦਸ਼ਾ ਫਲ",
+    "ਵਿੰਸ਼ੋਤਰੀ ਦਸ਼ਾ: ਜੀਵਨ ਕਾਲ",
+    "ਭਾਗ 5: ਉਪਾਅ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ",
+    "ਜੀਵਨ ਦੇ ਖੇਤਰਾਂ ਅਨੁਸਾਰ ਭਵਿੱਖਫਲ",
+    "ਇਸ਼ਟ ਦੇਵਤਾ",
+    "ਲਾਲ ਕਿਤਾਬ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "ਸੁਝਾਏ ਗਏ ਉਪਾਅ",
+    "ਰਤਨ ਵਿਚਾਰ",
+    "ਭਾਗ 6: ਤਕਨੀਕੀ ਸਾਰਣੀਆਂ",
+    "ਵਰਗ ਕੁੰਡਲੀਆਂ",
+    "ਸ਼ਡਬਲ (ਛੇ ਕਿਸਮਾਂ ਦਾ ਬਲ)",
+    "ਭਾਵ ਬਲ (ਭਾਵ ਦੀ ਤਾਕਤ)",
+    "ਅਸ਼ਟਕਵਰਗ",
+    "ਮੈਤ੍ਰੀ ਚੱਕਰ (ਗ੍ਰਹਿ ਮੈਤ੍ਰੀ)",
+    "ਗ੍ਰਹਿ ਅਵਸਥਾ",
+    "ਕੇਪੀ ਪੱਧਤੀ (ਕ੍ਰਿਸ਼ਨਮੂਰਤੀ ਪੱਧਤੀ)",
+    "ਜੈਮਿਨੀ ਪੱਧਤੀ",
+    "ਭਾਗ 7: ਵਰਸ਼ਫਲ (ਸਾਲਾਨਾ)",
+    "ਵਰਸ਼ਫਲ (ਸਾਲਾਨਾ ਕੁੰਡਲੀ)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-261",
+   "sha256": "d8ad0ecb219019081404a74e3785e210473b188aeea9ed61253dac46701e387d",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Avakahada Chakra (Birth Details)",
+    "Panchang at Birth",
+    "Ghata Chakra (Inauspicious Points)",
+    "Bhava Chalit (Cuspal Chart)",
+    "Part 2: Your Life Reading",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 3: Yogas & Doshas",
+    "Yogas Detected in the Chart",
+    "Doshas Detected",
+    "Part 4: Dasha (Life Periods)",
+    "Vimshottari Dasha, Life Periods",
+    "Part 5: Remedies & Guidance",
+    "Predictions by Life Area",
+    "Ishta Devata (Tutelary Deity)",
+    "Lal Kitab Analysis",
+    "Recommended Remedies",
+    "Gem Recommendation",
+    "Part 6: Technical Tables",
+    "Divisional Charts",
+    "Shadbala (Sixfold Strength)",
+    "Bhava Bala (House Strength)",
+    "Ashtakavarga",
+    "Maitri Chakra (Planetary Friendships)",
+    "Graha Avastha (Planetary States)",
+    "KP System (Krishnamurti Paddhati)",
+    "Jaimini System",
+    "Part 7: Varshaphal (Annual)",
+    "Varshaphal (Annual Horoscope)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-262",
+   "sha256": "c7f38a1d5b71b94f961648a57be392ae454125e007057b9d0bbbbcd764ee8fec",
+   "titles": [
+    "भाग 1: आधार",
+    "जन्म कुंडली सारांश",
+    "ग्रह स्थिति",
+    "अवकहड़ा चक्र (जन्म विवरण)",
+    "जन्म-कालीन पंचांग",
+    "घात चक्र (अशुभ बिंदु)",
+    "भाव चलित (कस्पल कुंडली)",
+    "भाग 2: आपका जीवन-दर्शन",
+    "Detailed Prediction",
+    "Lagna (Ascendant)",
+    "ग्रह विश्लेषण",
+    "भाव विश्लेषण",
+    "भाग 3: योग एवं दोष",
+    "कुंडली में योग",
+    "दोष विश्लेषण",
+    "भाग 4: दशा फल",
+    "विंशोत्तरी दशा, जीवन काल",
+    "भाग 5: उपाय एवं मार्गदर्शन",
+    "जीवन-क्षेत्र के अनुसार भविष्यवाणी",
+    "इष्ट देवता",
+    "लाल किताब विश्लेषण",
+    "अनुशंसित उपाय",
+    "रत्न अनुशंसा",
+    "भाग 6: तकनीकी तालिकाएँ",
+    "वर्ग कुंडलियाँ",
+    "षड्बल (छह प्रकार का बल)",
+    "भाव बल (भाव की शक्ति)",
+    "अष्टकवर्ग",
+    "मैत्री चक्र (ग्रह मैत्री)",
+    "ग्रह अवस्था",
+    "केपी पद्धति (कृष्णमूर्ति पद्धति)",
+    "जैमिनी पद्धति",
+    "भाग 7: वर्षफल (वार्षिक)",
+    "वर्षफल (वार्षिक कुंडली)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-352",
+   "sha256": "9db6981214dd5f514fe33273110a653c0e98ef4adedcf1b8315b552b39992785",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis",
+    "Part 3: Yogas & Doshas",
+    "Rajyoga Strength & Golden Periods",
+    "Part 6: Technical Tables",
+    "KP System (Krishnamurti Paddhati)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-353",
+   "sha256": "156d149a87ef41c822cec0d0be145bab8f479119f8d5baeca0ccbd39aa24727f",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis",
+    "Part 6: Technical Tables",
+    "Shadbala (Sixfold Strength)",
+    "KP System (Krishnamurti Paddhati)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-356",
+   "sha256": "19ca1e8b6969511361370afec48431cd4635b958a8e3df8c266320436e3b14e0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-366",
+   "sha256": "38ef5a274a09af342dbe8b876a4efe88778e8b0bc1c2dd16cfd1cd6920eebb69",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-369",
+   "sha256": "19ca1e8b6969511361370afec48431cd4635b958a8e3df8c266320436e3b14e0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-379",
+   "sha256": "4cd882cb51de12e77281f92985158d0087538c9c84c4ea0a9bb17896f3292548",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-389",
+   "sha256": "834bd02102ed96a6eb20ae5cbb942752fda55819c5bdc23e482592c9f43054ae",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-399",
+   "sha256": "df5bfdecfb8a6fe191854fa65849002e73c1b26e17d90ff811017ebd56ee17d0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-409",
+   "sha256": "fbd9bf81ac2e0b989d49e6db1bd92137550c3191366b4584ccdb88343ee3db50",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-418",
+   "sha256": "822aaada7003872cf738dad1473141df8a11b2e672903450b82d09cb7fe94a22",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-420",
+   "sha256": "5fb64732c9b752d56b74120b9d058c2a8243969916cbbd9d4b414ac5d1de176f",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-423",
+   "sha256": "5fb64732c9b752d56b74120b9d058c2a8243969916cbbd9d4b414ac5d1de176f",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-425",
+   "sha256": "19ca1e8b6969511361370afec48431cd4635b958a8e3df8c266320436e3b14e0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-427",
+   "sha256": "0b47e87018a08c2a8e43acd45eff7608ebf00db99f100e3e2288adf02aae2d21",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-430",
+   "sha256": "8c8be9cb3f3640d3b80cf5b37c85e888dd771471bf5d81681e02e274ebb5ef59",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-432",
+   "sha256": "2ba8641e9c5abee605bd20b2feb2465d5cae92b928ef59dc59ec498847b9ec10",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-434",
+   "sha256": "2bea39cf2d238466d339884d9db0e45c5b815059847449e89f0d7ee2fe0e50f6",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-437",
+   "sha256": "1b756541b46230a9d6b91d5d31f30a8832521b397ac72e76961f0f2b450e2e1c",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-443",
+   "sha256": "f813e02bad8f50d32c60cf254dc5768a9bf194ae1e16f1c92754304fe47092f0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies",
+    "Part 6: Technical Tables",
+    "Maitri Chakra (Planetary Friendships)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-449",
+   "sha256": "a747633cf03fbccb7cef89fe45d4fbf9e482164ae4a82a139dda1036690005cd",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "గ్రహ విశ్లేషణ",
+    "భావ విశ్లేషణ",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "సూచించిన పరిహారాలు",
+    "భాగం 6: సాంకేతిక పట్టికలు",
+    "మైత్రీ చక్రం (గ్రహ మైత్రి)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-455",
+   "sha256": "48b3f5544ce43578bb29991f4cea4dd14ecfb31c719269e1a8d01f15c8d50272",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies",
+    "Part 6: Technical Tables",
+    "Maitri Chakra (Planetary Friendships)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-461",
+   "sha256": "91aacda93cfdb20df72aaacd5ef0705c5d644d382f79a63e7459973d67935563",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "గ్రహ విశ్లేషణ",
+    "భావ విశ్లేషణ",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "సూచించిన పరిహారాలు",
+    "భాగం 6: సాంకేతిక పట్టికలు",
+    "మైత్రీ చక్రం (గ్రహ మైత్రి)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-467",
+   "sha256": "e51e1be82c36e8bb6e950d3113f3353cb03b2f16de54b6a3b510c2ed0a341b78",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies",
+    "Part 6: Technical Tables",
+    "Maitri Chakra (Planetary Friendships)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-473",
+   "sha256": "805e950cc300beb10b3c5ab8cf32213dc729bbf52ff6c5951f01df4505f38b53",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "గ్రహ విశ్లేషణ",
+    "భావ విశ్లేషణ",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "సూచించిన పరిహారాలు",
+    "భాగం 6: సాంకేతిక పట్టికలు",
+    "మైత్రీ చక్రం (గ్రహ మైత్రి)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-479",
+   "sha256": "0e5402e6d59e8b2e81e137bc4bd2f416be2d2bbbe0e98c226c3ec51235c20d04",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis",
+    "House Analysis",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies",
+    "Part 6: Technical Tables",
+    "Maitri Chakra (Planetary Friendships)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-485",
+   "sha256": "3bcb53cf9d9316bac1cb18a0d396e9316fdc8cf4e843a68c41c72befb1e87411",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "భాగం 2: మీ జీవన ఫలితాలు",
+    "గ్రహ విశ్లేషణ",
+    "భావ విశ్లేషణ",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "సూచించిన పరిహారాలు",
+    "భాగం 6: సాంకేతిక పట్టికలు",
+    "మైత్రీ చక్రం (గ్రహ మైత్రి)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-486",
+   "sha256": "ed67d0229ff2175b087b2b8fe7548a9635fd02575f2c212ff6b97de02d18a192",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-487",
+   "sha256": "1d66d793faa79c376cc3a921c57a1a6bb43d2852853c97764854c56ec7bc6265",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-488",
+   "sha256": "0bd487da3e7ba43db975a0651048705320129e5db409bb3f8f5b756ea047cf5f",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-489",
+   "sha256": "d33b422d085c7b7c5dd40f7ef651ca5cee9acbb6523c2921242efb9e8878a43a",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-490",
+   "sha256": "6bcc7a3a2ca8a697e34eecd9bada4ce7244c8cfaa8cde4a2856335d5142eed6e",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-491",
+   "sha256": "252663ca9a08dff4af9e6f7c20728029a3c856595d49e5dec92d7bd8c03815f0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-492",
+   "sha256": "828b626fa3e41e3a7ea14aa2e359aa17c0792e876e1fdbd86f490d5d30987efa",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-493",
+   "sha256": "1ce2fd8b37fa99eed47d040677e437418737f7ec9e0c7b1cc6f0360fbfd34936",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-494",
+   "sha256": "8f603e5a18d9074a175629363803ae5bf1b5b29fe19fc616f1f64a2767515f26",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Recommended Remedies"
+   ]
+  },
+  {
+   "id": "KundliBrihad-495",
+   "sha256": "ef01b9a7081a2fe2f5bd552bb9496d79d3185b4f7b748842ccdf69aa1110750e",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 6: Technical Tables",
+    "Maitri Chakra (Planetary Friendships)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-496",
+   "sha256": "8069277ca79d4886ebb46ed584295c0588f30adcbbbba8ef040f1a43026a78ea",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 3: Yogas & Doshas",
+    "Rajyoga Strength & Golden Periods"
+   ]
+  },
+  {
+   "id": "KundliBrihad-497",
+   "sha256": "7796c3b3d003c188144ac6262e3b5287a687fe1c1b313ea66722c6d75bab05a6",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 3: Yogas & Doshas",
+    "Rajyoga Strength & Golden Periods"
+   ]
+  },
+  {
+   "id": "KundliBrihad-498",
+   "sha256": "571fd2d2b8dec01b6ec5b4552afb47e448dac75efb8bf9755c43a50672db3029",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 3: Yogas & Doshas",
+    "Rajyoga Strength & Golden Periods"
+   ]
+  },
+  {
+   "id": "KundliBrihad-499",
+   "sha256": "8beef07dbf3c8fe44f980110099caa0eaaff5d7306141ebc3ca013c59722b21a",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Ishta Devata (Tutelary Deity)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-500",
+   "sha256": "7223f1241b53904ca7b3ad09e18b1f107fe0474cef3b1917df1bac81c399ebc7",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 5: Remedies & Guidance",
+    "Ishta Devata (Tutelary Deity)"
+   ]
+  },
+  {
+   "id": "KundliBrihad-503",
+   "sha256": "67fa16b836fed97a6f4ddcd6bf845758b078e5465b469b915d20af7a8f861e52",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Avakahada Chakra (Birth Details)",
+    "Panchang at Birth",
+    "Part 5: Remedies & Guidance",
+    "Gem Recommendation"
+   ]
+  },
+  {
+   "id": "KundliBrihad-506",
+   "sha256": "0bf177cfa963a22e2b620dbd0155eb13cd9258b7da0006b1a5d48e6ab478177c",
+   "titles": [
+    "भाग 1: आधार",
+    "जन्म कुंडली सारांश",
+    "अवकहड़ा चक्र (जन्म विवरण)",
+    "जन्म-कालीन पंचांग",
+    "भाग 5: उपाय एवं मार्गदर्शन",
+    "रत्न अनुशंसा"
+   ]
+  },
+  {
+   "id": "KundliBrihad-509",
+   "sha256": "278f1a90f7d6c99b8ba36eee7b13702effc52a29476132af40029492a827bf2e",
+   "titles": [
+    "भाग 1: आधार",
+    "जन्म कुंडली सारांश",
+    "अवकहडा चक्र (जन्म तपशील)",
+    "जन्म-कालीन पंचांग",
+    "भाग 5: उपाय व मार्गदर्शन",
+    "रत्न शिफारस"
+   ]
+  },
+  {
+   "id": "KundliBrihad-512",
+   "sha256": "500990c3f2176d5e44190d981547cd4281e192877d8fd8494b830ffb184b69af",
+   "titles": [
+    "భాగం 1: పునాదులు",
+    "జన్మ జాతక సారాంశం",
+    "అవకహడ చక్రం (జన్మ వివరాలు)",
+    "జన్మ సమయ పంచాంగం",
+    "భాగం 5: పరిహారాలు మరియు మార్గదర్శనం",
+    "రత్న సూచన"
+   ]
+  },
+  {
+   "id": "KundliBrihad-515",
+   "sha256": "9d945a6d488cd083c37ba0297f60a5dc92597ba01e3955b11bf7d6e7917adf83",
+   "titles": [
+    "பகுதி 1: அடிப்படைகள்",
+    "ஜனன ஜாதகச் சுருக்கம்",
+    "அவகஹடா சக்கரம் (ஜனன விவரம்)",
+    "ஜனன கால பஞ்சாங்கம்",
+    "பகுதி 5: பரிகாரங்களும் வழிகாட்டலும்",
+    "ரத்தின பரிந்துரை"
+   ]
+  },
+  {
+   "id": "KundliBrihad-518",
+   "sha256": "b51e7248a8b06fbcf4ee5e8e3df8e7ecbb99cd3ca5793334a15e8b67af2697f0",
+   "titles": [
+    "ಭಾಗ 1: ಅಡಿಪಾಯ",
+    "ಜನ್ಮ ಜಾತಕ ಸಾರಾಂಶ",
+    "ಅವಕಹಡಾ ಚಕ್ರ (ಜನ್ಮ ವಿವರ)",
+    "ಜನನ ಕಾಲದ ಪಂಚಾಂಗ",
+    "ಭಾಗ 5: ಪರಿಹಾರಗಳು ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+    "ರತ್ನ ಶಿಫಾರಸು"
+   ]
+  },
+  {
+   "id": "KundliBrihad-521",
+   "sha256": "89bb8e7799c01e85b06467053dc4852624072225e2fb2f887026e08cb0e08396",
+   "titles": [
+    "ഭാഗം 1: അടിസ്ഥാനം",
+    "ജന്മജാതക സംഗ്രഹം",
+    "അവകഹഡ ചക്രം (ജനന വിവരങ്ങൾ)",
+    "ജനനസമയത്തെ പഞ്ചാംഗം",
+    "ഭാഗം 5: പരിഹാരങ്ങളും മാർഗനിർദ്ദേശവും",
+    "രത്ന നിർദ്ദേശം"
+   ]
+  },
+  {
+   "id": "KundliBrihad-524",
+   "sha256": "e978bd25e3462ff265e8c92ba79be3e505b131b7dd3c66f8999facac9e867d28",
+   "titles": [
+    "ભાગ 1: આધાર",
+    "જન્મ કુંડળી સારાંશ",
+    "અવકહડા ચક્ર (જન્મ વિગત)",
+    "જન્મ સમયનું પંચાંગ",
+    "ભાગ 5: ઉપાય અને માર્ગદર્શન",
+    "રત્ન ભલામણ"
+   ]
+  },
+  {
+   "id": "KundliBrihad-527",
+   "sha256": "3bb1d6679b4d624f3f6b226313acfd88739d62e41bc227fe3c94775c37de3a28",
+   "titles": [
+    "ভাগ 1: ভিত্তি",
+    "জন্মকুণ্ডলীর সারাংশ",
+    "অবকহড়া চক্র (জন্মের বিবরণ)",
+    "জন্মকালীন পঞ্জিকা",
+    "ভাগ 5: প্রতিকার ও পথনির্দেশ",
+    "রত্ন বিচার"
+   ]
+  },
+  {
+   "id": "KundliBrihad-530",
+   "sha256": "7f527076ab61a0237943239a28126cba2532fa6f82c841f14adaa4f530bfeb40",
+   "titles": [
+    "ਭਾਗ 1: ਆਧਾਰ",
+    "ਜਨਮ ਕੁੰਡਲੀ ਦਾ ਸਾਰ",
+    "ਅਵਕਹੜਾ ਚੱਕਰ (ਜਨਮ ਦਾ ਵੇਰਵਾ)",
+    "ਜਨਮ ਵੇਲੇ ਦਾ ਪੰਚਾਂਗ",
+    "ਭਾਗ 5: ਉਪਾਅ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ",
+    "ਰਤਨ ਵਿਚਾਰ"
+   ]
+  },
+  {
+   "id": "KundliBrihad-537",
+   "sha256": "f45fc9e16e984e8aa450d6ba9095688025149e1670e87dae48e971db5fe68bb3",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-538",
+   "sha256": "19ca1e8b6969511361370afec48431cd4635b958a8e3df8c266320436e3b14e0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-539",
+   "sha256": "f45fc9e16e984e8aa450d6ba9095688025149e1670e87dae48e971db5fe68bb3",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-561",
+   "sha256": "19ca1e8b6969511361370afec48431cd4635b958a8e3df8c266320436e3b14e0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-562",
+   "sha256": "ede64f9157c1611401a2c31471c3a926b5f763a5954e0093a2a68b5cc40db03d",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis"
+   ]
+  },
+  {
+   "id": "KundliBrihad-563",
+   "sha256": "ede64f9157c1611401a2c31471c3a926b5f763a5954e0093a2a68b5cc40db03d",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis"
+   ]
+  },
+  {
+   "id": "KundliBrihad-564",
+   "sha256": "19ca1e8b6969511361370afec48431cd4635b958a8e3df8c266320436e3b14e0",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary"
+   ]
+  },
+  {
+   "id": "KundliBrihad-568",
+   "sha256": "7b9aea34b3bac7612a6c9af366ebaec66403e333696821cf37b692ad802a7e2e",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Planetary Positions",
+    "Part 2: Your Life Reading",
+    "Planetary Analysis"
+   ]
+  },
+  {
+   "id": "KundliBrihad-569",
+   "sha256": "5e12ed5d3d50da33f1e1eae9e99ae617e0764cb557882bf11b0cafa72a55b061",
+   "titles": [
+    "Part 1: Foundations",
+    "Birth Chart Summary",
+    "Part 6: Technical Tables",
+    "Ashtakavarga",
+    "KP System (Krishnamurti Paddhati)"
+   ]
+  }
+ ]
+}

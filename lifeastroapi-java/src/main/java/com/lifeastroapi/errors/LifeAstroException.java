@@ -21,8 +21,11 @@ import java.time.Duration;
 public class LifeAstroException extends RuntimeException {
     private static final long serialVersionUID = 1L;
 
+    /** The machine-readable error code. */
     private final String code;
+    /** The HTTP status, 0 for network failures. */
     private final int status;
+    /** The API request id. */
     private final String requestId;
     private final transient JsonNode body;
 
