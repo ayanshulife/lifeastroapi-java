@@ -1,6 +1,7 @@
 package com.lifeastroapi.errors;
 
 import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.node.TextNode;
 import java.time.Duration;
 
 /**
@@ -125,6 +126,33 @@ public class LifeAstroException extends RuntimeException {
         if (requestId == null) {
             requestId = headerRequestId;
         }
+        return build(status, message, code, requestId, body, retryAfter);
+    }
+
+    /**
+     * The exception for a response whose body is not JSON: it did not come from the API (an HTML
+     * page from a proxy, firewall or CDN in between). The same class per status as
+     * {@link #fromResponse}, with code {@code non_json_response}.
+     *
+     * @param status          the HTTP status
+     * @param text            the body as text
+     * @param retryAfter      the {@code Retry-After} wait, or null
+     * @param headerRequestId the {@code X-Request-ID} header, or null
+     * @return the exception to throw
+     */
+    public static LifeAstroException nonJson(int status, String text, Duration retryAfter,
+            String headerRequestId) {
+        String snippet = text.replaceAll("\\s+", " ").trim();
+        if (snippet.length() > 120) {
+            snippet = snippet.substring(0, 120);
+        }
+        String message = "The response did not come from the API as JSON (HTTP " + status + "). "
+                + "A proxy, firewall or CDN in between may have answered. Body starts: " + snippet;
+        return build(status, message, "non_json_response", headerRequestId, TextNode.valueOf(text), retryAfter);
+    }
+
+    private static LifeAstroException build(int status, String message, String code, String requestId,
+            JsonNode body, Duration retryAfter) {
         switch (status) {
             case 400:
                 return new BadRequestException(message, code, status, requestId, body);

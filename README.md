@@ -325,6 +325,10 @@ try {
 | `LifeAstroConnectionException` | no HTTP response (network failure; code `aborted` when the thread was interrupted) |
 | `LifeAstroTimeoutException` | the call took longer than the timeout (code `timeout`) |
 
+A response that is not JSON (an HTML page from a proxy or firewall in between, for example) throws the
+exception of its status with code `non_json_response`; the message carries the HTTP status and the start of
+the body.
+
 All extend `LifeAstroException` (a `RuntimeException`). 408, 425, 429, 500, 502, 503, 504,
 network errors and timeouts are retried first (exponential backoff from 0.5 s up to 8 s with
 jitter, or the `Retry-After` wait up to 30 s), up to `maxRetries` times. Other 4xx are not
@@ -395,6 +399,9 @@ or in `application.properties`:
 lifeastroapi.api-key=${LIFEASTRO_API_KEY}
 lifeastroapi.timeout=30s
 ```
+
+`${LIFEASTRO_API_KEY}` must be set in the environment (or your secrets store) before the application starts.
+Without it Spring stops at startup with `Could not resolve placeholder 'LIFEASTRO_API_KEY'`.
 
 Then inject it anywhere:
 

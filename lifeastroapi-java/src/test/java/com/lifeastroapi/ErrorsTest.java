@@ -102,8 +102,10 @@ class ErrorsTest {
     @Test
     void defaultCodesWhenTheBodyHasNoError() {
         LifeAstroException e = fail(502, "<html>bad gateway</html>", Map.of("X-Request-ID", "hdr_1"));
-        assertEquals("internal_error", e.code());
-        assertEquals("HTTP 502", e.getMessage());
+        assertEquals("non_json_response", e.code());
+        assertEquals(ServerException.class, e.getClass());
+        assertTrue(e.getMessage().contains("HTTP 502"), e.getMessage());
+        assertTrue(e.getMessage().contains("<html>bad gateway</html>"), e.getMessage());
         assertEquals("hdr_1", e.requestId());
         assertEquals("bad gateway", e.body().asText().replaceAll("</?html>", ""));
         assertEquals("bad_request", fail(409, "{}", Map.of()).code());

@@ -2,11 +2,13 @@ package com.lifeastroapi;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.lifeastroapi.StubServer.Reply;
+import com.lifeastroapi.errors.LifeAstroException;
 import com.lifeastroapi.params.ChartPlanetParams;
 import com.lifeastroapi.params.PanchangTithiParams;
 import java.io.ByteArrayOutputStream;
@@ -157,13 +159,12 @@ class TransportTest {
     }
 
     @Test
-    void returnsANonJsonSuccessBodyAsText() {
+    void rejectsANonJsonSuccessBody() {
         stub.respond(new Reply(200, "plain text".getBytes(StandardCharsets.UTF_8), Map.of("Content-Type", "text/plain"), 0));
         try (LifeAstro client = stub.client().build()) {
-            JsonNode res = client.request("/v1/text");
-            assertTrue(res.isTextual());
-            assertEquals("plain text", res.asText());
-            assertEquals("plain text", client.request("/v1/text", null, String.class));
+            LifeAstroException e = assertThrows(LifeAstroException.class, () -> client.request("/v1/text"));
+            assertEquals("non_json_response", e.code());
+            assertEquals(200, e.status());
         }
     }
 

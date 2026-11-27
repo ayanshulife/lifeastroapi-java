@@ -6,7 +6,6 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.ObjectReader;
 import com.fasterxml.jackson.databind.node.NullNode;
-import com.fasterxml.jackson.databind.node.TextNode;
 import com.lifeastroapi.errors.LifeAstroConnectionException;
 import com.lifeastroapi.errors.LifeAstroException;
 import com.lifeastroapi.errors.LifeAstroTimeoutException;
@@ -286,15 +285,23 @@ final class HttpCore {
         }
         int status = response.statusCode();
         HttpHeaders headers = response.headers();
-        JsonNode body = decode(response.body(), headers);
+        byte[] bytes = bodyBytes(response.body(), headers);
+        JsonNode body = decode(bytes);
+        // Not JSON: the answer did not come from the API (a proxy, firewall or CDN page).
+        String nonJson = body == null && bytes.length > 0 ? new String(bytes, StandardCharsets.UTF_8) : null;
         String headerRequestId = headers.firstValue("x-request-id").filter(s -> !s.isEmpty()).orElse(null);
         if (status >= 200 && status < 300) {
             emit(call, status, headers);
+            if (nonJson != null) {
+                return Step.fail(LifeAstroException.nonJson(status, nonJson, null, headerRequestId));
+            }
             JsonNode value = call.options.isRaw() ? body : unwrap(body);
             return Step.done(value, body, status, headerRequestId);
         }
         Duration retryAfter = parseRetryAfter(headers.firstValue("retry-after").orElse(null), Instant.now());
-        LifeAstroException error = LifeAstroException.fromResponse(status, body, retryAfter, headerRequestId);
+        LifeAstroException error = nonJson != null
+                ? LifeAstroException.nonJson(status, nonJson, retryAfter, headerRequestId)
+                : LifeAstroException.fromResponse(status, body, retryAfter, headerRequestId);
         if (RETRYABLE_STATUS.contains(status) && attempt < maxRetries) {
             return Step.retry(backoffMs(attempt, retryAfter));
         }
@@ -353,20 +360,27 @@ final class HttpCore {
         }
     }
 
-    private JsonNode decode(byte[] raw, HttpHeaders headers) {
+    private static byte[] bodyBytes(byte[] raw, HttpHeaders headers) {
         if (raw == null || raw.length == 0) {
+            return new byte[0];
+        }
+        return decompress(raw, headers.firstValue("content-encoding").orElse(""));
+    }
+
+    /** The parsed body; null when it is empty or not JSON. */
+    private JsonNode decode(byte[] bytes) {
+        if (bytes.length == 0) {
             return null;
         }
-        byte[] bytes = decompress(raw, headers.firstValue("content-encoding").orElse(""));
         try {
             JsonNode node = reader.readTree(bytes);
             if (node != null && !node.isMissingNode()) {
                 return node;
             }
         } catch (IOException e) {
-            // Not JSON: hand the text back, as the Node.js SDK does.
+            // Not JSON.
         }
-        return TextNode.valueOf(new String(bytes, StandardCharsets.UTF_8));
+        return null;
     }
 
     private static byte[] decompress(byte[] raw, String encoding) {
