@@ -349,15 +349,6 @@ public final class NumerologyAsync {
     }
 
     /**
-     * Like {@link #full(NumerologyFullParams)} with no parameters set.
-     *
-     * @return the response JSON, when it arrives
-     */
-    public CompletableFuture<JsonNode> full() {
-        return full(NumerologyFullParams.builder().build(), JsonNode.class, null);
-    }
-
-    /**
      * Compute the Personal Year, Personal Month, and Personal Day numbers for any date — the time-transiting
      * layer of Vedic numerology that shows the numerological climate for a specific period.
      *

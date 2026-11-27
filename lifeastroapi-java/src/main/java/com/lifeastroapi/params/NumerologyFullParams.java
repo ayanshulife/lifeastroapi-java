@@ -5,6 +5,8 @@ package com.lifeastroapi.params;
 import com.lifeastroapi.Lang;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.TreeMap;
@@ -23,16 +25,17 @@ import java.util.TreeMap;
  * JsonNode result = client.numerology().full(params);
  * }</pre>
  *
- * <p>Every value is optional. Immutable, with value equality, so it can be a cache key.
+ * <p>Required: <code>dob</code>; {@link Builder#build()} throws {@link IllegalStateException} when one is
+ * missing. Immutable, with value equality, so it can be a cache key.
  */
 public final class NumerologyFullParams {
-    private final String name;
     private final String dob;
+    private final String name;
     private final String lang;
 
     private NumerologyFullParams(Builder b) {
-        this.name = b.name;
         this.dob = b.dob;
+        this.name = b.name;
         this.lang = b.lang;
     }
 
@@ -46,21 +49,21 @@ public final class NumerologyFullParams {
     }
 
     /**
-     * Full name.
-     *
-     * @return the value, or null when not set
-     */
-    public String name() {
-        return name;
-    }
-
-    /**
      * Date of birth (YYYY-MM-DD).
      *
      * @return the value, or null when not set
      */
     public String dob() {
         return dob;
+    }
+
+    /**
+     * Full name.
+     *
+     * @return the value, or null when not set
+     */
+    public String name() {
+        return name;
     }
 
     /**
@@ -91,6 +94,7 @@ public final class NumerologyFullParams {
         Wire.put(query, "name", name);
         Wire.put(query, "dob", dob);
         Wire.put(query, "lang", lang);
+        Wire.put(query, "dob", dob);
         return query;
     }
 
@@ -102,26 +106,26 @@ public final class NumerologyFullParams {
         if (!(o instanceof NumerologyFullParams other)) {
             return false;
         }
-        return Objects.equals(name, other.name)
-                && Objects.equals(dob, other.dob)
+        return Objects.equals(dob, other.dob)
+                && Objects.equals(name, other.name)
                 && Objects.equals(lang, other.lang);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(name, dob, lang);
+        return Objects.hash(dob, name, lang);
     }
 
     @Override
     public String toString() {
         StringBuilder s = new StringBuilder("NumerologyFullParams{");
         String sep = "";
-        if (name != null) {
-            s.append(sep).append("name=").append(name);
-            sep = ", ";
-        }
         if (dob != null) {
             s.append(sep).append("dob=").append(dob);
+            sep = ", ";
+        }
+        if (name != null) {
+            s.append(sep).append("name=").append(name);
             sep = ", ";
         }
         if (lang != null) {
@@ -135,28 +139,17 @@ public final class NumerologyFullParams {
      * Builder for {@link NumerologyFullParams}. Not thread-safe; build one instance per request.
      */
     public static final class Builder {
-        private String name;
         private String dob;
+        private String name;
         private String lang;
 
         private Builder() {
         }
 
         /**
-         * Full name.
-         *
-         * @param name the value, or null to leave it out
-         * @return this builder
-         */
-        public Builder name(String name) {
-            this.name = name;
-            return this;
-        }
-
-        /**
          * Date of birth (YYYY-MM-DD).
          *
-         * @param dob the value, or null to leave it out
+         * @param dob the value, required
          * @return this builder
          */
         public Builder dob(String dob) {
@@ -172,6 +165,17 @@ public final class NumerologyFullParams {
          */
         public Builder dob(LocalDate dob) {
             this.dob = Wire.date(dob);
+            return this;
+        }
+
+        /**
+         * Full name.
+         *
+         * @param name the value, or null to leave it out
+         * @return this builder
+         */
+        public Builder name(String name) {
+            this.name = name;
             return this;
         }
 
@@ -201,8 +205,14 @@ public final class NumerologyFullParams {
          * The parameters.
          *
          * @return the immutable {@link NumerologyFullParams}
+         * @throws IllegalStateException when a required value is missing
          */
         public NumerologyFullParams build() {
+            List<String> missing = new ArrayList<>();
+            Wire.require(missing, "dob", dob);
+            if (!missing.isEmpty()) {
+                throw Wire.missing("NumerologyFullParams", missing);
+            }
             return new NumerologyFullParams(this);
         }
     }

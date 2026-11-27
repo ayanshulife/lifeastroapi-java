@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.0.0 (2026-11-27)
+
+This is the first stable release, of `lifeastroapi-java` and `lifeastroapi-spring-boot-starter`. From 1.0.0 on, a
+change that needs a code change on your side only comes with a new major version. There is no new dependency.
+
+- **Clear error for a reply that is not JSON.** Such a reply did not come from the API: a proxy,
+  firewall or CDN in between answered, usually with an HTML page. It now throws the exception of
+  its HTTP status with code `non_json_response`; the message gives the status and the start of the
+  body.
+- README: the `non_json_response` error, and for the Spring Boot starter what Spring reports when
+  `LIFEASTRO_API_KEY` is not set at startup.
+
+**Changes that may need a code change**
+
+- A 200 reply with a body that is not JSON now throws instead of returning the text.
+  Before: the call returned the body as a text `JsonNode`.
+  Now: `catch (LifeAstroException e) { if ("non_json_response".equals(e.code())) { /* ... */ } }`
+- `numerology().full(...)` requires `dob`, on the blocking and the async client. The API always
+  required it. `NumerologyFullParams.builder().build()` throws `IllegalStateException` when `dob`
+  is not set.
+  Before: `client.numerology().full(NumerologyFullParams.builder().name("Arjun Mehta").build());`
+  Now: `client.numerology().full(NumerologyFullParams.builder().dob("1990-01-15").name("Arjun Mehta").build());`
+- The `numerology().full()` overload without arguments is gone, on both clients. Pass the
+  parameters as in the line above.
+
 ## 0.3.0 (2026-11-22)
 
 If you are on 0.1.0 (the last version on Maven Central before this one), this is what you get by

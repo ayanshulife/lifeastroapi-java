@@ -11854,8 +11854,23 @@
    "shape": "numerology",
    "cost": 20,
    "params": "NumerologyFullParams",
-   "extras": [],
+   "extras": [
+    {
+     "wire": "dob",
+     "field": "dob",
+     "required": true
+    }
+   ],
    "fields": [
+    {
+     "name": "dob",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "dob"
+     ]
+    },
     {
      "name": "name",
      "type": "String",
@@ -11863,15 +11878,6 @@
      "kind": "scalar",
      "wires": [
       "name"
-     ]
-    },
-    {
-     "name": "dob",
-     "type": "String",
-     "required": false,
-     "kind": "scalar",
-     "wires": [
-      "dob"
      ]
     },
     {

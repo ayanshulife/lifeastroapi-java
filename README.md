@@ -32,14 +32,14 @@ Maven:
 <dependency>
   <groupId>com.lifeastroapi</groupId>
   <artifactId>lifeastroapi-java</artifactId>
-  <version>0.3.0</version>
+  <version>1.0.0</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("com.lifeastroapi:lifeastroapi-java:0.3.0")
+implementation("com.lifeastroapi:lifeastroapi-java:1.0.0")
 ```
 
 In a Spring Boot application, use the starter instead (it brings the SDK with it), see
@@ -49,12 +49,12 @@ In a Spring Boot application, use the starter instead (it brings the SDK with it
 <dependency>
   <groupId>com.lifeastroapi</groupId>
   <artifactId>lifeastroapi-spring-boot-starter</artifactId>
-  <version>0.3.0</version>
+  <version>1.0.0</version>
 </dependency>
 ```
 
 ```kotlin
-implementation("com.lifeastroapi:lifeastroapi-spring-boot-starter:0.3.0")
+implementation("com.lifeastroapi:lifeastroapi-spring-boot-starter:1.0.0")
 ```
 
 ## Quick start
