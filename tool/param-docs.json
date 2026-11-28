@@ -6,7 +6,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/ashtakavarga/kaksha": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -17,7 +17,7 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/ashtakavarga/sarva": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -36,36 +36,36 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/calendar/adhik-maas": {
   "year": "Year (YYYY).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/calendar/month": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/calendar/ritu": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/calendar/samvatsara": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/calendar/solstices": {
   "year": "Year (YYYY).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/argala": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -73,12 +73,12 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "house": "Return only this house (1 to 12 from the lagna). Leave out for all twelve houses.",
-  "include_eighth": "Also return the 8th-place secondary argala, obstructed from the 6th. Default false.",
-  "node_reversal": "When the places are counted in reverse: `ketu` (default, for a house that holds Ketu), `rahu_ketu` (Rahu or Ketu) or `none`.",
-  "vipareeta_min_malefics": "Number of natural malefics in the 3rd place needed for vipareeta argala. Default 3.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "house": "Return only this house (1 to 12 from the lagna). Leave out for all twelve houses.",
+  "include_eighth": "Also return the 8th-place secondary argala, obstructed from the 6th. Default false: most classical sources do not list it.",
+  "node_reversal": "When the places are counted in reverse. `ketu` (default): for a house that holds Ketu (Jaimini Sutras 1.1.10). `rahu_ketu`: for a house that holds Rahu or Ketu (BPHS ch. 31). `none`: never.",
+  "vipareeta_min_malefics": "Number of natural malefics in the 3rd place needed for vipareeta argala. Default 3 (BPHS: three or more).",
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/arudha-padas": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -86,11 +86,11 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "exception": "When the counted pada falls in the bhava itself or in the 7th from it: `parashari` (default, the 10th from it is taken) or `none`.",
+  "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
+  "exception": "What happens when the counted pada falls in the bhava itself or in the 7th from it. `parashari` (default): the 10th from the counted sign is taken (BPHS ch. 29 v. 4-5). `none`: the counted sign always stands (Jaimini Sutras 1.1.29-31 as translated by B. Suryanarain Rao).",
   "scorpio_lord": "Lord taken for Scorpio: `mars` (default) or `ketu`.",
   "aquarius_lord": "Lord taken for Aquarius: `saturn` (default) or `rahu`.",
-  "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/ascendant": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -99,7 +99,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/ashtakvarga": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -108,7 +108,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/ashtakvarga/{planet}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -117,7 +117,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/aspects": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -126,7 +126,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/astro-details": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -134,7 +134,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/avakhada": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -143,7 +143,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/bhavabala": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -160,7 +160,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/dignity": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -169,7 +169,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/divisional/{varga}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -178,7 +178,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/doshas": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -196,7 +196,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/graha-yuddha": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -205,7 +205,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/house-occupants": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -214,7 +214,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/houses": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -223,7 +223,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/kp-house-significator": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -231,7 +231,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/kp-sublord": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -240,7 +240,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/kundli-facts": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -252,7 +252,7 @@
   "vargas": "Comma list of divisional charts (D2..D60, or names such as navamsa). Default D9. D1 is rejected (planets already carry it); at most 16.",
   "include": "Comma list of optional sections: shadbala, bhavabala, ashtakvarga, aspects, avastha, karakas, avakhada, yogas, or all. Default: every section except yogas.",
   "gender": "Optional. Narrows Mahabhagya (male day birth / female night birth) exactly like /v1/vedic/narrative/yogas.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/nakshatra": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -261,7 +261,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/planet/{name}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -270,7 +270,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/planets": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -279,7 +279,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/sensitivity": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -299,7 +299,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/shadbala/{component}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -308,7 +308,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/upapada": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -316,11 +316,11 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "exception": "When the counted pada falls in the bhava itself or in the 7th from it: `parashari` (default, the 10th from it is taken) or `none`.",
+  "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
+  "exception": "What happens when the counted pada falls in the bhava itself or in the 7th from it. `parashari` (default): the 10th from the counted sign is taken (BPHS ch. 29 v. 4-5). `none`: the counted sign always stands (Jaimini Sutras 1.1.29-31 as translated by B. Suryanarain Rao).",
   "scorpio_lord": "Lord taken for Scorpio: `mars` (default) or `ketu`.",
   "aquarius_lord": "Lord taken for Aquarius: `saturn` (default) or `rahu`.",
-  "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/chart/yogas": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -338,11 +338,11 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "depth": "Levels to return: 1 = mahadashas (default), 2 = with antardashas, 3 = with pratyantardashas.",
-  "scheme": "How the nakshatras of Saturn's group are counted: `28` (default, with Abhijit) or `27`.",
-  "antar_start": "Lord of the first sub-period: `maha_lord` (default) or `next_lord`.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "depth": "Levels to return: 1 = mahadashas (default), 2 = with antardashas, 3 = with pratyantardashas.",
+  "scheme": "How the nakshatras of Saturn's group are counted. `28` (default): the Brihat Parashara Hora Shastra count with Abhijit, where Saturn owns four nakshatras of 2.5 years each. `27`: 27 nakshatras, Saturn owns Purva Ashadha, Uttara Ashadha and Shravana and its balance is linear over the 40° arc. The two give the same result unless the birth Moon is between 253°20' and 293°20' sidereal.",
+  "antar_start": "Lord of the first sub-period. `maha_lord` (default): the sub-periods start with the lord of the parent period (BPHS ch. 51 v. 2). `next_lord`: they start with the lord after it and end with the parent lord.",
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/ashtottari/current": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -350,11 +350,11 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "at": "UTC moment to find the running dasha for (RFC3339 like 2027-01-15T00:00:00Z, or YYYY-MM-DD). Defaults to now.",
-  "scheme": "How the nakshatras of Saturn's group are counted: `28` (default, with Abhijit) or `27`.",
-  "antar_start": "Lord of the first sub-period: `maha_lord` (default) or `next_lord`.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "at": "UTC moment to find the running dasha for (RFC3339 like 2027-01-15T00:00:00Z, or YYYY-MM-DD). Defaults to now.",
+  "scheme": "How the nakshatras of Saturn's group are counted. `28` (default): the Brihat Parashara Hora Shastra count with Abhijit, where Saturn owns four nakshatras of 2.5 years each. `27`: 27 nakshatras, Saturn owns Purva Ashadha, Uttara Ashadha and Shravana and its balance is linear over the 40° arc. The two give the same result unless the birth Moon is between 253°20' and 293°20' sidereal.",
+  "antar_start": "Lord of the first sub-period. `maha_lord` (default): the sub-periods start with the lord of the parent period (BPHS ch. 51 v. 2). `next_lord`: they start with the lord after it and end with the parent lord.",
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/char": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -362,7 +362,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/char/current": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -371,7 +371,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "at": "UTC moment to evaluate (RFC3339 like 2027-01-15T00:00:00Z, or YYYY-MM-DD). Defaults to now.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/char/major": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -379,7 +379,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/char/{md}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -387,7 +387,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/char/{md}/{ad}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -395,7 +395,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/vimshottari": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -404,7 +404,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/vimshottari/current": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -414,7 +414,7 @@
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "at": "UTC moment to find the running dasha for (RFC3339 like 2027-01-15T00:00:00Z, or YYYY-MM-DD). Defaults to now.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/vimshottari/{md}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -422,7 +422,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/vimshottari/{md}/{ad}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -430,7 +430,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/vimshottari/{md}/{ad}/{pd}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -438,7 +438,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/vimshottari/{md}/{ad}/{pd}/{sd}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -446,7 +446,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/yogini": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -455,7 +455,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/yogini/current": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -465,7 +465,7 @@
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "at": "UTC moment to find the running dasha for (RFC3339 like 2027-01-15T00:00:00Z, or YYYY-MM-DD). Defaults to now.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/dasha/yogini/{name}": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -473,28 +473,28 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/eclipses/all": {
   "start_date": "First date of the range (YYYY-MM-DD).",
   "end_date": "Last date of the range (YYYY-MM-DD).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/eclipses/lunar": {
   "start_date": "First date of the range (YYYY-MM-DD).",
   "end_date": "Last date of the range (YYYY-MM-DD).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/eclipses/solar": {
   "start_date": "First date of the range (YYYY-MM-DD).",
   "end_date": "Last date of the range (YYYY-MM-DD).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/festivals/month": {
   "year": "Year (YYYY).",
@@ -550,7 +550,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/lalkitab/dasha": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -558,7 +558,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/lalkitab/dasha/current": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -566,7 +566,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/meta/ayanamsas": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -593,7 +593,7 @@
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/ashtakoota/total": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -612,7 +612,7 @@
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/dasha-sync": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -630,7 +630,7 @@
   "years": "Timeline span in calendar years. Default 10, max 30.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
   "timeline": "Add the aligned MD/AD timeline of both partners. Default false.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/dhan-yog": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -639,7 +639,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/longevity": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -648,7 +648,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/mahendra": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -658,7 +658,7 @@
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/mangal-dosha": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -667,7 +667,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/nadi-dosha": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -677,7 +677,7 @@
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/navamsa-compat": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -687,7 +687,7 @@
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/overlay": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -709,7 +709,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/shani-dosha": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -718,7 +718,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/stree-dirgha": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -728,7 +728,7 @@
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/summary": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -744,7 +744,7 @@
   "from": "Start of the 10-year Sade Sati range, YYYY-MM-DD (local midnight). Defaults to now.",
   "include": "Optional: kundli_facts embeds both partners' /v1/chart/kundli-facts.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/milan/vivah-phal": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -753,7 +753,7 @@
   "birth.lon": "Birth place longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/annaprashan": {
   "date": "Date (YYYY-MM-DD).",
@@ -762,9 +762,9 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "birth_date": "Child's birth date (YYYY-MM-DD). Optional; with sex it adds the age note. It never changes the score.",
-  "sex": "Child's sex, for the age note: `male` or `female`. Optional.",
+  "sex": "Child's sex, for the age note. Optional.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/best-time": {
   "start_date": "First date of the range (YYYY-MM-DD).",
@@ -772,10 +772,11 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "birth_date": "Optional birth date for Chandra Bala and Tara Bala scoring.",
-  "direction": "Direction of travel (N, NE, E, SE, S, SW, W, NW), used only with purpose `yatra`. Optional.",
+  "purpose": "Event the windows are scored for: vivah, graha_pravesh, naamkaran, vyapar, yatra, vahan, bhoomi_pujan or general (the default). Each purpose uses the scorer of its own /v1/muhurta validator; general uses a general auspiciousness scorer.",
+  "direction": "Direction of travel, used only with purpose=yatra (Disha Shool). Optional; full names such as north or south-east are also accepted.",
+  "birth_date": "Optional birth date (YYYY-MM-DD), used only with purpose=naamkaran for the day counted from birth.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/bhoomi-pujan": {
   "date": "Date (YYYY-MM-DD).",
@@ -784,10 +785,11 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/chandra-bala": {
   "date": "Date (YYYY-MM-DD).",
+  "time": "Local time (HH:MM or HH:MM:SS). Defaults to 12:00.",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
@@ -801,7 +803,7 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/karnavedha": {
   "date": "Date (YYYY-MM-DD).",
@@ -811,7 +813,7 @@
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "birth_date": "Child's birth date (YYYY-MM-DD). Optional; adds the age note. It never changes the score.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/naamkaran": {
   "date": "Date (YYYY-MM-DD).",
@@ -821,7 +823,7 @@
   "birth_date": "Child's birth date (YYYY-MM-DD). Minimum 10 days before ceremony.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/panchaka-rahita": {
   "date": "Date (YYYY-MM-DD).",
@@ -829,7 +831,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/sarvartha-siddhi": {
   "date": "Date (YYYY-MM-DD).",
@@ -837,7 +839,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/shubha-yoga": {
   "date": "Date (YYYY-MM-DD).",
@@ -845,7 +847,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/tara-bala": {
   "date": "Date (YYYY-MM-DD).",
@@ -862,7 +864,7 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/vahan": {
   "date": "Date (YYYY-MM-DD).",
@@ -871,7 +873,7 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/vidyarambh": {
   "date": "Date (YYYY-MM-DD).",
@@ -881,7 +883,7 @@
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "birth_date": "Child's birth date (YYYY-MM-DD). Optional; adds the age note. It never changes the score.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/vivah": {
   "date": "Date (YYYY-MM-DD).",
@@ -890,7 +892,7 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/vyapar": {
   "date": "Date (YYYY-MM-DD).",
@@ -899,7 +901,7 @@
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/muhurta/yatra": {
   "date": "Date (YYYY-MM-DD).",
@@ -907,30 +909,30 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
-  "direction": "Direction of travel (N, NE, E, SE, S, SW, W, NW; full names such as north are also accepted). Optional: without it there is no Disha Shool check.",
+  "direction": "Direction of travel (compass point; full names such as north or south-east are also accepted). Optional: when it is sent, the weekday's Disha Shool is checked and a DishaShool factor is added; without it there is no direction check.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/advanced": {
   "name": "Full name.",
   "dob": "Date of birth (YYYY-MM-DD).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/challenges": {
   "dob": "Date of birth (YYYY-MM-DD).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/conductor": {
   "dob": "Date of birth (YYYY-MM-DD).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/destiny": {
   "name": "Full name.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/driver": {
   "dob": "Date of birth (YYYY-MM-DD).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/full": {
   "dob": "Date of birth (YYYY-MM-DD).",
@@ -938,15 +940,15 @@
  },
  "/v1/numerology/personal-periods": {
   "dob": "Date of birth (YYYY-MM-DD).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/personality": {
   "name": "Full name.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/numerology/soul": {
   "name": "Full name.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/abhijit": {
   "date": "Date (YYYY-MM-DD).",
@@ -959,7 +961,7 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/amrit-kalam": {
   "date": "Date (YYYY-MM-DD).",
@@ -967,14 +969,14 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/basic": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/brahma-muhurat": {
   "date": "Date (YYYY-MM-DD).",
@@ -987,7 +989,7 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/durmuhurta": {
   "date": "Date (YYYY-MM-DD).",
@@ -1007,35 +1009,35 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/hora": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/hora-dinman": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/karana": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/lagna-table": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/monthly": {
   "year": "Year (YYYY).",
@@ -1060,14 +1062,14 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/nakshatra-prediction": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/panchaka": {
   "date": "Date (YYYY-MM-DD).",
@@ -1075,7 +1077,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/pradosh-kaal": {
   "date": "Date (YYYY-MM-DD).",
@@ -1092,7 +1094,7 @@
  "/v1/panchang/sankranti": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/siddha-yoga": {
   "date": "Date (YYYY-MM-DD).",
@@ -1100,7 +1102,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/summary": {
   "date": "Date (YYYY-MM-DD).",
@@ -1108,7 +1110,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/sunrise-sunset": {
   "date": "Date (YYYY-MM-DD).",
@@ -1121,14 +1123,14 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/vara": {
   "date": "Date (YYYY-MM-DD).",
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/varjyam": {
   "date": "Date (YYYY-MM-DD).",
@@ -1136,7 +1138,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/panchang/yamaganda": {
   "date": "Date (YYYY-MM-DD).",
@@ -1150,33 +1152,33 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/planet-moments/combustion-window": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/planet-moments/ingress": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/planet-moments/retrograde-window": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/planet-moments/speed": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/prashna/answer": {
   "date": "Date the question is asked (YYYY-MM-DD).",
@@ -1186,7 +1188,7 @@
   "time": "Local time the question is asked (HH:MM, 24-hour).",
   "question_house": "House number representing the subject of the question",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/prashna/arudha": {
   "date": "Date the question is asked (YYYY-MM-DD).",
@@ -1195,7 +1197,7 @@
   "lon": "Longitude of the place of the question, in decimal degrees.",
   "time": "Local time the question is asked (HH:MM, 24-hour).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/prashna/chart": {
   "date": "Date the question is asked (YYYY-MM-DD).",
@@ -1204,7 +1206,7 @@
   "lon": "Longitude of the place of the question, in decimal degrees.",
   "time": "Local time the question is asked (HH:MM, 24-hour).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/prashna/kp-horary": {
   "date": "Date the question is asked (YYYY-MM-DD).",
@@ -1214,7 +1216,7 @@
   "number": "The KP horary number the querent gives, a whole number from 1 to 249. Number n is the n-th of the 249 sign/star/sub parts of the zodiac counted from 0° Aries; the horary ascendant is the degree where that part begins.",
   "time": "Local time the question is asked (HH:MM, 24-hour).",
   "ayanamsa": "Ayanamsa. Defaults to krishnamurti here, the ayanamsa KP horary is defined on (other endpoints default to lahiri).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/prashna/lagna-lord": {
   "date": "Date the question is asked (YYYY-MM-DD).",
@@ -1223,7 +1225,7 @@
   "lon": "Longitude of the place of the question, in decimal degrees.",
   "time": "Local time the question is asked (HH:MM, 24-hour).",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/prashna/significators": {
   "date": "Date the question is asked (YYYY-MM-DD).",
@@ -1233,7 +1235,7 @@
   "time": "Local time the question is asked (HH:MM, 24-hour).",
   "house": "Question house number (1–12)",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/dasha-analysis": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1241,7 +1243,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/horoscope/daily": {
   "date": "Date (YYYY-MM-DD).",
@@ -1250,7 +1252,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "rashi": "Moon sign (rashi): English or Hindi name in any case, e.g. Mesha, Mesh or aries.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/horoscope/monthly": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1260,7 +1262,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "rashi": "Moon sign (rashi): English or Hindi name in any case, e.g. Mesha, Mesh or aries.",
   "month": "Month (YYYY-MM), e.g. 2027-01.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/horoscope/weekly": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1269,7 +1271,7 @@
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
   "rashi": "Moon sign (rashi): English or Hindi name in any case, e.g. Mesha, Mesh or aries.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/kundli/brihad": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1277,7 +1279,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/kundli/detailed": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1285,7 +1287,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/kundli/lite": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1293,7 +1295,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/mangal-dosha": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1301,7 +1303,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/match-making": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -1319,12 +1321,12 @@
   "girl.tz": "Girl's birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "girl.lat": "Girl's birth place latitude in decimal degrees.",
   "girl.lon": "Girl's birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/numerology": {
   "dob": "Date of birth (YYYY-MM-DD).",
   "name": "Full name.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/sade-sati": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1332,7 +1334,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/reports/varshaphal": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1341,7 +1343,7 @@
   "year": "Year (YYYY).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/tarot/card/{id}": {},
  "/v1/tarot/cards": {},
@@ -1360,7 +1362,7 @@
   "time": "Local time of the moment to check (HH:MM, 24-hour). Defaults to 12:00.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/transit/double-transit": {
   "date": "Date of the moment to check, e.g. the transit date (YYYY-MM-DD).",
@@ -1373,7 +1375,7 @@
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "birth.lat": "Birth place latitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/transit/positions": {
   "date": "Date (YYYY-MM-DD).",
@@ -1382,7 +1384,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/transit/sade-sati": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -1430,7 +1432,7 @@
   "time": "Local time of the moment to check (HH:MM, 24-hour). Defaults to 12:00.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/transit/vedha": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -1442,7 +1444,7 @@
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/transit/windows": {
   "planet": "Planet id.",
@@ -1463,7 +1465,7 @@
   "year": "Gregorian year of the solar return to compute.",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/varshaphal/harsha-bala": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1472,7 +1474,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "year": "Year (YYYY).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/varshaphal/lord": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1482,7 +1484,7 @@
   "year": "Year (YYYY).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "ayanamsa": "Ayanamsa (sidereal offset) to use. Defaults to lahiri.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/varshaphal/mudda-dasha": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1491,7 +1493,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "year": "Year (YYYY).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/varshaphal/muntha": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1518,7 +1520,7 @@
   "lon": "Birth place longitude in decimal degrees.",
   "year": "Year (YYYY).",
   "time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/career-outlook": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1526,7 +1528,7 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/dasha-phal": {
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
@@ -1536,30 +1538,30 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/dasha-tree-phal": {
   "birth.date": "Birth date (YYYY-MM-DD).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/divisional/{varga}": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/dosha/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/doshas": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/finance-outlook": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1567,7 +1569,7 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/horoscope/daily-by-lagna": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1575,14 +1577,14 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/horoscope/daily-by-moon": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/horoscope/daily-tamil": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1590,7 +1592,7 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/horoscope/weekly-by-lagna": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1598,14 +1600,14 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/horoscope/weekly-by-moon": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/house-lord": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1613,7 +1615,7 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/house-lords-overview": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1621,14 +1623,14 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/karakas": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/lagna": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1636,7 +1638,7 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/marriage-outlook": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1644,7 +1646,7 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/milan": {
   "boy.date": "Boy's birth date (YYYY-MM-DD).",
@@ -1653,21 +1655,21 @@
   "girl.tz": "Girl's birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "boy.time": "Boy's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "girl.time": "Girl's birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/moon-sign": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/nakshatra": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/planet-in-house": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1675,14 +1677,14 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/planet-in-sign": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/planets-in-houses": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1690,14 +1692,14 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/planets-in-signs": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/prashna": {
   "date": "Date (YYYY-MM-DD).",
@@ -1705,7 +1707,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "time": "Local time (HH:MM, 24-hour). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/profile": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1713,38 +1715,38 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/reference": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/reference/{family}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/sade-sati-history": {
   "birth.date": "Birth date (YYYY-MM-DD).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/sade-sati-phase": {
   "birth.date": "Birth date (YYYY-MM-DD).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/sade-sati-status": {
   "birth.date": "Birth date (YYYY-MM-DD).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/sun-sign": {
   "date": "Birth date (YYYY-MM-DD).",
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/transit-ashtakavarga": {
   "date": "Date of the moment to check, e.g. the transit date (YYYY-MM-DD).",
@@ -1754,7 +1756,7 @@
   "birth.date": "Birth date (YYYY-MM-DD).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/transit-double": {
   "date": "Date of the moment to check, e.g. the transit date (YYYY-MM-DD).",
@@ -1766,7 +1768,7 @@
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "birth.lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/transit-phal": {
   "tz": "Timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
@@ -1776,7 +1778,7 @@
   "lat": "Latitude in decimal degrees.",
   "lon": "Longitude in decimal degrees.",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/varshaphal-themes": {
   "lat": "Latitude in decimal degrees.",
@@ -1785,7 +1787,7 @@
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "year": "Year (YYYY).",
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/yearly-bhavishyafal": {
   "lat": "Latitude in decimal degrees.",
@@ -1794,10 +1796,10 @@
   "birth.time": "Birth time (HH:MM, 24-hour, local). Defaults to 12:00.",
   "birth.tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "year": "Year (YYYY).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/yoga/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/narrative/yogas": {
   "date": "Birth date (YYYY-MM-DD).",
@@ -1805,13 +1807,13 @@
   "tz": "Birth place timezone: IANA name (Asia/Kolkata) or UTC offset (+05:30).",
   "lat": "Birth place latitude in decimal degrees.",
   "lon": "Birth place longitude in decimal degrees.",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/daan/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/for-graha": {
   "graha": "Graha id. Required unless reason is dosha:<id>.",
@@ -1821,25 +1823,25 @@
   "locale": "Text locale (en, hi, mr, ta, te, kn, ...). English text is kept where no translation exists."
  },
  "/v1/vedic/remedies/lal-kitab": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/lal-kitab/{planet}/{house}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/mantra/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/pooja/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/rudraksha/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/vrat/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/yantra/{id}": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/vedic/remedies/{rule_id}": {},
  "/v1/western/astrocartography/local-space": {
@@ -2061,7 +2063,7 @@
  },
  "/v1/western/narrative/decan": {
   "sign": "Tropical zodiac sign (case-insensitive on input; canonicalised in response).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/western/narrative/fixed-star/{name}": {},
  "/v1/western/narrative/natal-summary": {
@@ -2074,16 +2076,16 @@
   "verbosity": "Composition depth — caps the number of aspect-highlight sections in the summary. brief=3, medium=6, full=12."
  },
  "/v1/western/narrative/sabian": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/western/narrative/timelord/firdaria": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/western/narrative/timelord/profection": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/western/narrative/timelord/zr": {
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/western/narrative/transit-summary": {
   "birth.date": "Birth date (YYYY-MM-DD).",
@@ -2098,7 +2100,7 @@
  },
  "/v1/western/narrative/yearly": {
   "sign": "Tropical zodiac sign (case-insensitive on input; canonicalised in response).",
-  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`; `pa` returns names and terms in Punjabi with longer text in English. `locale` is accepted as an alias."
+  "lang": "Language of names, labels and readings in the response: `en` (default), `hi`, `mr`, `gu`, `bn`, `te`, `ta`, `kn`, `ml`, `pa`. `locale` is accepted as an alias."
  },
  "/v1/western/natal/antiscia": {
   "date": "Birth date (YYYY-MM-DD).",

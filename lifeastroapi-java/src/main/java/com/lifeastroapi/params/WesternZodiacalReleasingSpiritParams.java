@@ -31,11 +31,15 @@ public final class WesternZodiacalReleasingSpiritParams {
     private final String birthDate;
     private final String lotSign;
     private final String refDate;
+    private final Boolean includeAllL1;
+    private final String fortuneSign;
 
     private WesternZodiacalReleasingSpiritParams(Builder b) {
         this.birthDate = b.birthDate;
         this.lotSign = b.lotSign;
         this.refDate = b.refDate;
+        this.includeAllL1 = b.includeAllL1;
+        this.fortuneSign = b.fortuneSign;
     }
 
     /**
@@ -75,6 +79,24 @@ public final class WesternZodiacalReleasingSpiritParams {
     }
 
     /**
+     * The <code>includeAllL1</code> value.
+     *
+     * @return the value, or null when not set
+     */
+    public Boolean includeAllL1() {
+        return includeAllL1;
+    }
+
+    /**
+     * The <code>fortuneSign</code> value.
+     *
+     * @return the value, or null when not set
+     */
+    public String fortuneSign() {
+        return fortuneSign;
+    }
+
+    /**
      * The request path, with the path parameters filled in and percent-encoded.
      *
      * @return the path
@@ -93,6 +115,8 @@ public final class WesternZodiacalReleasingSpiritParams {
         Wire.put(query, "birth_date", birthDate);
         Wire.put(query, "ref_date", refDate);
         Wire.put(query, "lot_sign", lotSign);
+        Wire.put(query, "include_all_l1", includeAllL1);
+        Wire.put(query, "fortune_sign", fortuneSign);
         return query;
     }
 
@@ -106,12 +130,14 @@ public final class WesternZodiacalReleasingSpiritParams {
         }
         return Objects.equals(birthDate, other.birthDate)
                 && Objects.equals(lotSign, other.lotSign)
-                && Objects.equals(refDate, other.refDate);
+                && Objects.equals(refDate, other.refDate)
+                && Objects.equals(includeAllL1, other.includeAllL1)
+                && Objects.equals(fortuneSign, other.fortuneSign);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(birthDate, lotSign, refDate);
+        return Objects.hash(birthDate, lotSign, refDate, includeAllL1, fortuneSign);
     }
 
     @Override
@@ -130,6 +156,14 @@ public final class WesternZodiacalReleasingSpiritParams {
             s.append(sep).append("refDate=").append(refDate);
             sep = ", ";
         }
+        if (includeAllL1 != null) {
+            s.append(sep).append("includeAllL1=").append(includeAllL1);
+            sep = ", ";
+        }
+        if (fortuneSign != null) {
+            s.append(sep).append("fortuneSign=").append(fortuneSign);
+            sep = ", ";
+        }
         return s.append('}').toString();
     }
 
@@ -141,6 +175,8 @@ public final class WesternZodiacalReleasingSpiritParams {
         private String birthDate;
         private String lotSign;
         private String refDate;
+        private Boolean includeAllL1;
+        private String fortuneSign;
 
         private Builder() {
         }
@@ -197,6 +233,28 @@ public final class WesternZodiacalReleasingSpiritParams {
          */
         public Builder refDate(LocalDate refDate) {
             this.refDate = Wire.date(refDate);
+            return this;
+        }
+
+        /**
+         * Wire name <code>include_all_l1</code>.
+         *
+         * @param includeAllL1 the value
+         * @return this builder
+         */
+        public Builder includeAllL1(boolean includeAllL1) {
+            this.includeAllL1 = includeAllL1;
+            return this;
+        }
+
+        /**
+         * Wire name <code>fortune_sign</code>.
+         *
+         * @param fortuneSign the value, or null to leave it out
+         * @return this builder
+         */
+        public Builder fortuneSign(String fortuneSign) {
+            this.fortuneSign = fortuneSign;
             return this;
         }
 

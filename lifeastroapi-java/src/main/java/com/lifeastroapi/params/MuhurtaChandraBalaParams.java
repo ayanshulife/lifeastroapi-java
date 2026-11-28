@@ -91,7 +91,7 @@ public final class MuhurtaChandraBalaParams {
     }
 
     /**
-     * Local time, 24-hour <code>HH:MM</code>.
+     * Local time (HH:MM or HH:MM:SS). Defaults to 12:00.
      *
      * @return the value, or null when not set
      */
@@ -302,7 +302,7 @@ public final class MuhurtaChandraBalaParams {
         }
 
         /**
-         * Local time, 24-hour <code>HH:MM</code>.
+         * Local time (HH:MM or HH:MM:SS). Defaults to 12:00.
          *
          * @param time the value, required
          * @return this builder
@@ -313,7 +313,7 @@ public final class MuhurtaChandraBalaParams {
         }
 
         /**
-         * Local time, 24-hour <code>HH:MM</code>.
+         * Local time (HH:MM or HH:MM:SS). Defaults to 12:00.
          *
          * @param time the time, sent as <code>HH:MM</code> (<code>HH:MM:SS</code> with seconds), or null
          * @return this builder

@@ -13,7 +13,8 @@ import java.util.TreeMap;
  * Parameters of <code>GET /v1/western/firdaria</code>, for {@link
  * com.lifeastroapi.resources.Western#firdaria(WesternFirdariaParams) client.western().firdaria()}.
  *
- * <p>Firdaria planetary periods (Persian time-lord cycle).
+ * <p>Firdaria planetary periods (Persian time-lord cycle). Day births start with the Sun, night births with the
+ * Moon: pass diurnal=false for a night birth.
  *
  * <pre>{@code
  * WesternFirdariaParams params = WesternFirdariaParams.builder()
@@ -28,10 +29,14 @@ import java.util.TreeMap;
 public final class WesternFirdariaParams {
     private final String birthDate;
     private final String refDate;
+    private final Boolean diurnal;
+    private final Boolean includeAllMajors;
 
     private WesternFirdariaParams(Builder b) {
         this.birthDate = b.birthDate;
         this.refDate = b.refDate;
+        this.diurnal = b.diurnal;
+        this.includeAllMajors = b.includeAllMajors;
     }
 
     /**
@@ -62,6 +67,24 @@ public final class WesternFirdariaParams {
     }
 
     /**
+     * The <code>diurnal</code> value.
+     *
+     * @return the value, or null when not set
+     */
+    public Boolean diurnal() {
+        return diurnal;
+    }
+
+    /**
+     * The <code>includeAllMajors</code> value.
+     *
+     * @return the value, or null when not set
+     */
+    public Boolean includeAllMajors() {
+        return includeAllMajors;
+    }
+
+    /**
      * The request path, with the path parameters filled in and percent-encoded.
      *
      * @return the path
@@ -79,6 +102,8 @@ public final class WesternFirdariaParams {
         Map<String, Object> query = new TreeMap<>();
         Wire.put(query, "birth_date", birthDate);
         Wire.put(query, "ref_date", refDate);
+        Wire.put(query, "diurnal", diurnal);
+        Wire.put(query, "include_all_majors", includeAllMajors);
         return query;
     }
 
@@ -91,12 +116,14 @@ public final class WesternFirdariaParams {
             return false;
         }
         return Objects.equals(birthDate, other.birthDate)
-                && Objects.equals(refDate, other.refDate);
+                && Objects.equals(refDate, other.refDate)
+                && Objects.equals(diurnal, other.diurnal)
+                && Objects.equals(includeAllMajors, other.includeAllMajors);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(birthDate, refDate);
+        return Objects.hash(birthDate, refDate, diurnal, includeAllMajors);
     }
 
     @Override
@@ -111,6 +138,14 @@ public final class WesternFirdariaParams {
             s.append(sep).append("refDate=").append(refDate);
             sep = ", ";
         }
+        if (diurnal != null) {
+            s.append(sep).append("diurnal=").append(diurnal);
+            sep = ", ";
+        }
+        if (includeAllMajors != null) {
+            s.append(sep).append("includeAllMajors=").append(includeAllMajors);
+            sep = ", ";
+        }
         return s.append('}').toString();
     }
 
@@ -120,6 +155,8 @@ public final class WesternFirdariaParams {
     public static final class Builder {
         private String birthDate;
         private String refDate;
+        private Boolean diurnal;
+        private Boolean includeAllMajors;
 
         private Builder() {
         }
@@ -165,6 +202,28 @@ public final class WesternFirdariaParams {
          */
         public Builder refDate(LocalDate refDate) {
             this.refDate = Wire.date(refDate);
+            return this;
+        }
+
+        /**
+         * Sets <code>diurnal</code>.
+         *
+         * @param diurnal the value
+         * @return this builder
+         */
+        public Builder diurnal(boolean diurnal) {
+            this.diurnal = diurnal;
+            return this;
+        }
+
+        /**
+         * Wire name <code>include_all_majors</code>.
+         *
+         * @param includeAllMajors the value
+         * @return this builder
+         */
+        public Builder includeAllMajors(boolean includeAllMajors) {
+            this.includeAllMajors = includeAllMajors;
             return this;
         }
 

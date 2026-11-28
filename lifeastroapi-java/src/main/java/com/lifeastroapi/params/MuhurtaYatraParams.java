@@ -126,8 +126,9 @@ public final class MuhurtaYatraParams {
     }
 
     /**
-     * Direction of travel (N, NE, E, SE, S, SW, W, NW; full names such as north are also accepted). Optional:
-     * without it there is no Disha Shool check.
+     * Direction of travel (compass point; full names such as north or south-east are also accepted).
+     * Optional: when it is sent, the weekday's Disha Shool is checked and a DishaShool factor is added;
+     * without it there is no direction check.
      *
      * @return the value, or null when not set
      */
@@ -376,8 +377,9 @@ public final class MuhurtaYatraParams {
         }
 
         /**
-         * Direction of travel (N, NE, E, SE, S, SW, W, NW; full names such as north are also accepted).
-         * Optional: without it there is no Disha Shool check.
+         * Direction of travel (compass point; full names such as north or south-east are also accepted).
+         * Optional: when it is sent, the weekday's Disha Shool is checked and a DishaShool factor is added;
+         * without it there is no direction check.
          *
          * @param direction the value, or null to leave it out
          * @return this builder

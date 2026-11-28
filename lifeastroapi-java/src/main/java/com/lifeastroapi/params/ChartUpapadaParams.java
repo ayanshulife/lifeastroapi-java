@@ -139,8 +139,10 @@ public final class ChartUpapadaParams {
     }
 
     /**
-     * When the counted pada falls in the bhava itself or in the 7th from it: <code>parashari</code> (default,
-     * the 10th from it is taken) or <code>none</code>.
+     * What happens when the counted pada falls in the bhava itself or in the 7th from it.
+     * <code>parashari</code> (default): the 10th from the counted sign is taken (BPHS ch. 29 v. 4-5).
+     * <code>none</code>: the counted sign always stands (Jaimini Sutras 1.1.29-31 as translated by B.
+     * Suryanarain Rao).
      *
      * @return the value, or null when not set
      */
@@ -452,8 +454,10 @@ public final class ChartUpapadaParams {
         }
 
         /**
-         * When the counted pada falls in the bhava itself or in the 7th from it: <code>parashari</code>
-         * (default, the 10th from it is taken) or <code>none</code>.
+         * What happens when the counted pada falls in the bhava itself or in the 7th from it.
+         * <code>parashari</code> (default): the 10th from the counted sign is taken (BPHS ch. 29 v. 4-5).
+         * <code>none</code>: the counted sign always stands (Jaimini Sutras 1.1.29-31 as translated by B.
+         * Suryanarain Rao).
          *
          * @param exception the value, or null to leave it out
          * @return this builder

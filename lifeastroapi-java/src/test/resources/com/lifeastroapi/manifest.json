@@ -21218,6 +21218,16 @@
      "wire": "ref_date",
      "field": "refDate",
      "required": false
+    },
+    {
+     "wire": "diurnal",
+     "field": "diurnal",
+     "required": false
+    },
+    {
+     "wire": "include_all_majors",
+     "field": "includeAllMajors",
+     "required": false
     }
    ],
    "fields": [
@@ -21237,6 +21247,24 @@
      "kind": "scalar",
      "wires": [
       "ref_date"
+     ]
+    },
+    {
+     "name": "diurnal",
+     "type": "Boolean",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "diurnal"
+     ]
+    },
+    {
+     "name": "includeAllMajors",
+     "type": "Boolean",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "include_all_majors"
      ]
     }
    ]
@@ -26543,6 +26571,11 @@
      "wire": "ref_date",
      "field": "refDate",
      "required": false
+    },
+    {
+     "wire": "include_all_l1",
+     "field": "includeAllL1",
+     "required": false
     }
    ],
    "fields": [
@@ -26571,6 +26604,15 @@
      "kind": "scalar",
      "wires": [
       "ref_date"
+     ]
+    },
+    {
+     "name": "includeAllL1",
+     "type": "Boolean",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "include_all_l1"
      ]
     }
    ]
@@ -26597,6 +26639,16 @@
      "wire": "lot_sign",
      "field": "lotSign",
      "required": true
+    },
+    {
+     "wire": "include_all_l1",
+     "field": "includeAllL1",
+     "required": false
+    },
+    {
+     "wire": "fortune_sign",
+     "field": "fortuneSign",
+     "required": false
     }
    ],
    "fields": [
@@ -26625,6 +26677,24 @@
      "kind": "scalar",
      "wires": [
       "ref_date"
+     ]
+    },
+    {
+     "name": "includeAllL1",
+     "type": "Boolean",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "include_all_l1"
+     ]
+    },
+    {
+     "name": "fortuneSign",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "fortune_sign"
      ]
     }
    ]

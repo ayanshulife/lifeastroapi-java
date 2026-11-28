@@ -148,8 +148,10 @@ public final class DashaAshtottariParams {
     }
 
     /**
-     * How the nakshatras of Saturn's group are counted: <code>28</code> (default, with Abhijit) or
-     * <code>27</code>.
+     * How the nakshatras of Saturn's group are counted. <code>28</code> (default): the Brihat Parashara Hora
+     * Shastra count with Abhijit, where Saturn owns four nakshatras of 2.5 years each. <code>27</code>: 27
+     * nakshatras, Saturn owns Purva Ashadha, Uttara Ashadha and Shravana and its balance is linear over the
+     * 40° arc. The two give the same result unless the birth Moon is between 253°20' and 293°20' sidereal.
      *
      * @return the value, or null when not set
      */
@@ -158,7 +160,9 @@ public final class DashaAshtottariParams {
     }
 
     /**
-     * Lord of the first sub-period: <code>maha_lord</code> (default) or <code>next_lord</code>.
+     * Lord of the first sub-period. <code>maha_lord</code> (default): the sub-periods start with the lord of
+     * the parent period (BPHS ch. 51 v. 2). <code>next_lord</code>: they start with the lord after it and end
+     * with the parent lord.
      *
      * @return the value, or null when not set
      */
@@ -463,8 +467,11 @@ public final class DashaAshtottariParams {
         }
 
         /**
-         * How the nakshatras of Saturn's group are counted: <code>28</code> (default, with Abhijit) or
-         * <code>27</code>.
+         * How the nakshatras of Saturn's group are counted. <code>28</code> (default): the Brihat Parashara
+         * Hora Shastra count with Abhijit, where Saturn owns four nakshatras of 2.5 years each.
+         * <code>27</code>: 27 nakshatras, Saturn owns Purva Ashadha, Uttara Ashadha and Shravana and its
+         * balance is linear over the 40° arc. The two give the same result unless the birth Moon is between
+         * 253°20' and 293°20' sidereal.
          *
          * @param scheme the value
          * @return this builder
@@ -475,8 +482,9 @@ public final class DashaAshtottariParams {
         }
 
         /**
-         * Lord of the first sub-period: <code>maha_lord</code> (default) or <code>next_lord</code>. Wire name
-         * <code>antar_start</code>.
+         * Lord of the first sub-period. <code>maha_lord</code> (default): the sub-periods start with the lord
+         * of the parent period (BPHS ch. 51 v. 2). <code>next_lord</code>: they start with the lord after it
+         * and end with the parent lord. Wire name <code>antar_start</code>.
          *
          * @param antarStart the value, or null to leave it out
          * @return this builder

@@ -153,7 +153,8 @@ public final class ChartArgalaParams {
     }
 
     /**
-     * Also return the 8th-place secondary argala, obstructed from the 6th. Default false.
+     * Also return the 8th-place secondary argala, obstructed from the 6th. Default false: most classical
+     * sources do not list it.
      *
      * @return the value, or null when not set
      */
@@ -162,8 +163,9 @@ public final class ChartArgalaParams {
     }
 
     /**
-     * When the places are counted in reverse: <code>ketu</code> (default, for a house that holds Ketu),
-     * <code>rahu_ketu</code> (Rahu or Ketu) or <code>none</code>.
+     * When the places are counted in reverse. <code>ketu</code> (default): for a house that holds Ketu
+     * (Jaimini Sutras 1.1.10). <code>rahu_ketu</code>: for a house that holds Rahu or Ketu (BPHS ch. 31).
+     * <code>none</code>: never.
      *
      * @return the value, or null when not set
      */
@@ -172,7 +174,8 @@ public final class ChartArgalaParams {
     }
 
     /**
-     * Number of natural malefics in the 3rd place needed for vipareeta argala. Default 3.
+     * Number of natural malefics in the 3rd place needed for vipareeta argala. Default 3 (BPHS: three or
+     * more).
      *
      * @return the value, or null when not set
      */
@@ -484,8 +487,8 @@ public final class ChartArgalaParams {
         }
 
         /**
-         * Also return the 8th-place secondary argala, obstructed from the 6th. Default false. Wire name
-         * <code>include_eighth</code>.
+         * Also return the 8th-place secondary argala, obstructed from the 6th. Default false: most classical
+         * sources do not list it. Wire name <code>include_eighth</code>.
          *
          * @param includeEighth the value
          * @return this builder
@@ -496,8 +499,9 @@ public final class ChartArgalaParams {
         }
 
         /**
-         * When the places are counted in reverse: <code>ketu</code> (default, for a house that holds Ketu),
-         * <code>rahu_ketu</code> (Rahu or Ketu) or <code>none</code>. Wire name <code>node_reversal</code>.
+         * When the places are counted in reverse. <code>ketu</code> (default): for a house that holds Ketu
+         * (Jaimini Sutras 1.1.10). <code>rahu_ketu</code>: for a house that holds Rahu or Ketu (BPHS ch. 31).
+         * <code>none</code>: never. Wire name <code>node_reversal</code>.
          *
          * @param nodeReversal the value, or null to leave it out
          * @return this builder
@@ -508,8 +512,8 @@ public final class ChartArgalaParams {
         }
 
         /**
-         * Number of natural malefics in the 3rd place needed for vipareeta argala. Default 3. Wire name
-         * <code>vipareeta_min_malefics</code>.
+         * Number of natural malefics in the 3rd place needed for vipareeta argala. Default 3 (BPHS: three or
+         * more). Wire name <code>vipareeta_min_malefics</code>.
          *
          * @param vipareetaMinMalefics the value
          * @return this builder

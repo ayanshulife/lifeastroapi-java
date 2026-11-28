@@ -271,7 +271,8 @@ public final class WesternAsync {
     }
 
     /**
-     * Firdaria planetary periods (Persian time-lord cycle).
+     * Firdaria planetary periods (Persian time-lord cycle). Day births start with the Sun, night births with
+     * the Moon: pass diurnal=false for a night birth.
      *
      * <p>Cost: 20 credits per call. <code>GET /v1/western/firdaria</code> Completes exceptionally with a {@link
      * LifeAstroException} on an API error or a network failure.

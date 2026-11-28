@@ -203,6 +203,13 @@ class ChromeLifecycleTest {
                 Thread.sleep(delay);
                 browser.destroyForcibly(); // only the browser this test started
                 calls.wrong().forEach(w -> wrong.add("crash after " + delay + " ms: " + w));
+                // A call made in the same instant as the crash can still reach the dying browser;
+                // the recovery check starts once the crash has landed.
+                browser.onExit().get(10, java.util.concurrent.TimeUnit.SECONDS);
+                long by = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(10);
+                while (engine.runningBrowser().map(Browser::isOpen).orElse(false) && System.nanoTime() < by) {
+                    Thread.sleep(20);
+                }
                 assertTrue(PdfTestSupport.latin1(engine.htmlToPdf(LIGHT, null)).startsWith("%PDF-"),
                         "the engine prints again after a crash");
             }

@@ -140,7 +140,7 @@ public final class MuhurtaAnnaprashanParams {
     }
 
     /**
-     * Child's sex, for the age note: <code>male</code> or <code>female</code>. Optional.
+     * Child's sex, for the age note. Optional.
      *
      * @return the value, or null when not set
      */
@@ -420,7 +420,7 @@ public final class MuhurtaAnnaprashanParams {
         }
 
         /**
-         * Child's sex, for the age note: <code>male</code> or <code>female</code>. Optional.
+         * Child's sex, for the age note. Optional.
          *
          * @param sex the value, or null to leave it out
          * @return this builder

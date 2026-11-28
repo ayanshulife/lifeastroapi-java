@@ -126,7 +126,9 @@ public final class MuhurtaBestTimeParams {
     }
 
     /**
-     * The <code>purpose</code> value.
+     * Event the windows are scored for: vivah, graha_pravesh, naamkaran, vyapar, yatra, vahan, bhoomi_pujan
+     * or general (the default). Each purpose uses the scorer of its own /v1/muhurta validator; general uses a
+     * general auspiciousness scorer.
      *
      * @return the value, or null when not set
      */
@@ -144,7 +146,7 @@ public final class MuhurtaBestTimeParams {
     }
 
     /**
-     * Optional birth date for Chandra Bala and Tara Bala scoring.
+     * Optional birth date (YYYY-MM-DD), used only with purpose=naamkaran for the day counted from birth.
      *
      * @return the value, or null when not set
      */
@@ -162,7 +164,8 @@ public final class MuhurtaBestTimeParams {
     }
 
     /**
-     * Direction of travel (N, NE, E, SE, S, SW, W, NW), used only with purpose <code>yatra</code>. Optional.
+     * Direction of travel, used only with purpose=yatra (Disha Shool). Optional; full names such as north or
+     * south-east are also accepted.
      *
      * @return the value, or null when not set
      */
@@ -409,7 +412,9 @@ public final class MuhurtaBestTimeParams {
         }
 
         /**
-         * Sets <code>purpose</code>.
+         * Event the windows are scored for: vivah, graha_pravesh, naamkaran, vyapar, yatra, vahan,
+         * bhoomi_pujan or general (the default). Each purpose uses the scorer of its own /v1/muhurta
+         * validator; general uses a general auspiciousness scorer.
          *
          * @param purpose the value, or null to leave it out
          * @return this builder
@@ -431,7 +436,8 @@ public final class MuhurtaBestTimeParams {
         }
 
         /**
-         * Optional birth date for Chandra Bala and Tara Bala scoring. Wire name <code>birth_date</code>.
+         * Optional birth date (YYYY-MM-DD), used only with purpose=naamkaran for the day counted from birth.
+         * Wire name <code>birth_date</code>.
          *
          * @param birthDate the value, or null to leave it out
          * @return this builder
@@ -442,7 +448,8 @@ public final class MuhurtaBestTimeParams {
         }
 
         /**
-         * Optional birth date for Chandra Bala and Tara Bala scoring. Wire name <code>birth_date</code>.
+         * Optional birth date (YYYY-MM-DD), used only with purpose=naamkaran for the day counted from birth.
+         * Wire name <code>birth_date</code>.
          *
          * @param birthDate the date, sent as <code>YYYY-MM-DD</code>, or null
          * @return this builder
@@ -475,8 +482,8 @@ public final class MuhurtaBestTimeParams {
         }
 
         /**
-         * Direction of travel (N, NE, E, SE, S, SW, W, NW), used only with purpose <code>yatra</code>.
-         * Optional.
+         * Direction of travel, used only with purpose=yatra (Disha Shool). Optional; full names such as north
+         * or south-east are also accepted.
          *
          * @param direction the value, or null to leave it out
          * @return this builder
