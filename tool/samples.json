@@ -311,6 +311,67 @@
   },
   "/v1/festivals/vrat": {
    "type": "ekadashi"
+  },
+  "/v1/dasha/ashtottari": {
+   "depth": 2,
+   "scheme": 28,
+   "antarStart": "maha_lord"
+  },
+  "/v1/dasha/ashtottari/current": {
+   "at": "2027-01-15T00:00:00Z",
+   "scheme": 27,
+   "antarStart": "next_lord"
+  },
+  "/v1/chart/arudha-padas": {
+   "exception": "parashari",
+   "scorpioLord": "mars",
+   "aquariusLord": "saturn"
+  },
+  "/v1/chart/upapada": {
+   "exception": "none",
+   "scorpioLord": "ketu",
+   "aquariusLord": "rahu"
+  },
+  "/v1/chart/argala": {
+   "house": 7,
+   "includeEighth": true,
+   "nodeReversal": "rahu_ketu",
+   "vipareetaMinMalefics": 3
+  },
+  "/v1/muhurta/vahan": {
+   "date": "2027-01-18",
+   "time": "10:30"
+  },
+  "/v1/muhurta/bhoomi-pujan": {
+   "date": "2027-01-18",
+   "time": "10:30"
+  },
+  "/v1/muhurta/upanayan": {
+   "date": "2027-01-18",
+   "time": "10:30"
+  },
+  "/v1/muhurta/annaprashan": {
+   "date": "2027-01-18",
+   "time": "10:30",
+   "birthDate": "2026-07-01",
+   "sex": "female"
+  },
+  "/v1/muhurta/vidyarambh": {
+   "date": "2027-01-18",
+   "time": "10:30",
+   "birthDate": "2022-03-10"
+  },
+  "/v1/muhurta/karnavedha": {
+   "date": "2027-01-18",
+   "time": "10:30",
+   "birthDate": "2026-11-01"
+  },
+  "/v1/muhurta/best-time": {
+   "purpose": "yatra",
+   "direction": "NE"
+  },
+  "/v1/muhurta/yatra": {
+   "direction": "W"
   }
  }
 }

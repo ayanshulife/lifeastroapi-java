@@ -20,15 +20,20 @@ import java.util.TreeMap;
  * com.lifeastroapi.resources.Muhurta#yatra(MuhurtaYatraParams) client.muhurta().yatra()}.
  *
  * <p>Find auspicious Yatra (travel/journey) muhurta windows — avoids Disha Shool (directional inauspiciousness),
- * Rahu Kaal, Nak Shool, and favours Pushya/Hasta/Ashwini/Anuradha nakshatras for journeys. Each
- * <code>factors[]</code> item has a stable English <code>id</code> (e.g. <code>Tithi</code>,
- * <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow <code>lang</code>.
+ * Rahu Kaal, Nak Shool, and favours Pushya/Hasta/Ashwini/Anuradha nakshatras for journeys.
+ * <code>direction</code> (N, NE, E, SE, S, SW, W, NW; full names such as north are also accepted) is the
+ * direction of travel: when it is sent the weekday's Disha Shool is checked; without it there is no direction
+ * check. result.prohibited_by lists the classical prohibitions that apply (English factor ids); whenever it
+ * is not empty grade is <code>inauspicious</code> and is_acceptable is false. Each <code>factors[]</code>
+ * item has a stable English <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>);
+ * <code>name</code> and <code>value</code> follow <code>lang</code>.
  *
  * <pre>{@code
  * MuhurtaYatraParams params = MuhurtaYatraParams.builder()
  *     .place(Place.of(19.076, 72.8777, "Asia/Kolkata"))
  *     .date("2026-11-20")
  *     .time("12:00")
+ *     .direction("W")
  *     .build();
  * JsonNode result = client.muhurta().yatra(params);
  * }</pre>
@@ -43,6 +48,7 @@ public final class MuhurtaYatraParams {
     private final String date;
     private final String time;
     private final String ayanamsa;
+    private final String direction;
     private final String lang;
 
     private MuhurtaYatraParams(Builder b) {
@@ -52,6 +58,7 @@ public final class MuhurtaYatraParams {
         this.date = b.date;
         this.time = b.time;
         this.ayanamsa = b.ayanamsa;
+        this.direction = b.direction;
         this.lang = b.lang;
     }
 
@@ -119,6 +126,16 @@ public final class MuhurtaYatraParams {
     }
 
     /**
+     * Direction of travel (N, NE, E, SE, S, SW, W, NW; full names such as north are also accepted). Optional:
+     * without it there is no Disha Shool check.
+     *
+     * @return the value, or null when not set
+     */
+    public String direction() {
+        return direction;
+    }
+
+    /**
      * Response language. Sent as <code>lang</code> and <code>locale</code>.
      *
      * @return the wire value, or null when not set
@@ -150,6 +167,7 @@ public final class MuhurtaYatraParams {
         Wire.put(query, "date", date != null ? date : Wire.todayIn(tz));
         Wire.put(query, "time", time);
         Wire.put(query, "ayanamsa", ayanamsa);
+        Wire.put(query, "direction", direction);
         Wire.put(query, "lang", lang);
         Wire.put(query, "locale", lang);
         return query;
@@ -169,12 +187,13 @@ public final class MuhurtaYatraParams {
                 && Objects.equals(date, other.date)
                 && Objects.equals(time, other.time)
                 && Objects.equals(ayanamsa, other.ayanamsa)
+                && Objects.equals(direction, other.direction)
                 && Objects.equals(lang, other.lang);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(lat, lon, tz, date, time, ayanamsa, lang);
+        return Objects.hash(lat, lon, tz, date, time, ayanamsa, direction, lang);
     }
 
     @Override
@@ -205,6 +224,10 @@ public final class MuhurtaYatraParams {
             s.append(sep).append("ayanamsa=").append(ayanamsa);
             sep = ", ";
         }
+        if (direction != null) {
+            s.append(sep).append("direction=").append(direction);
+            sep = ", ";
+        }
         if (lang != null) {
             s.append(sep).append("lang=").append(lang);
             sep = ", ";
@@ -222,6 +245,7 @@ public final class MuhurtaYatraParams {
         private String date;
         private String time;
         private String ayanamsa;
+        private String direction;
         private String lang;
 
         private Builder() {
@@ -348,6 +372,18 @@ public final class MuhurtaYatraParams {
          */
         public Builder ayanamsa(String ayanamsa) {
             this.ayanamsa = ayanamsa;
+            return this;
+        }
+
+        /**
+         * Direction of travel (N, NE, E, SE, S, SW, W, NW; full names such as north are also accepted).
+         * Optional: without it there is no Disha Shool check.
+         *
+         * @param direction the value, or null to leave it out
+         * @return this builder
+         */
+        public Builder direction(String direction) {
+            this.direction = direction;
             return this;
         }
 

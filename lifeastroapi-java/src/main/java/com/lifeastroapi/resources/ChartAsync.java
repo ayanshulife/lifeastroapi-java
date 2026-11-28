@@ -7,6 +7,8 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.lifeastroapi.LifeAstroAsync;
 import com.lifeastroapi.RequestOptions;
 import com.lifeastroapi.errors.LifeAstroException;
+import com.lifeastroapi.params.ChartArgalaParams;
+import com.lifeastroapi.params.ChartArudhaPadasParams;
 import com.lifeastroapi.params.ChartAscendantParams;
 import com.lifeastroapi.params.ChartAshtakvargaParams;
 import com.lifeastroapi.params.ChartAshtakvargaPlanetParams;
@@ -32,6 +34,7 @@ import com.lifeastroapi.params.ChartPlanetsParams;
 import com.lifeastroapi.params.ChartSensitivityParams;
 import com.lifeastroapi.params.ChartShadbalaComponentParams;
 import com.lifeastroapi.params.ChartShadbalaParams;
+import com.lifeastroapi.params.ChartUpapadaParams;
 import com.lifeastroapi.params.ChartYogasParams;
 
 import java.util.Objects;
@@ -52,6 +55,117 @@ public final class ChartAsync {
      */
     public ChartAsync(LifeAstroAsync client) {
         this.client = client;
+    }
+
+    /**
+     * Argala and virodha argala on every house, or on one <code>house</code> (1-12) (10 credits): argala from
+     * the 2nd, 4th, 11th and 5th, obstructed from the 12th, 10th, 3rd and 9th, each pair with its grahas and
+     * a status (none, unobstructed, prevails, obstructed, tied), plus vipareeta argala. includeEighth adds
+     * the 8th-place argala (default false); nodeReversal: <code>ketu</code> (default), <code>rahu_ketu</code>
+     * or <code>none</code>; vipareetaMinMalefics: malefics in the 3rd needed for vipareeta argala (default
+     * 3). Display names follow <code>lang</code>; *_idx, *_id and status values stay the same in every
+     * language.
+     *
+     * <p>Cost: 10 credits per call. <code>GET /v1/chart/argala</code> Completes exceptionally with a {@link
+     * LifeAstroException} on an API error or a network failure.
+     *
+     * @param params the parameters, from {@link ChartArgalaParams#builder()}
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> argala(ChartArgalaParams params) {
+        return argala(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #argala(ChartArgalaParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link ChartArgalaParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> argala(ChartArgalaParams params, RequestOptions options) {
+        return argala(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #argala(ChartArgalaParams)}, mapped to your own class (a DTO, a <code>Map</code>, ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link ChartArgalaParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> argala(ChartArgalaParams params, Class<T> type) {
+        return argala(params, type, null);
+    }
+
+    /**
+     * Like {@link #argala(ChartArgalaParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link ChartArgalaParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> argala(ChartArgalaParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Arudha padas A1 to A12 with the working (10 credits): bhava sign, lord and its sign, count,
+     * exception_applied and the arudha sign and house (A1 is also AL, A12 also UL). exception:
+     * <code>parashari</code> (default) or <code>none</code>; scorpioLord: <code>mars</code> (default) or
+     * <code>ketu</code>; aquariusLord: <code>saturn</code> (default) or <code>rahu</code>. Display names
+     * follow <code>lang</code>; *_idx, *_id and status values stay the same in every language.
+     *
+     * <p>Cost: 10 credits per call. <code>GET /v1/chart/arudha-padas</code> Completes exceptionally with a
+     * {@link LifeAstroException} on an API error or a network failure.
+     *
+     * @param params the parameters, from {@link ChartArudhaPadasParams#builder()}
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> arudhaPadas(ChartArudhaPadasParams params) {
+        return arudhaPadas(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #arudhaPadas(ChartArudhaPadasParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link ChartArudhaPadasParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> arudhaPadas(ChartArudhaPadasParams params, RequestOptions options) {
+        return arudhaPadas(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #arudhaPadas(ChartArudhaPadasParams)}, mapped to your own class (a DTO, a <code>Map</code>,
+     * ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link ChartArudhaPadasParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> arudhaPadas(ChartArudhaPadasParams params, Class<T> type) {
+        return arudhaPadas(params, type, null);
+    }
+
+    /**
+     * Like {@link #arudhaPadas(ChartArudhaPadasParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link ChartArudhaPadasParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> arudhaPadas(ChartArudhaPadasParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
     }
 
     /**
@@ -1346,6 +1460,59 @@ public final class ChartAsync {
      * @return the response mapped to <code>type</code>, when it arrives
      */
     public <T> CompletableFuture<T> shadbalaComponent(ChartShadbalaComponentParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Upapada Lagna (UL, the arudha of the 12th house) (10 credits): the A12 working, the UL sign and house,
+     * its lord with sign, house and place from the UL, occupants, graha drishti and rashi drishti on it.
+     * Facts only, no judgement. Same options as chart.arudhaPadas. Display names follow <code>lang</code>;
+     * *_idx, *_id and status values stay the same in every language.
+     *
+     * <p>Cost: 10 credits per call. <code>GET /v1/chart/upapada</code> Completes exceptionally with a {@link
+     * LifeAstroException} on an API error or a network failure.
+     *
+     * @param params the parameters, from {@link ChartUpapadaParams#builder()}
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> upapada(ChartUpapadaParams params) {
+        return upapada(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #upapada(ChartUpapadaParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link ChartUpapadaParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> upapada(ChartUpapadaParams params, RequestOptions options) {
+        return upapada(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #upapada(ChartUpapadaParams)}, mapped to your own class (a DTO, a <code>Map</code>, ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link ChartUpapadaParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> upapada(ChartUpapadaParams params, Class<T> type) {
+        return upapada(params, type, null);
+    }
+
+    /**
+     * Like {@link #upapada(ChartUpapadaParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link ChartUpapadaParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> upapada(ChartUpapadaParams params, Class<T> type, RequestOptions options) {
         Objects.requireNonNull(params, "params");
         return client.request(params.toPath(), params.toQuery(), type, options);
     }

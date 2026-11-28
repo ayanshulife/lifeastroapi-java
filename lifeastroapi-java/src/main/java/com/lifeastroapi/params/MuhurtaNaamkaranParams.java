@@ -19,9 +19,10 @@ import java.util.TreeMap;
  * Parameters of <code>GET /v1/muhurta/naamkaran</code>, for {@link
  * com.lifeastroapi.resources.Muhurta#naamkaran(MuhurtaNaamkaranParams) client.muhurta().naamkaran()}.
  *
- * <p>Naamkaran (naming ceremony) muhurta windows. Each <code>factors[]</code> item has a stable English
- * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code>
- * follow <code>lang</code>.
+ * <p>Naamkaran (naming ceremony) muhurta windows. result.prohibited_by lists the classical prohibitions that
+ * apply (English factor ids); whenever it is not empty grade is <code>inauspicious</code> and is_acceptable
+ * is false. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g. <code>Tithi</code>,
+ * <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow <code>lang</code>.
  *
  * <pre>{@code
  * MuhurtaNaamkaranParams params = MuhurtaNaamkaranParams.builder()

@@ -21,9 +21,10 @@ import java.util.TreeMap;
  * client.muhurta().grahaPravesh()}.
  *
  * <p>Find auspicious Griha Pravesh (housewarming) muhurta windows in a date range — checks tithi, nakshatra,
- * vara, Sun position, and lagna for the ceremony. Each <code>factors[]</code> item has a stable English
- * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code>
- * follow <code>lang</code>.
+ * vara, Sun position, and lagna for the ceremony. result.prohibited_by lists the classical prohibitions that
+ * apply (English factor ids); whenever it is not empty grade is <code>inauspicious</code> and is_acceptable
+ * is false. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g. <code>Tithi</code>,
+ * <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow <code>lang</code>.
  *
  * <pre>{@code
  * MuhurtaGrahaPraveshParams params = MuhurtaGrahaPraveshParams.builder()

@@ -11,6 +11,8 @@ import com.lifeastroapi.params.CalendarMonthParams;
 import com.lifeastroapi.params.CalendarRituParams;
 import com.lifeastroapi.params.CalendarSamvatsaraParams;
 import com.lifeastroapi.params.CalendarSolsticesParams;
+import com.lifeastroapi.params.ChartArgalaParams;
+import com.lifeastroapi.params.ChartArudhaPadasParams;
 import com.lifeastroapi.params.ChartAscendantParams;
 import com.lifeastroapi.params.ChartAshtakvargaParams;
 import com.lifeastroapi.params.ChartAshtakvargaPlanetParams;
@@ -36,7 +38,10 @@ import com.lifeastroapi.params.ChartPlanetsParams;
 import com.lifeastroapi.params.ChartSensitivityParams;
 import com.lifeastroapi.params.ChartShadbalaComponentParams;
 import com.lifeastroapi.params.ChartShadbalaParams;
+import com.lifeastroapi.params.ChartUpapadaParams;
 import com.lifeastroapi.params.ChartYogasParams;
+import com.lifeastroapi.params.DashaAshtottariCurrentParams;
+import com.lifeastroapi.params.DashaAshtottariParams;
 import com.lifeastroapi.params.DashaCharAntarParams;
 import com.lifeastroapi.params.DashaCharCurrentParams;
 import com.lifeastroapi.params.DashaCharMahaParams;
@@ -84,14 +89,20 @@ import com.lifeastroapi.params.MilanShaniDoshaParams;
 import com.lifeastroapi.params.MilanStreeDirghaParams;
 import com.lifeastroapi.params.MilanSummaryParams;
 import com.lifeastroapi.params.MilanVivahPhalParams;
+import com.lifeastroapi.params.MuhurtaAnnaprashanParams;
 import com.lifeastroapi.params.MuhurtaBestTimeParams;
+import com.lifeastroapi.params.MuhurtaBhoomiPujanParams;
 import com.lifeastroapi.params.MuhurtaChandraBalaParams;
 import com.lifeastroapi.params.MuhurtaGrahaPraveshParams;
+import com.lifeastroapi.params.MuhurtaKarnavedhaParams;
 import com.lifeastroapi.params.MuhurtaNaamkaranParams;
 import com.lifeastroapi.params.MuhurtaPanchakaRahitaParams;
 import com.lifeastroapi.params.MuhurtaSarvarthaSiddhiParams;
 import com.lifeastroapi.params.MuhurtaShubhaYogaParams;
 import com.lifeastroapi.params.MuhurtaTaraBalaParams;
+import com.lifeastroapi.params.MuhurtaUpanayanParams;
+import com.lifeastroapi.params.MuhurtaVahanParams;
+import com.lifeastroapi.params.MuhurtaVidyarambhParams;
 import com.lifeastroapi.params.MuhurtaVivahParams;
 import com.lifeastroapi.params.MuhurtaVyaparParams;
 import com.lifeastroapi.params.MuhurtaYatraParams;
@@ -411,6 +422,12 @@ final class Samples {
     }
 
     private static void addChart(List<Sample> all) {
+        all.add(new Sample("chart.argala", "/v1/chart/argala", "birth", true,
+                (c, lang) -> c.chart().argala(ChartArgalaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).house(7).includeEighth(true).nodeReversal("rahu_ketu").vipareetaMinMalefics(3).lang(lang).build()),
+                (c, lang) -> c.chart().argala(ChartArgalaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).house(7).includeEighth(true).nodeReversal("rahu_ketu").vipareetaMinMalefics(3).lang(lang).build())));
+        all.add(new Sample("chart.arudhaPadas", "/v1/chart/arudha-padas", "birth", true,
+                (c, lang) -> c.chart().arudhaPadas(ChartArudhaPadasParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).exception("parashari").scorpioLord("mars").aquariusLord("saturn").lang(lang).build()),
+                (c, lang) -> c.chart().arudhaPadas(ChartArudhaPadasParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).exception("parashari").scorpioLord("mars").aquariusLord("saturn").lang(lang).build())));
         all.add(new Sample("chart.ascendant", "/v1/chart/ascendant", "birth", true,
                 (c, lang) -> c.chart().ascendant(ChartAscendantParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).lang(lang).build()),
                 (c, lang) -> c.chart().ascendant(ChartAscendantParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).lang(lang).build())));
@@ -486,12 +503,21 @@ final class Samples {
         all.add(new Sample("chart.shadbalaComponent", "/v1/chart/shadbala/{component}", "birth", true,
                 (c, lang) -> c.chart().shadbalaComponent(ChartShadbalaComponentParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).component("sthana").lang(lang).build()),
                 (c, lang) -> c.chart().shadbalaComponent(ChartShadbalaComponentParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).component("sthana").lang(lang).build())));
+        all.add(new Sample("chart.upapada", "/v1/chart/upapada", "birth", true,
+                (c, lang) -> c.chart().upapada(ChartUpapadaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).exception("none").scorpioLord("ketu").aquariusLord("rahu").lang(lang).build()),
+                (c, lang) -> c.chart().upapada(ChartUpapadaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).exception("none").scorpioLord("ketu").aquariusLord("rahu").lang(lang).build())));
         all.add(new Sample("chart.yogas", "/v1/chart/yogas", "birth", false,
                 (c, lang) -> c.chart().yogas(ChartYogasParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).build()),
                 (c, lang) -> c.chart().yogas(ChartYogasParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).build())));
     }
 
     private static void addDasha(List<Sample> all) {
+        all.add(new Sample("dasha.ashtottari", "/v1/dasha/ashtottari", "birth", true,
+                (c, lang) -> c.dasha().ashtottari(DashaAshtottariParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).depth(2).scheme(28).antarStart("maha_lord").lang(lang).build()),
+                (c, lang) -> c.dasha().ashtottari(DashaAshtottariParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).depth(2).scheme(28).antarStart("maha_lord").lang(lang).build())));
+        all.add(new Sample("dasha.ashtottariCurrent", "/v1/dasha/ashtottari/current", "birth", true,
+                (c, lang) -> c.dasha().ashtottariCurrent(DashaAshtottariCurrentParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).at("2027-01-15T00:00:00Z").scheme(27).antarStart("next_lord").lang(lang).build()),
+                (c, lang) -> c.dasha().ashtottariCurrent(DashaAshtottariCurrentParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).at("2027-01-15T00:00:00Z").scheme(27).antarStart("next_lord").lang(lang).build())));
         all.add(new Sample("dasha.charAntar", "/v1/dasha/char/{md}/{ad}", "birth", true,
                 (c, lang) -> c.dasha().charAntar(DashaCharAntarParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).md("leo").ad("scorpio").lang(lang).build()),
                 (c, lang) -> c.dasha().charAntar(DashaCharAntarParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).md("leo").ad("scorpio").lang(lang).build())));
@@ -675,15 +701,24 @@ final class Samples {
     }
 
     private static void addMuhurta(List<Sample> all) {
+        all.add(new Sample("muhurta.annaprashan", "/v1/muhurta/annaprashan", "moment", true,
+                (c, lang) -> c.muhurta().annaprashan(MuhurtaAnnaprashanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").birthDate("2026-07-01").sex("female").lang(lang).build()),
+                (c, lang) -> c.muhurta().annaprashan(MuhurtaAnnaprashanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").birthDate("2026-07-01").sex("female").lang(lang).build())));
         all.add(new Sample("muhurta.bestTime", "/v1/muhurta/best-time", "muhurta", true,
-                (c, lang) -> c.muhurta().bestTime(MuhurtaBestTimeParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).startDate("2026-11-01").endDate("2026-11-30").lang(lang).build()),
-                (c, lang) -> c.muhurta().bestTime(MuhurtaBestTimeParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).startDate("2026-11-01").endDate("2026-11-30").lang(lang).build())));
+                (c, lang) -> c.muhurta().bestTime(MuhurtaBestTimeParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).startDate("2026-11-01").endDate("2026-11-30").purpose("yatra").direction("NE").lang(lang).build()),
+                (c, lang) -> c.muhurta().bestTime(MuhurtaBestTimeParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).startDate("2026-11-01").endDate("2026-11-30").purpose("yatra").direction("NE").lang(lang).build())));
+        all.add(new Sample("muhurta.bhoomiPujan", "/v1/muhurta/bhoomi-pujan", "moment", true,
+                (c, lang) -> c.muhurta().bhoomiPujan(MuhurtaBhoomiPujanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").lang(lang).build()),
+                (c, lang) -> c.muhurta().bhoomiPujan(MuhurtaBhoomiPujanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").lang(lang).build())));
         all.add(new Sample("muhurta.chandraBala", "/v1/muhurta/chandra-bala", "birth", false,
                 (c, lang) -> c.muhurta().chandraBala(MuhurtaChandraBalaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).birthMoonSign(3).build()),
                 (c, lang) -> c.muhurta().chandraBala(MuhurtaChandraBalaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).birthMoonSign(3).build())));
         all.add(new Sample("muhurta.grahaPravesh", "/v1/muhurta/graha-pravesh", "moment", true,
                 (c, lang) -> c.muhurta().grahaPravesh(MuhurtaGrahaPraveshParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build()),
                 (c, lang) -> c.muhurta().grahaPravesh(MuhurtaGrahaPraveshParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build())));
+        all.add(new Sample("muhurta.karnavedha", "/v1/muhurta/karnavedha", "moment", true,
+                (c, lang) -> c.muhurta().karnavedha(MuhurtaKarnavedhaParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").birthDate("2026-11-01").lang(lang).build()),
+                (c, lang) -> c.muhurta().karnavedha(MuhurtaKarnavedhaParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").birthDate("2026-11-01").lang(lang).build())));
         all.add(new Sample("muhurta.naamkaran", "/v1/muhurta/naamkaran", "moment", true,
                 (c, lang) -> c.muhurta().naamkaran(MuhurtaNaamkaranParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").birthDate("2026-11-05").lang(lang).build()),
                 (c, lang) -> c.muhurta().naamkaran(MuhurtaNaamkaranParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").birthDate("2026-11-05").lang(lang).build())));
@@ -699,6 +734,15 @@ final class Samples {
         all.add(new Sample("muhurta.taraBala", "/v1/muhurta/tara-bala", "birth", false,
                 (c, lang) -> c.muhurta().taraBala(MuhurtaTaraBalaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).birthNak(7).build()),
                 (c, lang) -> c.muhurta().taraBala(MuhurtaTaraBalaParams.builder().birth(BirthInput.of("1990-01-15", "10:30", "Asia/Kolkata", 19.076, 72.8777)).birthNak(7).build())));
+        all.add(new Sample("muhurta.upanayan", "/v1/muhurta/upanayan", "moment", true,
+                (c, lang) -> c.muhurta().upanayan(MuhurtaUpanayanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").lang(lang).build()),
+                (c, lang) -> c.muhurta().upanayan(MuhurtaUpanayanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").lang(lang).build())));
+        all.add(new Sample("muhurta.vahan", "/v1/muhurta/vahan", "moment", true,
+                (c, lang) -> c.muhurta().vahan(MuhurtaVahanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").lang(lang).build()),
+                (c, lang) -> c.muhurta().vahan(MuhurtaVahanParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").lang(lang).build())));
+        all.add(new Sample("muhurta.vidyarambh", "/v1/muhurta/vidyarambh", "moment", true,
+                (c, lang) -> c.muhurta().vidyarambh(MuhurtaVidyarambhParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").birthDate("2022-03-10").lang(lang).build()),
+                (c, lang) -> c.muhurta().vidyarambh(MuhurtaVidyarambhParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2027-01-18").time("10:30").birthDate("2022-03-10").lang(lang).build())));
         all.add(new Sample("muhurta.vivah", "/v1/muhurta/vivah", "moment", true,
                 (c, lang) -> c.muhurta().vivah(MuhurtaVivahParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build()),
                 (c, lang) -> c.muhurta().vivah(MuhurtaVivahParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build())));
@@ -706,8 +750,8 @@ final class Samples {
                 (c, lang) -> c.muhurta().vyapar(MuhurtaVyaparParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build()),
                 (c, lang) -> c.muhurta().vyapar(MuhurtaVyaparParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build())));
         all.add(new Sample("muhurta.yatra", "/v1/muhurta/yatra", "moment", true,
-                (c, lang) -> c.muhurta().yatra(MuhurtaYatraParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build()),
-                (c, lang) -> c.muhurta().yatra(MuhurtaYatraParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").lang(lang).build())));
+                (c, lang) -> c.muhurta().yatra(MuhurtaYatraParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").direction("W").lang(lang).build()),
+                (c, lang) -> c.muhurta().yatra(MuhurtaYatraParams.builder().place(Place.of(19.076, 72.8777, "Asia/Kolkata")).date("2026-11-20").time("12:00").direction("W").lang(lang).build())));
     }
 
     private static void addNarrative(List<Sample> all) {

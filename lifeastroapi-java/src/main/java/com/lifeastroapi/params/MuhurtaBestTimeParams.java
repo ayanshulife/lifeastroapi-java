@@ -19,9 +19,13 @@ import java.util.TreeMap;
  * com.lifeastroapi.resources.Muhurta#bestTime(MuhurtaBestTimeParams) client.muhurta().bestTime()}.
  *
  * <p>Best-scoring muhurta windows in a date range. <code>purpose</code> is <code>general</code> (default),
- * <code>vivah</code>, <code>graha_pravesh</code> or <code>naamkaran</code>; <code>topN</code> (1-20, default
- * 5) sets how many windows come back; <code>birthDate</code> (YYYY-MM-DD) weights the windows by the person's
- * tara bala and chandra bala. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
+ * <code>vivah</code>, <code>graha_pravesh</code>, <code>naamkaran</code>, <code>vyapar</code>,
+ * <code>yatra</code>, <code>vahan</code> or <code>bhoomi_pujan</code>; each purpose uses the scorer of its
+ * own muhurta method, and moments under one of its classical prohibitions are never returned, so fewer
+ * windows (or none) can come back. <code>direction</code> (N, NE, E, SE, S, SW, W, NW) is the direction of
+ * travel, used only with purpose <code>yatra</code>. <code>topN</code> (1-20, default 5) sets how many
+ * windows come back; <code>birthDate</code> (YYYY-MM-DD) weights the windows by the person's tara bala and
+ * chandra bala. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
  * <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow
  * <code>lang</code>.
  *
@@ -30,6 +34,8 @@ import java.util.TreeMap;
  *     .place(Place.of(19.076, 72.8777, "Asia/Kolkata"))
  *     .startDate("2026-11-01")
  *     .endDate("2026-11-30")
+ *     .purpose("yatra")
+ *     .direction("NE")
  *     .build();
  * JsonNode result = client.muhurta().bestTime(params);
  * }</pre>
@@ -48,6 +54,7 @@ public final class MuhurtaBestTimeParams {
     private final Integer topN;
     private final String birthDate;
     private final String ayanamsa;
+    private final String direction;
     private final String lang;
 
     private MuhurtaBestTimeParams(Builder b) {
@@ -60,6 +67,7 @@ public final class MuhurtaBestTimeParams {
         this.topN = b.topN;
         this.birthDate = b.birthDate;
         this.ayanamsa = b.ayanamsa;
+        this.direction = b.direction;
         this.lang = b.lang;
     }
 
@@ -154,6 +162,15 @@ public final class MuhurtaBestTimeParams {
     }
 
     /**
+     * Direction of travel (N, NE, E, SE, S, SW, W, NW), used only with purpose <code>yatra</code>. Optional.
+     *
+     * @return the value, or null when not set
+     */
+    public String direction() {
+        return direction;
+    }
+
+    /**
      * Response language. Sent as <code>lang</code> and <code>locale</code>.
      *
      * @return the wire value, or null when not set
@@ -187,6 +204,7 @@ public final class MuhurtaBestTimeParams {
         Wire.put(query, "top_n", topN);
         Wire.put(query, "birth_date", birthDate);
         Wire.put(query, "ayanamsa", ayanamsa);
+        Wire.put(query, "direction", direction);
         Wire.put(query, "lang", lang);
         Wire.put(query, "locale", lang);
         return query;
@@ -209,12 +227,13 @@ public final class MuhurtaBestTimeParams {
                 && Objects.equals(topN, other.topN)
                 && Objects.equals(birthDate, other.birthDate)
                 && Objects.equals(ayanamsa, other.ayanamsa)
+                && Objects.equals(direction, other.direction)
                 && Objects.equals(lang, other.lang);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(lat, lon, tz, startDate, endDate, purpose, topN, birthDate, ayanamsa, lang);
+        return Objects.hash(lat, lon, tz, startDate, endDate, purpose, topN, birthDate, ayanamsa, direction, lang);
     }
 
     @Override
@@ -257,6 +276,10 @@ public final class MuhurtaBestTimeParams {
             s.append(sep).append("ayanamsa=").append(ayanamsa);
             sep = ", ";
         }
+        if (direction != null) {
+            s.append(sep).append("direction=").append(direction);
+            sep = ", ";
+        }
         if (lang != null) {
             s.append(sep).append("lang=").append(lang);
             sep = ", ";
@@ -277,6 +300,7 @@ public final class MuhurtaBestTimeParams {
         private Integer topN;
         private String birthDate;
         private String ayanamsa;
+        private String direction;
         private String lang;
 
         private Builder() {
@@ -447,6 +471,18 @@ public final class MuhurtaBestTimeParams {
          */
         public Builder ayanamsa(String ayanamsa) {
             this.ayanamsa = ayanamsa;
+            return this;
+        }
+
+        /**
+         * Direction of travel (N, NE, E, SE, S, SW, W, NW), used only with purpose <code>yatra</code>.
+         * Optional.
+         *
+         * @param direction the value, or null to leave it out
+         * @return this builder
+         */
+        public Builder direction(String direction) {
+            this.direction = direction;
             return this;
         }
 

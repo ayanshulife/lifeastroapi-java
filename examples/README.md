@@ -1,6 +1,6 @@
 # Examples
 
-Both examples use the published artifacts (`com.lifeastroapi:*:1.0.0`). To run them against your
+Both examples use the published artifacts (`com.lifeastroapi:*:1.1.0`). To run them against your
 checkout instead, first install it locally: `./mvnw install` in the repository root.
 
 ## [quickstart](quickstart/)

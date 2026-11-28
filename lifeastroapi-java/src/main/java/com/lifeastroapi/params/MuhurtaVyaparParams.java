@@ -20,9 +20,11 @@ import java.util.TreeMap;
  * com.lifeastroapi.resources.Muhurta#vyapar(MuhurtaVyaparParams) client.muhurta().vyapar()}.
  *
  * <p>Find auspicious Vyapar (business/trade) muhurta windows — suitable for starting a business, signing
- * contracts, launching a product, or opening a shop. Each <code>factors[]</code> item has a stable English
- * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code>
- * follow <code>lang</code>.
+ * contracts, launching a product, or opening a shop. result.prohibited_by lists the classical prohibitions
+ * that apply (English factor ids); whenever it is not empty grade is <code>inauspicious</code> and
+ * is_acceptable is false. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
+ * <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow
+ * <code>lang</code>.
  *
  * <pre>{@code
  * MuhurtaVyaparParams params = MuhurtaVyaparParams.builder()

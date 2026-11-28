@@ -1,5 +1,5 @@
 {
- "node_entries": 323,
+ "node_entries": 334,
  "methods": [
   {
    "key": "ashtakavarga.bhinna",
@@ -657,6 +657,284 @@
      "kind": "scalar",
      "wires": [
       "alt"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "chart.argala",
+   "nodeKey": "chart.argala",
+   "path": "/v1/chart/argala",
+   "shape": "birth",
+   "cost": 10,
+   "params": "ChartArgalaParams",
+   "extras": [
+    {
+     "wire": "house",
+     "field": "house",
+     "required": false
+    },
+    {
+     "wire": "include_eighth",
+     "field": "includeEighth",
+     "required": false
+    },
+    {
+     "wire": "node_reversal",
+     "field": "nodeReversal",
+     "required": false
+    },
+    {
+     "wire": "vipareeta_min_malefics",
+     "field": "vipareetaMinMalefics",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "houseSystem",
+     "type": "HouseSystem",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "house_system"
+     ]
+    },
+    {
+     "name": "house",
+     "type": "Integer",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "house"
+     ]
+    },
+    {
+     "name": "includeEighth",
+     "type": "Boolean",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "include_eighth"
+     ]
+    },
+    {
+     "name": "nodeReversal",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "node_reversal"
+     ]
+    },
+    {
+     "name": "vipareetaMinMalefics",
+     "type": "Integer",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "vipareeta_min_malefics"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "chart.arudhaPadas",
+   "nodeKey": "chart.arudhaPadas",
+   "path": "/v1/chart/arudha-padas",
+   "shape": "birth",
+   "cost": 10,
+   "params": "ChartArudhaPadasParams",
+   "extras": [
+    {
+     "wire": "exception",
+     "field": "exception",
+     "required": false
+    },
+    {
+     "wire": "scorpio_lord",
+     "field": "scorpioLord",
+     "required": false
+    },
+    {
+     "wire": "aquarius_lord",
+     "field": "aquariusLord",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "houseSystem",
+     "type": "HouseSystem",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "house_system"
+     ]
+    },
+    {
+     "name": "exception",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "exception"
+     ]
+    },
+    {
+     "name": "scorpioLord",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "scorpio_lord"
+     ]
+    },
+    {
+     "name": "aquariusLord",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "aquarius_lord"
      ]
     },
     {
@@ -3044,6 +3322,138 @@
    ]
   },
   {
+   "key": "chart.upapada",
+   "nodeKey": "chart.upapada",
+   "path": "/v1/chart/upapada",
+   "shape": "birth",
+   "cost": 10,
+   "params": "ChartUpapadaParams",
+   "extras": [
+    {
+     "wire": "exception",
+     "field": "exception",
+     "required": false
+    },
+    {
+     "wire": "scorpio_lord",
+     "field": "scorpioLord",
+     "required": false
+    },
+    {
+     "wire": "aquarius_lord",
+     "field": "aquariusLord",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "houseSystem",
+     "type": "HouseSystem",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "house_system"
+     ]
+    },
+    {
+     "name": "exception",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "exception"
+     ]
+    },
+    {
+     "name": "scorpioLord",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "scorpio_lord"
+     ]
+    },
+    {
+     "name": "aquariusLord",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "aquarius_lord"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
    "key": "chart.yogas",
    "nodeKey": "chart.yogas",
    "path": "/v1/chart/yogas",
@@ -3142,6 +3552,270 @@
      "kind": "scalar",
      "wires": [
       "gender"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dasha.ashtottari",
+   "nodeKey": "dasha.ashtottari",
+   "path": "/v1/dasha/ashtottari",
+   "shape": "birth",
+   "cost": 10,
+   "params": "DashaAshtottariParams",
+   "extras": [
+    {
+     "wire": "depth",
+     "field": "depth",
+     "required": false
+    },
+    {
+     "wire": "scheme",
+     "field": "scheme",
+     "required": false
+    },
+    {
+     "wire": "antar_start",
+     "field": "antarStart",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "houseSystem",
+     "type": "HouseSystem",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "house_system"
+     ]
+    },
+    {
+     "name": "depth",
+     "type": "Integer",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "depth"
+     ]
+    },
+    {
+     "name": "scheme",
+     "type": "Integer",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "scheme"
+     ]
+    },
+    {
+     "name": "antarStart",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "antar_start"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dasha.ashtottariCurrent",
+   "nodeKey": "dasha.ashtottariCurrent",
+   "path": "/v1/dasha/ashtottari/current",
+   "shape": "birth",
+   "cost": 10,
+   "params": "DashaAshtottariCurrentParams",
+   "extras": [
+    {
+     "wire": "at",
+     "field": "at",
+     "required": false
+    },
+    {
+     "wire": "scheme",
+     "field": "scheme",
+     "required": false
+    },
+    {
+     "wire": "antar_start",
+     "field": "antarStart",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "houseSystem",
+     "type": "HouseSystem",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "house_system"
+     ]
+    },
+    {
+     "name": "at",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "at"
+     ]
+    },
+    {
+     "name": "scheme",
+     "type": "Integer",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "scheme"
+     ]
+    },
+    {
+     "name": "antarStart",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "antar_start"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
      ]
     }
    ]
@@ -7123,6 +7797,115 @@
    ]
   },
   {
+   "key": "muhurta.annaprashan",
+   "nodeKey": "muhurta.annaprashan",
+   "path": "/v1/muhurta/annaprashan",
+   "shape": "moment",
+   "cost": 20,
+   "params": "MuhurtaAnnaprashanParams",
+   "extras": [
+    {
+     "wire": "birth_date",
+     "field": "birthDate",
+     "required": false
+    },
+    {
+     "wire": "sex",
+     "field": "sex",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "birthDate",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "birth_date"
+     ]
+    },
+    {
+     "name": "sex",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "sex"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
    "key": "muhurta.bestTime",
    "nodeKey": "muhurta.bestTime",
    "path": "/v1/muhurta/best-time",
@@ -7148,6 +7931,11 @@
     {
      "wire": "ayanamsa",
      "field": "ayanamsa",
+     "required": false
+    },
+    {
+     "wire": "direction",
+     "field": "direction",
      "required": false
     },
     {
@@ -7227,6 +8015,96 @@
      "kind": "scalar",
      "wires": [
       "birth_date"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "direction",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "direction"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "muhurta.bhoomiPujan",
+   "nodeKey": "muhurta.bhoomiPujan",
+   "path": "/v1/muhurta/bhoomi-pujan",
+   "shape": "moment",
+   "cost": 20,
+   "params": "MuhurtaBhoomiPujanParams",
+   "extras": [
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "time"
      ]
     },
     {
@@ -7406,6 +8284,101 @@
      "kind": "scalar",
      "wires": [
       "ayanamsa"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "muhurta.karnavedha",
+   "nodeKey": "muhurta.karnavedha",
+   "path": "/v1/muhurta/karnavedha",
+   "shape": "moment",
+   "cost": 20,
+   "params": "MuhurtaKarnavedhaParams",
+   "extras": [
+    {
+     "wire": "birth_date",
+     "field": "birthDate",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "birthDate",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "birth_date"
      ]
     },
     {
@@ -7848,6 +8821,263 @@
    ]
   },
   {
+   "key": "muhurta.upanayan",
+   "nodeKey": "muhurta.upanayan",
+   "path": "/v1/muhurta/upanayan",
+   "shape": "moment",
+   "cost": 20,
+   "params": "MuhurtaUpanayanParams",
+   "extras": [
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "muhurta.vahan",
+   "nodeKey": "muhurta.vahan",
+   "path": "/v1/muhurta/vahan",
+   "shape": "moment",
+   "cost": 20,
+   "params": "MuhurtaVahanParams",
+   "extras": [
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "muhurta.vidyarambh",
+   "nodeKey": "muhurta.vidyarambh",
+   "path": "/v1/muhurta/vidyarambh",
+   "shape": "moment",
+   "cost": 20,
+   "params": "MuhurtaVidyarambhParams",
+   "extras": [
+    {
+     "wire": "birth_date",
+     "field": "birthDate",
+     "required": false
+    },
+    {
+     "wire": "lang",
+     "field": "lang",
+     "required": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "lat",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lat"
+     ]
+    },
+    {
+     "name": "lon",
+     "type": "Double",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "lon"
+     ]
+    },
+    {
+     "name": "tz",
+     "type": "String",
+     "required": true,
+     "kind": "scalar",
+     "wires": [
+      "tz"
+     ]
+    },
+    {
+     "name": "date",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "date"
+     ]
+    },
+    {
+     "name": "time",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "time"
+     ]
+    },
+    {
+     "name": "ayanamsa",
+     "type": "Ayanamsa",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "ayanamsa"
+     ]
+    },
+    {
+     "name": "birthDate",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "birth_date"
+     ]
+    },
+    {
+     "name": "lang",
+     "type": "Lang",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "lang",
+      "locale"
+     ]
+    }
+   ]
+  },
+  {
    "key": "muhurta.vivah",
    "nodeKey": "muhurta.vivah",
    "path": "/v1/muhurta/vivah",
@@ -8018,6 +9248,11 @@
    "params": "MuhurtaYatraParams",
    "extras": [
     {
+     "wire": "direction",
+     "field": "direction",
+     "required": false
+    },
+    {
      "wire": "lang",
      "field": "lang",
      "required": false
@@ -8076,6 +9311,15 @@
      "kind": "scalar",
      "wires": [
       "ayanamsa"
+     ]
+    },
+    {
+     "name": "direction",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "direction"
      ]
     },
     {

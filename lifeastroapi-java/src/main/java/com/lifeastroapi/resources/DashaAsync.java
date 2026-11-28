@@ -7,6 +7,8 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.lifeastroapi.LifeAstroAsync;
 import com.lifeastroapi.RequestOptions;
 import com.lifeastroapi.errors.LifeAstroException;
+import com.lifeastroapi.params.DashaAshtottariCurrentParams;
+import com.lifeastroapi.params.DashaAshtottariParams;
 import com.lifeastroapi.params.DashaCharAntarParams;
 import com.lifeastroapi.params.DashaCharCurrentParams;
 import com.lifeastroapi.params.DashaCharMahaParams;
@@ -38,6 +40,114 @@ public final class DashaAsync {
      */
     public DashaAsync(LifeAstroAsync client) {
         this.client = client;
+    }
+
+    /**
+     * Full Ashtottari dasha tree (10 credits): the 108-year cycle of 8 lords from the Moon's nakshatra at
+     * birth, with balance at birth and applicability (the Rahu and paksha conditions, information only).
+     * depth: 1 mahadashas (default), 2 with antardashas, 3 with pratyantardashas. scheme: 28 (default, with
+     * Abhijit) or 27. antarStart: <code>maha_lord</code> (default) or <code>next_lord</code>.
+     *
+     * <p>Cost: 10 credits per call. <code>GET /v1/dasha/ashtottari</code> Completes exceptionally with a {@link
+     * LifeAstroException} on an API error or a network failure.
+     *
+     * @param params the parameters, from {@link DashaAshtottariParams#builder()}
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> ashtottari(DashaAshtottariParams params) {
+        return ashtottari(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #ashtottari(DashaAshtottariParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link DashaAshtottariParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> ashtottari(DashaAshtottariParams params, RequestOptions options) {
+        return ashtottari(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #ashtottari(DashaAshtottariParams)}, mapped to your own class (a DTO, a <code>Map</code>,
+     * ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link DashaAshtottariParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> ashtottari(DashaAshtottariParams params, Class<T> type) {
+        return ashtottari(params, type, null);
+    }
+
+    /**
+     * Like {@link #ashtottari(DashaAshtottariParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link DashaAshtottariParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> ashtottari(DashaAshtottariParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Ashtottari mahadasha and antardasha running at <code>at</code> (UTC, RFC 3339 or YYYY-MM-DD; now when
+     * left out) (10 credits). Same scheme and antarStart options as dasha.ashtottari; a moment outside the
+     * chart's 108 years is a 400 invalid_param.
+     *
+     * <p>Cost: 10 credits per call. <code>GET /v1/dasha/ashtottari/current</code> Completes exceptionally with a
+     * {@link LifeAstroException} on an API error or a network failure.
+     *
+     * @param params the parameters, from {@link DashaAshtottariCurrentParams#builder()}
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> ashtottariCurrent(DashaAshtottariCurrentParams params) {
+        return ashtottariCurrent(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #ashtottariCurrent(DashaAshtottariCurrentParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link DashaAshtottariCurrentParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON, when it arrives
+     */
+    public CompletableFuture<JsonNode> ashtottariCurrent(DashaAshtottariCurrentParams params, RequestOptions options) {
+        return ashtottariCurrent(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #ashtottariCurrent(DashaAshtottariCurrentParams)}, mapped to your own class (a DTO, a
+     * <code>Map</code>, ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link DashaAshtottariCurrentParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> ashtottariCurrent(DashaAshtottariCurrentParams params, Class<T> type) {
+        return ashtottariCurrent(params, type, null);
+    }
+
+    /**
+     * Like {@link #ashtottariCurrent(DashaAshtottariCurrentParams)}, mapped to your own class, with per-call
+     * options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link DashaAshtottariCurrentParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>, when it arrives
+     */
+    public <T> CompletableFuture<T> ashtottariCurrent(DashaAshtottariCurrentParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
     }
 
     /**

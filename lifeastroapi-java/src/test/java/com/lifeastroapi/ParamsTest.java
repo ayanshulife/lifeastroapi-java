@@ -12,12 +12,17 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import com.lifeastroapi.params.AshtakavargaKakshaParams;
 import com.lifeastroapi.params.AshtakavargaTransitScoreParams;
 import com.lifeastroapi.params.CalendarRituParams;
+import com.lifeastroapi.params.ChartArgalaParams;
+import com.lifeastroapi.params.ChartArudhaPadasParams;
 import com.lifeastroapi.params.ChartDivisionalParams;
 import com.lifeastroapi.params.ChartDoshasParams;
 import com.lifeastroapi.params.ChartKundliFactsParams;
 import com.lifeastroapi.params.ChartPlanetsParams;
 import com.lifeastroapi.params.ChartSensitivityParams;
+import com.lifeastroapi.params.ChartUpapadaParams;
 import com.lifeastroapi.params.ChartYogasParams;
+import com.lifeastroapi.params.DashaAshtottariCurrentParams;
+import com.lifeastroapi.params.DashaAshtottariParams;
 import com.lifeastroapi.params.DashaCharCurrentParams;
 import com.lifeastroapi.params.FestivalsMonthParams;
 import com.lifeastroapi.params.HoroscopeDailyParams;
@@ -27,7 +32,14 @@ import com.lifeastroapi.params.MilanDashaSyncParams;
 import com.lifeastroapi.params.MilanMangalDoshaParams;
 import com.lifeastroapi.params.MilanOverlayParams;
 import com.lifeastroapi.params.MilanSummaryParams;
+import com.lifeastroapi.params.MuhurtaAnnaprashanParams;
 import com.lifeastroapi.params.MuhurtaBestTimeParams;
+import com.lifeastroapi.params.MuhurtaBhoomiPujanParams;
+import com.lifeastroapi.params.MuhurtaKarnavedhaParams;
+import com.lifeastroapi.params.MuhurtaUpanayanParams;
+import com.lifeastroapi.params.MuhurtaVahanParams;
+import com.lifeastroapi.params.MuhurtaVidyarambhParams;
+import com.lifeastroapi.params.MuhurtaYatraParams;
 import com.lifeastroapi.params.NarrativeDashaPhalParams;
 import com.lifeastroapi.params.NarrativeHoroscopeDailyByLagnaParams;
 import com.lifeastroapi.params.NarrativeMilanParams;
@@ -401,6 +413,81 @@ class ParamsTest {
         r = call(c -> c.reports().horoscopeWeekly(ReportsHoroscopeWeeklyParams.builder().rashi("Aries").week("2026-W47").build()));
         assertEquals("2026-W47", r.query().get("week"));
         assertEquals("aries", r.query().get("rashi"));
+    }
+
+    @Test
+    void ashtottariJaiminiAndMuhurtaRites() {
+        StubServer.Recorded r = call(c -> c.dasha().ashtottari(DashaAshtottariParams.builder()
+                .birth(ARJUN).depth(2).scheme(27).antarStart("next_lord").lang("hi").build()));
+        assertEquals("/v1/dasha/ashtottari", r.path());
+        assertEquals("1990-01-15", r.query().get("date"));
+        assertNull(r.query().get("birth.date"));
+        assertEquals("2", r.query().get("depth"));
+        assertEquals("27", r.query().get("scheme"));
+        assertEquals("next_lord", r.query().get("antar_start"));
+        assertEquals("hi", r.query().get("lang"));
+        assertEquals("hi", r.query().get("locale"));
+
+        r = call(c -> c.dasha().ashtottariCurrent(DashaAshtottariCurrentParams.builder()
+                .birth(ARJUN).at("2027-01-15T00:00:00Z").scheme(28).antarStart("maha_lord").build()));
+        assertEquals("/v1/dasha/ashtottari/current", r.path());
+        assertEquals("2027-01-15T00:00:00Z", r.query().get("at"));
+        assertEquals("28", r.query().get("scheme"));
+        assertEquals("maha_lord", r.query().get("antar_start"));
+
+        r = call(c -> c.chart().arudhaPadas(ChartArudhaPadasParams.builder()
+                .birth(ARJUN).exception("none").scorpioLord("ketu").aquariusLord("rahu").build()));
+        assertEquals("/v1/chart/arudha-padas", r.path());
+        assertEquals("none", r.query().get("exception"));
+        assertEquals("ketu", r.query().get("scorpio_lord"));
+        assertEquals("rahu", r.query().get("aquarius_lord"));
+        r = call(c -> c.chart().upapada(ChartUpapadaParams.builder()
+                .birth(ARJUN).exception("none").scorpioLord("ketu").aquariusLord("rahu").build()));
+        assertEquals("/v1/chart/upapada", r.path());
+        assertEquals("rahu", r.query().get("aquarius_lord"));
+
+        r = call(c -> c.chart().argala(ChartArgalaParams.builder()
+                .birth(ARJUN).house(7).includeEighth(true).nodeReversal("rahu_ketu").vipareetaMinMalefics(2).build()));
+        assertEquals("/v1/chart/argala", r.path());
+        assertEquals("7", r.query().get("house"));
+        assertEquals("true", r.query().get("include_eighth"));
+        assertEquals("rahu_ketu", r.query().get("node_reversal"));
+        assertEquals("2", r.query().get("vipareeta_min_malefics"));
+        r = call(c -> c.chart().argala(ChartArgalaParams.builder().birth(ARJUN).build()));
+        assertNull(r.query().get("house"));
+        assertNull(r.query().get("include_eighth"));
+
+        r = call(c -> c.muhurta().vahan(MuhurtaVahanParams.builder().place(Fixtures.MUMBAI).date("2027-01-18").time("10:30").build()));
+        assertEquals("/v1/muhurta/vahan", r.path());
+        assertEquals("2027-01-18", r.query().get("date"));
+        assertEquals("10:30", r.query().get("time"));
+        assertNull(r.query().get("start_date"));
+        r = call(c -> c.muhurta().bhoomiPujan(MuhurtaBhoomiPujanParams.builder().place(Fixtures.MUMBAI).date("2027-01-18").build()));
+        assertEquals("/v1/muhurta/bhoomi-pujan", r.path());
+        r = call(c -> c.muhurta().upanayan(MuhurtaUpanayanParams.builder().place(Fixtures.MUMBAI).date("2027-01-18").build()));
+        assertEquals("/v1/muhurta/upanayan", r.path());
+        r = call(c -> c.muhurta().annaprashan(MuhurtaAnnaprashanParams.builder()
+                .place(Fixtures.MUMBAI).date("2027-01-18").birthDate("2026-07-01").sex("female").build()));
+        assertEquals("/v1/muhurta/annaprashan", r.path());
+        assertEquals("2026-07-01", r.query().get("birth_date"));
+        assertEquals("female", r.query().get("sex"));
+        r = call(c -> c.muhurta().vidyarambh(MuhurtaVidyarambhParams.builder()
+                .place(Fixtures.MUMBAI).date("2027-01-18").birthDate("2022-03-10").build()));
+        assertEquals("/v1/muhurta/vidyarambh", r.path());
+        assertEquals("2022-03-10", r.query().get("birth_date"));
+        r = call(c -> c.muhurta().karnavedha(MuhurtaKarnavedhaParams.builder()
+                .place(Fixtures.MUMBAI).date("2027-01-18").birthDate("2026-11-01").build()));
+        assertEquals("/v1/muhurta/karnavedha", r.path());
+        assertEquals("2026-11-01", r.query().get("birth_date"));
+
+        r = call(c -> c.muhurta().bestTime(MuhurtaBestTimeParams.builder()
+                .place(Fixtures.MUMBAI).startDate("2027-01-01").endDate("2027-01-31").purpose("yatra").direction("NE").build()));
+        assertEquals("yatra", r.query().get("purpose"));
+        assertEquals("NE", r.query().get("direction"));
+        r = call(c -> c.muhurta().yatra(MuhurtaYatraParams.builder().place(Fixtures.MUMBAI).date("2027-01-18").time("07:00").direction("W").build()));
+        assertEquals("W", r.query().get("direction"));
+        r = call(c -> c.muhurta().yatra(MuhurtaYatraParams.builder().place(Fixtures.MUMBAI).date("2027-01-18").time("07:00").build()));
+        assertNull(r.query().get("direction"));
     }
 
     @Test

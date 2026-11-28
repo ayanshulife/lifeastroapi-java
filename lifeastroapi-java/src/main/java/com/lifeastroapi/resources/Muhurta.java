@@ -7,14 +7,20 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.lifeastroapi.LifeAstro;
 import com.lifeastroapi.RequestOptions;
 import com.lifeastroapi.errors.LifeAstroException;
+import com.lifeastroapi.params.MuhurtaAnnaprashanParams;
 import com.lifeastroapi.params.MuhurtaBestTimeParams;
+import com.lifeastroapi.params.MuhurtaBhoomiPujanParams;
 import com.lifeastroapi.params.MuhurtaChandraBalaParams;
 import com.lifeastroapi.params.MuhurtaGrahaPraveshParams;
+import com.lifeastroapi.params.MuhurtaKarnavedhaParams;
 import com.lifeastroapi.params.MuhurtaNaamkaranParams;
 import com.lifeastroapi.params.MuhurtaPanchakaRahitaParams;
 import com.lifeastroapi.params.MuhurtaSarvarthaSiddhiParams;
 import com.lifeastroapi.params.MuhurtaShubhaYogaParams;
 import com.lifeastroapi.params.MuhurtaTaraBalaParams;
+import com.lifeastroapi.params.MuhurtaUpanayanParams;
+import com.lifeastroapi.params.MuhurtaVahanParams;
+import com.lifeastroapi.params.MuhurtaVidyarambhParams;
 import com.lifeastroapi.params.MuhurtaVivahParams;
 import com.lifeastroapi.params.MuhurtaVyaparParams;
 import com.lifeastroapi.params.MuhurtaYatraParams;
@@ -38,10 +44,79 @@ public final class Muhurta {
     }
 
     /**
+     * Score a proposed moment for Annaprashan (a child's first solid food) (20 credits): tithi, weekday,
+     * nakshatra, paksha, Rahu Kaal, Yamaganda, Durmuhurta and Bhadra. result has score (0-100), grade,
+     * is_acceptable, prohibited_by, factors and warnings; prohibited_by lists the classical prohibitions that
+     * apply (English factor ids), and whenever it is not empty grade is <code>inauspicious</code> and
+     * is_acceptable is false. The prohibition for this purpose is Bhadra. result.notes holds informational
+     * sentences (age by tradition, festival days) that never change the score. With birthDate (YYYY-MM-DD)
+     * and sex (<code>male</code> or <code>female</code>) a note gives the child's running month and the
+     * months tradition names. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
+     * <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow
+     * <code>lang</code>.
+     *
+     * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/annaprashan</code>
+     *
+     * @param params the parameters, from {@link MuhurtaAnnaprashanParams#builder()}
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode annaprashan(MuhurtaAnnaprashanParams params) {
+        return annaprashan(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #annaprashan(MuhurtaAnnaprashanParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link MuhurtaAnnaprashanParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode annaprashan(MuhurtaAnnaprashanParams params, RequestOptions options) {
+        return annaprashan(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #annaprashan(MuhurtaAnnaprashanParams)}, mapped to your own class (a DTO, a
+     * <code>Map</code>, ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaAnnaprashanParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T annaprashan(MuhurtaAnnaprashanParams params, Class<T> type) {
+        return annaprashan(params, type, null);
+    }
+
+    /**
+     * Like {@link #annaprashan(MuhurtaAnnaprashanParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaAnnaprashanParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T annaprashan(MuhurtaAnnaprashanParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
      * Best-scoring muhurta windows in a date range. <code>purpose</code> is <code>general</code> (default),
-     * <code>vivah</code>, <code>graha_pravesh</code> or <code>naamkaran</code>; <code>topN</code> (1-20,
-     * default 5) sets how many windows come back; <code>birthDate</code> (YYYY-MM-DD) weights the windows by
-     * the person's tara bala and chandra bala. Each <code>factors[]</code> item has a stable English
+     * <code>vivah</code>, <code>graha_pravesh</code>, <code>naamkaran</code>, <code>vyapar</code>,
+     * <code>yatra</code>, <code>vahan</code> or <code>bhoomi_pujan</code>; each purpose uses the scorer of
+     * its own muhurta method, and moments under one of its classical prohibitions are never returned, so
+     * fewer windows (or none) can come back. <code>direction</code> (N, NE, E, SE, S, SW, W, NW) is the
+     * direction of travel, used only with purpose <code>yatra</code>. <code>topN</code> (1-20, default 5)
+     * sets how many windows come back; <code>birthDate</code> (YYYY-MM-DD) weights the windows by the
+     * person's tara bala and chandra bala. Each <code>factors[]</code> item has a stable English
      * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
      * <code>value</code> follow <code>lang</code>.
      *
@@ -94,6 +169,70 @@ public final class Muhurta {
      *     <code>type</code>
      */
     public <T> T bestTime(MuhurtaBestTimeParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Score a proposed moment for Bhoomi Pujan (ground-breaking, laying a foundation) (20 credits): tithi,
+     * weekday, nakshatra, solar month, Rahu Kaal, Yamaganda, Durmuhurta, Bhadra, paksha, Jupiter and Venus
+     * set, adhika masa. result has score (0-100), grade, is_acceptable, prohibited_by, factors and warnings;
+     * prohibited_by lists the classical prohibitions that apply (English factor ids), and whenever it is not
+     * empty grade is <code>inauspicious</code> and is_acceptable is false. The prohibitions for this purpose
+     * are Bhadra, GuruShukraAsta and AdhikaMasa. result.direction (informational, never scored) gives
+     * rahu_mukha and start_digging for the solar month. Each <code>factors[]</code> item has a stable English
+     * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
+     * <code>value</code> follow <code>lang</code>.
+     *
+     * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/bhoomi-pujan</code>
+     *
+     * @param params the parameters, from {@link MuhurtaBhoomiPujanParams#builder()}
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode bhoomiPujan(MuhurtaBhoomiPujanParams params) {
+        return bhoomiPujan(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #bhoomiPujan(MuhurtaBhoomiPujanParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link MuhurtaBhoomiPujanParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode bhoomiPujan(MuhurtaBhoomiPujanParams params, RequestOptions options) {
+        return bhoomiPujan(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #bhoomiPujan(MuhurtaBhoomiPujanParams)}, mapped to your own class (a DTO, a
+     * <code>Map</code>, ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaBhoomiPujanParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T bhoomiPujan(MuhurtaBhoomiPujanParams params, Class<T> type) {
+        return bhoomiPujan(params, type, null);
+    }
+
+    /**
+     * Like {@link #bhoomiPujan(MuhurtaBhoomiPujanParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaBhoomiPujanParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T bhoomiPujan(MuhurtaBhoomiPujanParams params, Class<T> type, RequestOptions options) {
         Objects.requireNonNull(params, "params");
         return client.request(params.toPath(), params.toQuery(), type, options);
     }
@@ -156,9 +295,11 @@ public final class Muhurta {
 
     /**
      * Find auspicious Griha Pravesh (housewarming) muhurta windows in a date range — checks tithi, nakshatra,
-     * vara, Sun position, and lagna for the ceremony. Each <code>factors[]</code> item has a stable English
-     * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
-     * <code>value</code> follow <code>lang</code>.
+     * vara, Sun position, and lagna for the ceremony. result.prohibited_by lists the classical prohibitions
+     * that apply (English factor ids); whenever it is not empty grade is <code>inauspicious</code> and
+     * is_acceptable is false. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
+     * <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow
+     * <code>lang</code>.
      *
      * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/graha-pravesh</code>
      *
@@ -214,9 +355,76 @@ public final class Muhurta {
     }
 
     /**
-     * Naamkaran (naming ceremony) muhurta windows. Each <code>factors[]</code> item has a stable English
+     * Score a proposed moment for Karnavedha (ear piercing) (20 credits): tithi, weekday, nakshatra, the
+     * Sun's sign, Hari Shayana, Jupiter and Venus set, Rahu Kaal, Yamaganda, Durmuhurta, Bhadra and adhika
+     * masa. result has score (0-100), grade, is_acceptable, prohibited_by, factors and warnings;
+     * prohibited_by lists the classical prohibitions that apply (English factor ids), and whenever it is not
+     * empty grade is <code>inauspicious</code> and is_acceptable is false. The prohibitions for this purpose
+     * are GuruShukraAsta, AdhikaMasa, HariShayana and Bhadra. result.notes holds informational sentences (age
+     * by tradition, festival days) that never change the score. With birthDate (YYYY-MM-DD) a note gives the
+     * child's running day, month and year. Each <code>factors[]</code> item has a stable English
      * <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
      * <code>value</code> follow <code>lang</code>.
+     *
+     * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/karnavedha</code>
+     *
+     * @param params the parameters, from {@link MuhurtaKarnavedhaParams#builder()}
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode karnavedha(MuhurtaKarnavedhaParams params) {
+        return karnavedha(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #karnavedha(MuhurtaKarnavedhaParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link MuhurtaKarnavedhaParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode karnavedha(MuhurtaKarnavedhaParams params, RequestOptions options) {
+        return karnavedha(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #karnavedha(MuhurtaKarnavedhaParams)}, mapped to your own class (a DTO, a <code>Map</code>,
+     * ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaKarnavedhaParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T karnavedha(MuhurtaKarnavedhaParams params, Class<T> type) {
+        return karnavedha(params, type, null);
+    }
+
+    /**
+     * Like {@link #karnavedha(MuhurtaKarnavedhaParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaKarnavedhaParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T karnavedha(MuhurtaKarnavedhaParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Naamkaran (naming ceremony) muhurta windows. result.prohibited_by lists the classical prohibitions that
+     * apply (English factor ids); whenever it is not empty grade is <code>inauspicious</code> and
+     * is_acceptable is false. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
+     * <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow
+     * <code>lang</code>.
      *
      * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/naamkaran</code>
      *
@@ -502,8 +710,199 @@ public final class Muhurta {
     }
 
     /**
-     * Auspicious wedding (vivah) muhurta windows in a date range. Each <code>factors[]</code> item has a
-     * stable English <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
+     * Score a proposed moment for the Upanayan (sacred thread) ceremony (20 credits): tithi, weekday,
+     * nakshatra, the Sun's course, part of the day, Jupiter and Venus set, Rahu Kaal, Yamaganda, Durmuhurta,
+     * Bhadra and adhika masa. result has score (0-100), grade, is_acceptable, prohibited_by, factors and
+     * warnings; prohibited_by lists the classical prohibitions that apply (English factor ids), and whenever
+     * it is not empty grade is <code>inauspicious</code> and is_acceptable is false. The prohibitions for
+     * this purpose are GuruShukraAsta, AdhikaMasa, Ayana (Dakshinayana) and Bhadra. result.notes holds
+     * informational sentences (age by tradition, festival days) that never change the score. Each
+     * <code>factors[]</code> item has a stable English <code>id</code> (e.g. <code>Tithi</code>,
+     * <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow <code>lang</code>.
+     *
+     * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/upanayan</code>
+     *
+     * @param params the parameters, from {@link MuhurtaUpanayanParams#builder()}
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode upanayan(MuhurtaUpanayanParams params) {
+        return upanayan(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #upanayan(MuhurtaUpanayanParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link MuhurtaUpanayanParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode upanayan(MuhurtaUpanayanParams params, RequestOptions options) {
+        return upanayan(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #upanayan(MuhurtaUpanayanParams)}, mapped to your own class (a DTO, a <code>Map</code>,
+     * ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaUpanayanParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T upanayan(MuhurtaUpanayanParams params, Class<T> type) {
+        return upanayan(params, type, null);
+    }
+
+    /**
+     * Like {@link #upanayan(MuhurtaUpanayanParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaUpanayanParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T upanayan(MuhurtaUpanayanParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Score a proposed moment for buying a vehicle or its first use (20 credits): tithi, weekday, nakshatra,
+     * Rahu Kaal, Yamaganda, Durmuhurta and Bhadra. result has score (0-100), grade, is_acceptable,
+     * prohibited_by, factors and warnings; prohibited_by lists the classical prohibitions that apply (English
+     * factor ids), and whenever it is not empty grade is <code>inauspicious</code> and is_acceptable is
+     * false. The prohibition for this purpose is Bhadra. Each <code>factors[]</code> item has a stable
+     * English <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
+     * <code>value</code> follow <code>lang</code>.
+     *
+     * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/vahan</code>
+     *
+     * @param params the parameters, from {@link MuhurtaVahanParams#builder()}
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode vahan(MuhurtaVahanParams params) {
+        return vahan(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #vahan(MuhurtaVahanParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link MuhurtaVahanParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode vahan(MuhurtaVahanParams params, RequestOptions options) {
+        return vahan(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #vahan(MuhurtaVahanParams)}, mapped to your own class (a DTO, a <code>Map</code>, ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaVahanParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T vahan(MuhurtaVahanParams params, Class<T> type) {
+        return vahan(params, type, null);
+    }
+
+    /**
+     * Like {@link #vahan(MuhurtaVahanParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaVahanParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T vahan(MuhurtaVahanParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Score a proposed moment for Vidyarambh (a child's first letters) (20 credits): tithi, weekday,
+     * nakshatra, the Sun's course, Rahu Kaal, Yamaganda, Durmuhurta, Bhadra and adhika masa. result has score
+     * (0-100), grade, is_acceptable, prohibited_by, factors and warnings; prohibited_by lists the classical
+     * prohibitions that apply (English factor ids), and whenever it is not empty grade is
+     * <code>inauspicious</code> and is_acceptable is false. The prohibitions for this purpose are AdhikaMasa
+     * and Bhadra. result.notes holds informational sentences (age by tradition, festival days) that never
+     * change the score. With birthDate (YYYY-MM-DD) a note gives the child's running year. Each
+     * <code>factors[]</code> item has a stable English <code>id</code> (e.g. <code>Tithi</code>,
+     * <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow <code>lang</code>.
+     *
+     * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/vidyarambh</code>
+     *
+     * @param params the parameters, from {@link MuhurtaVidyarambhParams#builder()}
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode vidyarambh(MuhurtaVidyarambhParams params) {
+        return vidyarambh(params, JsonNode.class, null);
+    }
+
+    /**
+     * Like {@link #vidyarambh(MuhurtaVidyarambhParams)}, with per-call options.
+     *
+     * @param params the parameters, from {@link MuhurtaVidyarambhParams#builder()}
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response JSON
+     * @throws LifeAstroException on an API error or a network failure
+     */
+    public JsonNode vidyarambh(MuhurtaVidyarambhParams params, RequestOptions options) {
+        return vidyarambh(params, JsonNode.class, options);
+    }
+
+    /**
+     * Like {@link #vidyarambh(MuhurtaVidyarambhParams)}, mapped to your own class (a DTO, a <code>Map</code>,
+     * ...).
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaVidyarambhParams#builder()}
+     * @param type the class to map the response to
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T vidyarambh(MuhurtaVidyarambhParams params, Class<T> type) {
+        return vidyarambh(params, type, null);
+    }
+
+    /**
+     * Like {@link #vidyarambh(MuhurtaVidyarambhParams)}, mapped to your own class, with per-call options.
+     *
+     * @param <T> the result type
+     * @param params the parameters, from {@link MuhurtaVidyarambhParams#builder()}
+     * @param type the class to map the response to
+     * @param options per-call timeout, raw body or <code>onResponse</code> hook, or null
+     * @return the response mapped to <code>type</code>
+     * @throws LifeAstroException on an API error, a network failure, or when the response does not map to
+     *     <code>type</code>
+     */
+    public <T> T vidyarambh(MuhurtaVidyarambhParams params, Class<T> type, RequestOptions options) {
+        Objects.requireNonNull(params, "params");
+        return client.request(params.toPath(), params.toQuery(), type, options);
+    }
+
+    /**
+     * Auspicious wedding (vivah) muhurta windows in a date range. result.prohibited_by lists the classical
+     * prohibitions that apply (English factor ids); whenever it is not empty grade is
+     * <code>inauspicious</code> and is_acceptable is false. Each <code>factors[]</code> item has a stable
+     * English <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
      * <code>value</code> follow <code>lang</code>.
      *
      * <p>Cost: 30 credits per call. <code>GET /v1/muhurta/vivah</code>
@@ -560,7 +959,9 @@ public final class Muhurta {
 
     /**
      * Find auspicious Vyapar (business/trade) muhurta windows — suitable for starting a business, signing
-     * contracts, launching a product, or opening a shop. Each <code>factors[]</code> item has a stable
+     * contracts, launching a product, or opening a shop. result.prohibited_by lists the classical
+     * prohibitions that apply (English factor ids); whenever it is not empty grade is
+     * <code>inauspicious</code> and is_acceptable is false. Each <code>factors[]</code> item has a stable
      * English <code>id</code> (e.g. <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and
      * <code>value</code> follow <code>lang</code>.
      *
@@ -619,9 +1020,12 @@ public final class Muhurta {
     /**
      * Find auspicious Yatra (travel/journey) muhurta windows — avoids Disha Shool (directional
      * inauspiciousness), Rahu Kaal, Nak Shool, and favours Pushya/Hasta/Ashwini/Anuradha nakshatras for
-     * journeys. Each <code>factors[]</code> item has a stable English <code>id</code> (e.g.
-     * <code>Tithi</code>, <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow
-     * <code>lang</code>.
+     * journeys. <code>direction</code> (N, NE, E, SE, S, SW, W, NW; full names such as north are also
+     * accepted) is the direction of travel: when it is sent the weekday's Disha Shool is checked; without it
+     * there is no direction check. result.prohibited_by lists the classical prohibitions that apply (English
+     * factor ids); whenever it is not empty grade is <code>inauspicious</code> and is_acceptable is false.
+     * Each <code>factors[]</code> item has a stable English <code>id</code> (e.g. <code>Tithi</code>,
+     * <code>RahuKaal</code>); <code>name</code> and <code>value</code> follow <code>lang</code>.
      *
      * <p>Cost: 20 credits per call. <code>GET /v1/muhurta/yatra</code>
      *

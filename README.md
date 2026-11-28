@@ -7,7 +7,7 @@ Lal Kitab, remedies, readings, reports with branded PDFs, plus Western astrology
 in 10 languages, pay per call. Free tier: 1,500 credits a month, no card,
 [get a key](https://lifeastroapi.com/signup/).
 
-- **All 322 endpoints** as 323 typed methods in 23 resource groups (`chart().navamsa()` is a
+- **All 333 endpoints** as 334 typed methods in 23 resource groups (`chart().navamsa()` is a
   shortcut for the D9 chart).
 - **Java 17+, works in Spring Boot 3.** HTTP through the JDK's `java.net.http.HttpClient`, JSON
   through Jackson (`jackson-databind`, which Spring Boot already ships). No other dependencies.
@@ -32,14 +32,14 @@ Maven:
 <dependency>
   <groupId>com.lifeastroapi</groupId>
   <artifactId>lifeastroapi-java</artifactId>
-  <version>1.0.0</version>
+  <version>1.1.0</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("com.lifeastroapi:lifeastroapi-java:1.0.0")
+implementation("com.lifeastroapi:lifeastroapi-java:1.1.0")
 ```
 
 In a Spring Boot application, use the starter instead (it brings the SDK with it), see
@@ -49,12 +49,12 @@ In a Spring Boot application, use the starter instead (it brings the SDK with it
 <dependency>
   <groupId>com.lifeastroapi</groupId>
   <artifactId>lifeastroapi-spring-boot-starter</artifactId>
-  <version>1.0.0</version>
+  <version>1.1.0</version>
 </dependency>
 ```
 
 ```kotlin
-implementation("com.lifeastroapi:lifeastroapi-spring-boot-starter:1.0.0")
+implementation("com.lifeastroapi:lifeastroapi-spring-boot-starter:1.1.0")
 ```
 
 ## Quick start
@@ -217,7 +217,9 @@ JsonNode day = client.panchang().basic(PanchangBasicParams.builder()
 - **English only:** `western()`, `tarot()`, `geo()` and `meta()`. `western().narrative()` takes
   `lang` for `en`, `hi` and `mr`.
 - **Stable keys:** muhurta `factors[]` items carry an English `id` (`Tithi`, `RahuKaal`, …) next to
-  the localized `name`, so match on `id`.
+  the localized `name`, so match on `id`. Muhurta `result.prohibited_by` lists the classical
+  prohibitions that apply as English ids (`Bhadra`, `GuruShukraAsta`, `AdhikaMasa`, …); when it is
+  not empty, `grade` is `inauspicious` and `is_acceptable` is false.
 
 ## Resource groups
 
@@ -226,13 +228,13 @@ JsonNode day = client.panchang().basic(PanchangBasicParams.builder()
 | Group | What it covers |
 |-------|----------------|
 | `panchang()` | tithi, nakshatra, yoga, karana, vara, sunrise/sunset, rahu kaal, choghadiya, hora, muhurtas, monthly calendar, `basic` / `advanced` |
-| `chart()` | planets, ascendant, houses, divisional (D1–D60), dignity, aspects, shadbala, ashtakvarga, avakhada, KP (sub lords, ruling planets, significators, 4-step chain), astro details; data bundles `kundliFacts`, `yogas`, `doshas`, `sensitivity` |
-| `dasha()` | Vimshottari (5 levels), Yogini and Chara (`chara`) |
+| `chart()` | planets, ascendant, houses, divisional (D1–D60), dignity, aspects, shadbala, ashtakvarga, avakhada, KP (sub lords, ruling planets, significators, 4-step chain), astro details; Jaimini `arudhaPadas`, `upapada`, `argala`; data bundles `kundliFacts`, `yogas`, `doshas`, `sensitivity` |
+| `dasha()` | Vimshottari (5 levels), Yogini, Chara (`chara`) and Ashtottari (`ashtottari`, `ashtottariCurrent`) |
 | `milan()` | Ashtakoota (total, full, per koota), mangal / nadi / shani dosha, navamsa and dasha compatibility, `overlay`, `summary` |
 | `transit()` | positions, sade sati, ashtakavarga, tarabala, vedha, double transit, small panoti, dated `sadeSatiWindows` and `windows` |
 | `horoscope()` | daily, weekly, monthly by rashi |
 | `numerology()` | driver, conductor, soul, personality, destiny, full, advanced, challenges, personal periods |
-| `muhurta()` | vivah, naamkaran, griha pravesh, vyapar, yatra, best time, chandra / tara bala |
+| `muhurta()` | score a moment: vivah, naamkaran, griha pravesh, vyapar, yatra, vahan, bhoomi pujan, upanayan, annaprashan, vidyarambh, karnavedha; best time windows in a date range; chandra / tara bala |
 | `varshaphal()` | annual chart, lord, muntha, mudda dasha, harsha bala, tajika yogas |
 | `prashna()` | horary answer, chart, arudha, significators, KP horary (1–249) |
 | `eclipses()` | solar, lunar, all (date range) |
