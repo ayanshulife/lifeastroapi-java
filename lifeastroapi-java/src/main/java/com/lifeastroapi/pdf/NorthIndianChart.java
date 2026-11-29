@@ -191,6 +191,25 @@ final class NorthIndianChart {
     private NorthIndianChart() {
     }
 
+    static String chartSymbols(Object p) {
+        String s = "";
+        if (Js.t(Js.get(p, "retro"))) {
+            s += "*";
+        }
+        if (Js.t(Js.get(p, "combust"))) {
+            s += "^";
+        }
+        if (Js.t(Js.get(p, "vargottama"))) {
+            s += "□";
+        }
+        if ("exalted".equals(Js.get(p, "dignity"))) {
+            s += "↑";
+        } else if ("debilitated".equals(Js.get(p, "dignity"))) {
+            s += "↓";
+        }
+        return s;
+    }
+
     static String cellShape(Object house) {
         if (Js.includes(Js.list(1d, 4d, 7d, 10d), house)) {
             return "diamond";
@@ -268,7 +287,11 @@ final class NorthIndianChart {
                 if ((Js.len(row) == 0d)) {
                     continue;
                 }
-                String text = Js.join(Js.map(row, (p2) -> ("<tspan fill=\"" + Js.s(Js.nn(Js.get(p2, "color"), "#1a2a6c")) + "\">" + Shared.esc(Js.get(p2, "label")) + "</tspan>")), "<tspan> </tspan>");
+                String text = Js.join(Js.map(row, (p2) -> {
+                    String sym = chartSymbols(p2);
+                    String symSvg = (Js.t(sym) ? ("<tspan font-size=\"125%\">" + Shared.esc(sym) + "</tspan>") : "");
+                    return ("<tspan fill=\"" + Js.s(Js.nn(Js.get(p2, "color"), "#1a2a6c")) + "\">" + Shared.esc(Js.get(p2, "label")) + symSvg + "</tspan>");
+                }), "<tspan> </tspan>");
                 planetsSvg += ("<text x=\"" + Js.s(svgNumber(Js.add(cx2, (inward * Js.num(dx))))) + "\" y=\"" + Js.s(svgNumber(Js.add(cy2, dy))) + "\" font-size=\"" + Js.s(Js.get(layout, "size")) + "\" font-weight=\"bold\" text-anchor=\"middle\" dominant-baseline=\"middle\">" + text + "</text>");
             }
         }

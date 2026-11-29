@@ -348,7 +348,8 @@ public final class Chart {
     }
 
     /**
-     * Vedic graha drishti (planetary aspects) table.
+     * Vedic graha drishti: the houses each planet aspects, and planet_aspects with the angle and strength
+     * (virupas) of every graha's aspect on every other planet.
      *
      * <p>Cost: 10 credits per call. <code>GET /v1/chart/aspects</code>
      *
@@ -683,7 +684,8 @@ public final class Chart {
     }
 
     /**
-     * Any divisional (varga) chart, e.g. D1, D9, D10, D60.
+     * Any divisional (varga) chart, e.g. D1, D9, D10, D60, with each planet's dignity. reference counts the
+     * houses from lagna (default), moon, sun or karakamsha (D1: Karakamsha chakra, D9: Swamsha chakra).
      *
      * <p>Cost: 20 credits per call. <code>GET /v1/chart/divisional/{varga}</code>
      *
@@ -1261,7 +1263,8 @@ public final class Chart {
     }
 
     /**
-     * Navamsa (D9) divisional chart — convenience alias for divisional('D9').
+     * Navamsa (D9) divisional chart — convenience alias for divisional('D9'). reference=karakamsha gives the
+     * Swamsha chakra.
      *
      * <p>Cost: 20 credits per call. <code>GET /v1/chart/divisional/D9</code>
      *

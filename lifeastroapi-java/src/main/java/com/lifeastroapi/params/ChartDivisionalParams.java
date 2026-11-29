@@ -20,7 +20,8 @@ import java.util.TreeMap;
  * Parameters of <code>GET /v1/chart/divisional/{varga}</code>, for {@link
  * com.lifeastroapi.resources.Chart#divisional(ChartDivisionalParams) client.chart().divisional()}.
  *
- * <p>Any divisional (varga) chart, e.g. D1, D9, D10, D60.
+ * <p>Any divisional (varga) chart, e.g. D1, D9, D10, D60, with each planet's dignity. reference counts the
+ * houses from lagna (default), moon, sun or karakamsha (D1: Karakamsha chakra, D9: Swamsha chakra).
  *
  * <pre>{@code
  * ChartDivisionalParams params = ChartDivisionalParams.builder()
@@ -43,6 +44,7 @@ public final class ChartDivisionalParams {
     private final String tz;
     private final String ayanamsa;
     private final String houseSystem;
+    private final String reference;
     private final String lang;
 
     private ChartDivisionalParams(Builder b) {
@@ -54,6 +56,7 @@ public final class ChartDivisionalParams {
         this.tz = b.tz;
         this.ayanamsa = b.ayanamsa;
         this.houseSystem = b.houseSystem;
+        this.reference = b.reference;
         this.lang = b.lang;
     }
 
@@ -139,6 +142,16 @@ public final class ChartDivisionalParams {
     }
 
     /**
+     * Sign counted as house 1: lagna (default), moon (Chandra lagna), sun (Surya lagna) or karakamsha (the
+     * Atmakaraka's navamsa sign; D1 gives the Karakamsha chakra, D9 the Swamsha chakra). Defaults to lagna.
+     *
+     * @return the value, or null when not set
+     */
+    public String reference() {
+        return reference;
+    }
+
+    /**
      * Response language. Sent as <code>lang</code> and <code>locale</code>.
      *
      * @return the wire value, or null when not set
@@ -170,6 +183,7 @@ public final class ChartDivisionalParams {
         Wire.put(query, "tz", tz);
         Wire.put(query, "ayanamsa", ayanamsa);
         Wire.put(query, "house_system", houseSystem);
+        Wire.put(query, "reference", reference);
         Wire.put(query, "lang", lang);
         Wire.put(query, "locale", lang);
         return query;
@@ -191,12 +205,13 @@ public final class ChartDivisionalParams {
                 && Objects.equals(tz, other.tz)
                 && Objects.equals(ayanamsa, other.ayanamsa)
                 && Objects.equals(houseSystem, other.houseSystem)
+                && Objects.equals(reference, other.reference)
                 && Objects.equals(lang, other.lang);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(varga, lat, lon, date, time, tz, ayanamsa, houseSystem, lang);
+        return Objects.hash(varga, lat, lon, date, time, tz, ayanamsa, houseSystem, reference, lang);
     }
 
     @Override
@@ -235,6 +250,10 @@ public final class ChartDivisionalParams {
             s.append(sep).append("houseSystem=").append(houseSystem);
             sep = ", ";
         }
+        if (reference != null) {
+            s.append(sep).append("reference=").append(reference);
+            sep = ", ";
+        }
         if (lang != null) {
             s.append(sep).append("lang=").append(lang);
             sep = ", ";
@@ -254,6 +273,7 @@ public final class ChartDivisionalParams {
         private String tz;
         private String ayanamsa;
         private String houseSystem;
+        private String reference;
         private String lang;
 
         private Builder() {
@@ -416,6 +436,19 @@ public final class ChartDivisionalParams {
          */
         public Builder houseSystem(String houseSystem) {
             this.houseSystem = houseSystem;
+            return this;
+        }
+
+        /**
+         * Sign counted as house 1: lagna (default), moon (Chandra lagna), sun (Surya lagna) or karakamsha
+         * (the Atmakaraka's navamsa sign; D1 gives the Karakamsha chakra, D9 the Swamsha chakra). Defaults to
+         * lagna.
+         *
+         * @param reference the value, or null to leave it out
+         * @return this builder
+         */
+        public Builder reference(String reference) {
+            this.reference = reference;
             return this;
         }
 

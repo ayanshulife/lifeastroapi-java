@@ -199,7 +199,14 @@ final class BrihadSections {
             if ((!Js.t(lbl) || !Js.t(Js.get(r, "house")))) {
                 continue;
             }
-            Js.push(out, Js.obj("label", lbl, "house", Js.get(r, "house"), "retro", Js.get(r, "retro"), "color", Locales.own(NorthIndianChart.PLANET_COLORS, key)));
+            Js.push(out, Js.obj(
+                "label", lbl,
+                "house", Js.get(r, "house"),
+                "retro", Js.get(r, "retro"),
+                "combust", Js.get(r, "combust"),
+                "vargottama", Js.get(r, "vargottama"),
+                "dignity", Js.get(r, "dignity"),
+                "color", Locales.own(NorthIndianChart.PLANET_COLORS, key)));
         }
         return out;
     }
@@ -774,5 +781,12 @@ final class BrihadSections {
             "rajyoga", renderRajyoga(label, Js.get(d, "rajyoga_power")),
             "varshaphal", renderVarshaphal(label, Js.get(d, "varshaphal"), locale),
             "mudda", renderMuddaTimeline(label, Js.get(d, "mudda_timeline"), locale));
+    }
+
+    static String chartLegend(Object text) {
+        if (!Js.t(text)) {
+            return "";
+        }
+        return ("<div class=\"chart-legend\" style=\"text-align:center;font-size:8.5pt;color:#5a5a5a;margin:1mm 0 2mm;\">" + Shared.esc(text) + "</div>");
     }
 }

@@ -20,7 +20,8 @@ import java.util.TreeMap;
  * Parameters of <code>GET /v1/chart/aspects</code>, for {@link
  * com.lifeastroapi.resources.Chart#aspects(ChartAspectsParams) client.chart().aspects()}.
  *
- * <p>Vedic graha drishti (planetary aspects) table.
+ * <p>Vedic graha drishti: the houses each planet aspects, and planet_aspects with the angle and strength
+ * (virupas) of every graha's aspect on every other planet.
  *
  * <pre>{@code
  * ChartAspectsParams params = ChartAspectsParams.builder()

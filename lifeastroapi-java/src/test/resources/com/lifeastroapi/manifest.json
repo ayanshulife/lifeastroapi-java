@@ -1759,6 +1759,11 @@
    "params": "ChartDivisionalParams",
    "extras": [
     {
+     "wire": "reference",
+     "field": "reference",
+     "required": false
+    },
+    {
      "wire": "lang",
      "field": "lang",
      "required": false
@@ -1833,6 +1838,15 @@
      "kind": "scalar",
      "wires": [
       "house_system"
+     ]
+    },
+    {
+     "name": "reference",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "reference"
      ]
     },
     {
@@ -2749,6 +2763,11 @@
    "params": "ChartNavamsaParams",
    "extras": [
     {
+     "wire": "reference",
+     "field": "reference",
+     "required": false
+    },
+    {
      "wire": "lang",
      "field": "lang",
      "required": false
@@ -2816,6 +2835,15 @@
      "kind": "scalar",
      "wires": [
       "house_system"
+     ]
+    },
+    {
+     "name": "reference",
+     "type": "String",
+     "required": false,
+     "kind": "scalar",
+     "wires": [
+      "reference"
      ]
     },
     {
