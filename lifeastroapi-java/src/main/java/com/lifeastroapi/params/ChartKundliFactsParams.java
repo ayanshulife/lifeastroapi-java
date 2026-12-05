@@ -24,9 +24,11 @@ import java.util.TreeMap;
  * pada, retrograde, combust, dignity, neecha bhanga, vargottama, houses ruled, shadbala, avastha and varga
  * placements; houses with sign, lord, SAV bindus, bhava bala, occupants and aspecting planets; Jaimini chara
  * karakas; avakhada. vargas: comma list (default D9, max 16, D1 rejected). include: shadbala, bhavabala,
- * ashtakvarga, aspects, avastha, karakas, avakhada, yogas or all (default all but yogas). gender narrows
- * Mahabhagya. Ids only, no text: planets sun..ketu, sign_index 0-based (Aries=0), house 1-based whole-sign
- * from the lagna, nakshatra index 0-based (Ashwini=0). Anything not computable is in skipped.
+ * ashtakvarga, aspects, avastha, karakas, avakhada, yogas, varga_charts or all (default excludes yogas and
+ * varga_charts). Request include=varga_charts with vargas=D9,D10 to bundle complete charts. reference selects
+ * lagna (default), moon, sun or karakamsha for the bundled charts only. gender narrows Mahabhagya. Ids only,
+ * no text: planets sun..ketu, sign_index 0-based (Aries=0), house 1-based whole-sign from the lagna,
+ * nakshatra index 0-based (Ashwini=0). Anything not computable is in skipped.
  *
  * <pre>{@code
  * ChartKundliFactsParams params = ChartKundliFactsParams.builder()
@@ -50,6 +52,7 @@ public final class ChartKundliFactsParams {
     private final String vargas;
     private final String include;
     private final String gender;
+    private final String reference;
     private final String lang;
 
     private ChartKundliFactsParams(Builder b) {
@@ -63,6 +66,7 @@ public final class ChartKundliFactsParams {
         this.vargas = b.vargas;
         this.include = b.include;
         this.gender = b.gender;
+        this.reference = b.reference;
         this.lang = b.lang;
     }
 
@@ -149,8 +153,8 @@ public final class ChartKundliFactsParams {
     }
 
     /**
-     * Comma list of optional sections: shadbala, bhavabala, ashtakvarga, aspects, avastha, karakas, avakhada,
-     * yogas, or all. Default: every section except yogas.
+     * Comma-separated optional sections. Explicitly add varga_charts for complete varga charts; it is omitted
+     * by default and by all alone.
      *
      * @return the value, or null when not set
      */
@@ -166,6 +170,15 @@ public final class ChartKundliFactsParams {
      */
     public String gender() {
         return gender;
+    }
+
+    /**
+     * House reference for include=varga_charts: lagna (default), moon, sun, or karakamsha.
+     *
+     * @return the value, or null when not set
+     */
+    public String reference() {
+        return reference;
     }
 
     /**
@@ -203,6 +216,7 @@ public final class ChartKundliFactsParams {
         Wire.put(query, "vargas", vargas);
         Wire.put(query, "include", include);
         Wire.put(query, "gender", gender);
+        Wire.put(query, "reference", reference);
         Wire.put(query, "lang", lang);
         Wire.put(query, "locale", lang);
         return query;
@@ -226,12 +240,13 @@ public final class ChartKundliFactsParams {
                 && Objects.equals(vargas, other.vargas)
                 && Objects.equals(include, other.include)
                 && Objects.equals(gender, other.gender)
+                && Objects.equals(reference, other.reference)
                 && Objects.equals(lang, other.lang);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(lat, lon, date, time, tz, ayanamsa, houseSystem, vargas, include, gender, lang);
+        return Objects.hash(lat, lon, date, time, tz, ayanamsa, houseSystem, vargas, include, gender, reference, lang);
     }
 
     @Override
@@ -278,6 +293,10 @@ public final class ChartKundliFactsParams {
             s.append(sep).append("gender=").append(gender);
             sep = ", ";
         }
+        if (reference != null) {
+            s.append(sep).append("reference=").append(reference);
+            sep = ", ";
+        }
         if (lang != null) {
             s.append(sep).append("lang=").append(lang);
             sep = ", ";
@@ -299,6 +318,7 @@ public final class ChartKundliFactsParams {
         private String vargas;
         private String include;
         private String gender;
+        private String reference;
         private String lang;
 
         private Builder() {
@@ -466,8 +486,8 @@ public final class ChartKundliFactsParams {
         }
 
         /**
-         * Comma list of optional sections: shadbala, bhavabala, ashtakvarga, aspects, avastha, karakas,
-         * avakhada, yogas, or all. Default: every section except yogas.
+         * Comma-separated optional sections. Explicitly add varga_charts for complete varga charts; it is
+         * omitted by default and by all alone.
          *
          * @param include the value, or null to leave it out
          * @return this builder
@@ -486,6 +506,17 @@ public final class ChartKundliFactsParams {
          */
         public Builder gender(String gender) {
             this.gender = gender;
+            return this;
+        }
+
+        /**
+         * House reference for include=varga_charts: lagna (default), moon, sun, or karakamsha.
+         *
+         * @param reference the value, or null to leave it out
+         * @return this builder
+         */
+        public Builder reference(String reference) {
+            this.reference = reference;
             return this;
         }
 

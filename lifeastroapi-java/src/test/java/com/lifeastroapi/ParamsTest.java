@@ -293,8 +293,8 @@ class ParamsTest {
         }
         List<Case> cases = List.of(
                 new Case("/v1/chart/kundli-facts", c -> c.chart().kundliFacts(ChartKundliFactsParams.builder()
-                        .birth(ARJUN).vargas("D9,D10").include("all").gender("male").build()),
-                        Map.of("vargas", "D9,D10", "include", "all", "gender", "male")),
+                        .birth(ARJUN).vargas("D9,D10").include("varga_charts").gender("male").reference("moon").build()),
+                        Map.of("vargas", "D9,D10", "include", "varga_charts", "gender", "male", "reference", "moon")),
                 new Case("/v1/chart/yogas", c -> c.chart().yogas(ChartYogasParams.builder().birth(ARJUN).all(true).build()),
                         Map.of("all", "true")),
                 new Case("/v1/chart/doshas", c -> c.chart().doshas(ChartDoshasParams.builder().birth(ARJUN).gender("female").build()),
